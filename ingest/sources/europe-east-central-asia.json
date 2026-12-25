@@ -1,0 +1,274 @@
+{
+  "pl": [
+    {"id":"pl-rmf24","name":"RMF24","url":"https://www.rmf24.pl/feed","lang":"pl"},
+    {"id":"pl-onet","name":"Onet","url":"https://wiadomosci.onet.pl/.feed","lang":"pl"},
+    {"id":"pl-polsat","name":"Polsat News","url":"https://www.polsatnews.pl/rss/wszystkie.xml","lang":"pl"},
+    {"id":"pl-okopress","name":"OKO.press","url":"https://oko.press/feed","lang":"pl"},
+    {"id":"pl-gazeta","name":"Gazeta.pl","url":"https://rss.gazeta.pl/pub/rss/wiadomosci.xml","lang":"pl"},
+    {"id":"pl-nfp","name":"Notes from Poland","url":"https://notesfrompoland.com/feed/","lang":"en"},
+    {"id":"pl-bankier","name":"Bankier.pl","url":"https://www.bankier.pl/rss/wiadomosci.xml","lang":"pl","topic":"business"},
+    {"id":"pl-przeglad","name":"Przegląd Sportowy","url":"https://przegladsportowy.onet.pl/.feed","lang":"pl","topic":"sports"},
+    {"id":"pl-spidersweb","name":"Spider's Web","url":"https://spidersweb.pl/feed","lang":"pl","topic":"technology"},
+    {"id":"pl-filmweb","name":"Filmweb","url":"https://www.filmweb.pl/feed/news/latest","lang":"pl","topic":"entertainment"},
+    {"id":"pl-rmf24-science","name":"RMF24","url":"https://www.rmf24.pl/nauka/feed","lang":"pl","topic":"science"}
+  ],
+  "cz": [
+    {"id":"cz-irozhlas","name":"iROZHLAS","url":"https://www.irozhlas.cz/rss/irozhlas","lang":"cs"},
+    {"id":"cz-ct24","name":"ČT24","url":"https://ct24.ceskatelevize.cz/rss","lang":"cs"},
+    {"id":"cz-aktualne","name":"Aktuálně.cz","url":"https://zpravy.aktualne.cz/rss/","lang":"cs"},
+    {"id":"cz-denikn","name":"Deník N","url":"https://denikn.cz/feed/","lang":"cs"},
+    {"id":"cz-radio","name":"Radio Prague International","url":"https://english.radio.cz/rcz-rss/en","lang":"en"},
+    {"id":"cz-irozhlas-sport","name":"iROZHLAS","url":"https://www.irozhlas.cz/rss/irozhlas/section/sport","lang":"cs","topic":"sports"},
+    {"id":"cz-irozhlas-business","name":"iROZHLAS","url":"https://www.irozhlas.cz/rss/irozhlas/section/ekonomika","lang":"cs","topic":"business"},
+    {"id":"cz-lupa","name":"Lupa.cz","url":"https://www.lupa.cz/rss/clanky/","lang":"cs","topic":"technology"}
+  ],
+  "sk": [
+    {"id":"sk-dennikn","name":"Denník N","url":"https://dennikn.sk/feed/","lang":"sk"},
+    {"id":"sk-aktuality","name":"Aktuality.sk","url":"https://www.aktuality.sk/rss/","lang":"sk"},
+    {"id":"sk-pravda","name":"Pravda","url":"https://spravy.pravda.sk/rss/xml/","lang":"sk"},
+    {"id":"sk-tasr","name":"TASR News Now","url":"https://newsnow.tasr.sk/feed/","lang":"en"},
+    {"id":"sk-hn","name":"Hospodárske noviny","url":"https://hnonline.sk/feed","lang":"sk"},
+    {"id":"sk-sme-sport","name":"SME","url":"https://sport.sme.sk/rss-title","lang":"sk","topic":"sports"}
+  ],
+  "hu": [
+    {"id":"hu-telex","name":"Telex","url":"https://telex.hu/rss","lang":"hu"},
+    {"id":"hu-hvg","name":"HVG","url":"https://hvg.hu/rss","lang":"hu"},
+    {"id":"hu-444","name":"444","url":"https://444.hu/feed","lang":"hu"},
+    {"id":"hu-24hu","name":"24.hu","url":"https://24.hu/feed/","lang":"hu"},
+    {"id":"hu-insight","name":"Insight Hungary","url":"https://insighthungary.444.hu/feed","lang":"en"},
+    {"id":"hu-dnh","name":"Daily News Hungary","url":"https://dailynewshungary.com/feed/","lang":"en"},
+    {"id":"hu-portfolio","name":"Portfolio","url":"https://www.portfolio.hu/rss/all.xml","lang":"hu","topic":"business"},
+    {"id":"hu-hvg-sport","name":"HVG","url":"https://hvg.hu/rss/sport","lang":"hu","topic":"sports"},
+    {"id":"hu-qubit","name":"Qubit","url":"https://qubit.hu/feed","lang":"hu","topic":"science"}
+  ],
+  "ro": [
+    {"id":"ro-digi24","name":"Digi24","url":"https://www.digi24.ro/rss","lang":"ro"},
+    {"id":"ro-hotnews","name":"HotNews","url":"https://hotnews.ro/feed","lang":"ro"},
+    {"id":"ro-adevarul","name":"Adevărul","url":"https://adevarul.ro/rss","lang":"ro"},
+    {"id":"ro-spotmedia","name":"SpotMedia","url":"https://spotmedia.ro/feed","lang":"ro"},
+    {"id":"ro-pressone","name":"PressOne","url":"https://pressone.ro/feed","lang":"ro"},
+    {"id":"ro-birn","name":"Balkan Insight","url":"https://balkaninsight.com/category/bi/romania/feed/","lang":"en"},
+    {"id":"ro-digi24-business","name":"Digi24","url":"https://www.digi24.ro/rss/stiri/economie","lang":"ro","topic":"business"},
+    {"id":"ro-digisport","name":"Digi Sport","url":"https://www.digisport.ro/rss","lang":"ro","topic":"sports"},
+    {"id":"ro-go4it","name":"Go4IT","url":"https://go4it.ro/feed","lang":"ro","topic":"technology"},
+    {"id":"ro-maszol","name":"Maszol","url":"https://maszol.ro/rss","lang":"hu"}
+  ],
+  "bg": [
+    {"id":"bg-dnevnik","name":"Dnevnik","url":"https://www.dnevnik.bg/rss/","lang":"bg"},
+    {"id":"bg-mediapool","name":"Mediapool","url":"https://www.mediapool.bg/rss","lang":"bg"},
+    {"id":"bg-offnews","name":"OFFNews","url":"https://offnews.bg/rss/all","lang":"bg"},
+    {"id":"bg-clubz","name":"Club Z","url":"https://clubz.bg/rss","lang":"bg"},
+    {"id":"bg-sofiaglobe","name":"The Sofia Globe","url":"https://sofiaglobe.com/feed/","lang":"en"},
+    {"id":"bg-capital","name":"Capital","url":"https://www.capital.bg/rss/","lang":"bg","topic":"business"},
+    {"id":"bg-sportlive","name":"Sportlive","url":"https://sportlive.bg/rss","lang":"bg","topic":"sports"}
+  ],
+  "hr": [
+    {"id":"hr-tportal","name":"tportal","url":"https://www.tportal.hr/rss","lang":"hr"},
+    {"id":"hr-vecernji","name":"Večernji list","url":"https://www.vecernji.hr/feeds/latest","lang":"hr"},
+    {"id":"hr-jutarnji","name":"Jutarnji list","url":"https://www.jutarnji.hr/feed","lang":"hr"},
+    {"id":"hr-n1","name":"N1 Hrvatska","url":"https://n1info.hr/feed/","lang":"hr"},
+    {"id":"hr-croatiaweek","name":"Croatia Week","url":"https://www.croatiaweek.com/feed/","lang":"en"},
+    {"id":"hr-sportske","name":"Sportske novosti","url":"https://sportske.jutarnji.hr/feed","lang":"hr","topic":"sports"},
+    {"id":"hr-bug","name":"Bug","url":"https://www.bug.hr/rss","lang":"hr","topic":"technology"}
+  ],
+  "si": [
+    {"id":"si-rtv","name":"RTV Slovenija","url":"https://www.rtvslo.si/feeds/00.xml","lang":"sl"},
+    {"id":"si-delo","name":"Delo","url":"https://www.delo.si/rss","lang":"sl"},
+    {"id":"si-n1","name":"N1 Slovenija","url":"https://n1info.si/feed/","lang":"sl"},
+    {"id":"si-birn","name":"Balkan Insight","url":"https://balkaninsight.com/category/bi/slovenia/feed/","lang":"en"},
+    {"id":"si-rtv-sport","name":"RTV Slovenija","url":"https://www.rtvslo.si/feeds/03.xml","lang":"sl","topic":"sports"},
+    {"id":"si-rtv-business","name":"RTV Slovenija","url":"https://www.rtvslo.si/feeds/04.xml","lang":"sl","topic":"business"}
+  ],
+  "rs": [
+    {"id":"rs-n1","name":"N1 Srbija","url":"https://n1info.rs/feed/","lang":"sr"},
+    {"id":"rs-danas","name":"Danas","url":"https://www.danas.rs/feed/","lang":"sr"},
+    {"id":"rs-nova","name":"Nova.rs","url":"https://nova.rs/feed/","lang":"sr"},
+    {"id":"rs-rferl","name":"Radio Slobodna Evropa","url":"https://www.slobodnaevropa.org/api/","lang":"sr"},
+    {"id":"rs-birn","name":"Balkan Insight","url":"https://balkaninsight.com/category/bi/serbia/feed/","lang":"en"},
+    {"id":"rs-beta","name":"Beta Briefing","url":"https://betabriefing.com/rss","lang":"en"},
+    {"id":"rs-n1-business","name":"N1 Srbija","url":"https://n1info.rs/biznis/feed/","lang":"sr","topic":"business"},
+    {"id":"rs-sportklub","name":"Sport Klub","url":"https://sportklub.rs/feed/","lang":"sr","topic":"sports"}
+  ],
+  "ba": [
+    {"id":"ba-n1","name":"N1 BiH","url":"https://n1info.ba/feed/","lang":"bs"},
+    {"id":"ba-nezavisne","name":"Nezavisne novine","url":"https://www.nezavisne.com/rss/najnovije","lang":"sr"},
+    {"id":"ba-detektor","name":"Detektor","url":"https://detektor.ba/feed/","lang":"bs"},
+    {"id":"ba-sarajevotimes","name":"Sarajevo Times","url":"https://sarajevotimes.com/feed/","lang":"en"}
+  ],
+  "me": [
+    {"id":"me-vijesti","name":"Vijesti","url":"https://www.vijesti.me/rss","lang":"cnr"},
+    {"id":"me-mina","name":"MINA","url":"https://www.mina.news/feed/","lang":"cnr"},
+    {"id":"me-birn","name":"Balkan Insight","url":"https://balkaninsight.com/category/bi/montenegro/feed/","lang":"en"}
+  ],
+  "mk": [
+    {"id":"mk-a1on","name":"A1on","url":"https://a1on.mk/feed/","lang":"mk"},
+    {"id":"mk-slobodenpecat","name":"Sloboden Pečat","url":"https://www.slobodenpecat.mk/feed/","lang":"mk"},
+    {"id":"mk-360","name":"360 stepeni","url":"https://360stepeni.mk/feed/","lang":"mk"},
+    {"id":"mk-alsat","name":"Alsat","url":"https://alsat.mk/feed/","lang":"sq"},
+    {"id":"mk-meta","name":"Meta.mk","url":"https://meta.mk/en/feed/","lang":"en"},
+    {"id":"mk-portalb","name":"Portalb","url":"https://portalb.mk/feed/","lang":"sq"}
+  ],
+  "al": [
+    {"id":"al-reporter","name":"Reporter.al","url":"https://www.reporter.al/feed/","lang":"sq"},
+    {"id":"al-balkanweb","name":"BalkanWeb","url":"https://www.balkanweb.com/feed/","lang":"sq"},
+    {"id":"al-euronews","name":"Euronews Albania","url":"https://euronews.al/feed/","lang":"sq"},
+    {"id":"al-euronews-en","name":"Euronews Albania","url":"https://euronews.al/en/feed/","lang":"en"},
+    {"id":"al-tiranatimes","name":"Tirana Times","url":"https://www.tiranatimes.com/feed/","lang":"en"}
+  ],
+  "xk": [
+    {"id":"xk-koha","name":"Koha","url":"https://www.koha.net/rss","lang":"sq"},
+    {"id":"xk-telegrafi","name":"Telegrafi","url":"https://telegrafi.com/feed/","lang":"sq"},
+    {"id":"xk-rferl","name":"Radio Evropa e Lirë","url":"https://www.evropaelire.org/api/","lang":"sq"},
+    {"id":"xk-radiokim","name":"Radio KIM","url":"https://www.radiokim.net/rss","lang":"sr"},
+    {"id":"xk-birn","name":"Balkan Insight","url":"https://balkaninsight.com/category/bi/kosovo/feed/","lang":"en"}
+  ],
+  "ee": [
+    {"id":"ee-err","name":"ERR","url":"https://www.err.ee/rss","lang":"et"},
+    {"id":"ee-postimees","name":"Postimees","url":"https://www.postimees.ee/rss","lang":"et"},
+    {"id":"ee-err-en","name":"ERR News","url":"https://news.err.ee/rss","lang":"en"},
+    {"id":"ee-err-ru","name":"ERR","url":"https://rus.err.ee/rss","lang":"ru"},
+    {"id":"ee-err-sport","name":"ERR Sport","url":"https://sport.err.ee/rss","lang":"et","topic":"sports"},
+    {"id":"ee-aripaev","name":"Äripäev","url":"https://www.aripaev.ee/rss","lang":"et","topic":"business"}
+  ],
+  "lv": [
+    {"id":"lv-lsm","name":"LSM","url":"https://www.lsm.lv/rss/","lang":"lv"},
+    {"id":"lv-delfi","name":"Delfi","url":"https://www.delfi.lv/rss/index.xml","lang":"lv"},
+    {"id":"lv-tvnet","name":"TVNET","url":"https://www.tvnet.lv/rss","lang":"lv"},
+    {"id":"lv-lsm-en","name":"LSM English","url":"https://eng.lsm.lv/rss/","lang":"en"},
+    {"id":"lv-lsm-ru","name":"Rus.LSM","url":"https://rus.lsm.lv/rss/","lang":"ru"}
+  ],
+  "lt": [
+    {"id":"lt-lrt","name":"LRT","url":"https://www.lrt.lt/?rss","lang":"lt"},
+    {"id":"lt-lrt-en","name":"LRT English","url":"https://www.lrt.lt/en/news-in-english?rss","lang":"en"},
+    {"id":"lt-lrt-ru","name":"LRT","url":"https://www.lrt.lt/ru/novosti?rss","lang":"ru"},
+    {"id":"lt-vz","name":"Verslo žinios","url":"https://www.vz.lt/rss","lang":"lt","topic":"business"},
+    {"id":"lt-lrt-sport","name":"LRT","url":"https://www.lrt.lt/naujienos/sportas?rss","lang":"lt","topic":"sports"}
+  ],
+  "ua": [
+    {"id":"ua-ukrinform","name":"Ukrinform","url":"https://www.ukrinform.ua/rss/block-lastnews","lang":"uk"},
+    {"id":"ua-rferl","name":"Радіо Свобода","latin":"Radio Svoboda","url":"https://www.radiosvoboda.org/api/","lang":"uk"},
+    {"id":"ua-nv","name":"NV","url":"https://nv.ua/ukr/rss/all.xml","lang":"uk"},
+    {"id":"ua-zn","name":"Дзеркало тижня","latin":"ZN.UA","url":"https://zn.ua/ukr/rss/full.rss","lang":"uk"},
+    {"id":"ua-bbc","name":"BBC News Україна","latin":"BBC News Ukrainian","url":"https://feeds.bbci.co.uk/ukrainian/rss.xml","lang":"uk"},
+    {"id":"ua-liga","name":"LIGA.net","url":"https://news.liga.net/ua/all/rss.xml","lang":"uk"},
+    {"id":"ua-kyivindependent","name":"The Kyiv Independent","url":"https://kyivindependent.com/news-archive/rss/","lang":"en"},
+    {"id":"ua-interfax-en","name":"Interfax-Ukraine","url":"https://en.interfax.com.ua/news/last.rss","lang":"en"},
+    {"id":"ua-liga-biz","name":"LIGA.net","url":"https://biz.liga.net/ua/all/rss.xml","lang":"uk","topic":"business"},
+    {"id":"ua-ukrinform-sport","name":"Ukrinform","url":"https://www.ukrinform.ua/rss/rubric-sports","lang":"uk","topic":"sports"},
+    {"id":"ua-mezha","name":"Mezha","url":"https://mezha.net/ua/feed/","lang":"uk"},
+    {"id":"ua-ukrinform-culture","name":"Ukrinform","url":"https://www.ukrinform.ua/rss/rubric-culture","lang":"uk","topic":"entertainment"},
+    {"id":"ua-nv-ru","name":"NV","url":"https://nv.ua/rss/all.xml","lang":"ru"},
+    {"id":"ua-dev","name":"dev.ua","url":"https://dev.ua/rss","lang":"uk","topic":"technology"}
+  ],
+  "by": [
+    {"id":"by-zerkalo","name":"Zerkalo","url":"https://news.zerkalo.io/rss/all.rss","lang":"ru"},
+    {"id":"by-rferl","name":"Радыё Свабода","latin":"Radio Svaboda","url":"https://www.svaboda.org/api/","lang":"be"},
+    {"id":"by-belsat","name":"Belsat","url":"https://belsat.eu/rss","lang":"be"},
+    {"id":"by-reform","name":"Reform.news","url":"https://reform.news/feed","lang":"ru"},
+    {"id":"by-reform-en","name":"Reform.news","url":"https://reform.news/en/feed","lang":"en"},
+    {"id":"by-devby","name":"dev.by","url":"https://devby.io/rss","lang":"ru","topic":"technology"}
+  ],
+  "md": [
+    {"id":"md-protv","name":"Pro TV Chișinău","url":"https://protv.md/rss","lang":"ro"},
+    {"id":"md-zdg","name":"Ziarul de Gardă","url":"https://www.zdg.md/feed/","lang":"ro"},
+    {"id":"md-newsmaker","name":"NewsMaker","url":"https://newsmaker.md/ro/feed/","lang":"ro"},
+    {"id":"md-newsmaker-ru","name":"NewsMaker","url":"https://newsmaker.md/feed/","lang":"ru"},
+    {"id":"md-rferl","name":"Europa Liberă Moldova","url":"https://www.europalibera.md/api/","lang":"ro"},
+    {"id":"md-ipn","name":"IPN","url":"https://www.ipn.md/en/feed/","lang":"en"}
+  ],
+  "ru": [
+    {"id":"ru-meduza","name":"Meduza","url":"https://meduza.io/rss/all","lang":"ru"},
+    {"id":"ru-bbc","name":"BBC News Русская служба","latin":"BBC News Russian","url":"https://feeds.bbci.co.uk/russian/rss.xml","lang":"ru"},
+    {"id":"ru-novaya","name":"Новая газета Европа","latin":"Novaya Gazeta Europe","url":"https://novayagazeta.eu/feed/rss","lang":"ru"},
+    {"id":"ru-theins","name":"The Insider","url":"https://theins.ru/feed","lang":"ru"},
+    {"id":"ru-kommersant","name":"Коммерсантъ","latin":"Kommersant","url":"https://www.kommersant.ru/RSS/news.xml","lang":"ru"},
+    {"id":"ru-moscowtimes","name":"The Moscow Times","url":"https://www.themoscowtimes.com/rss/news","lang":"en"},
+    {"id":"ru-meduza-en","name":"Meduza","url":"https://meduza.io/rss/en/all","lang":"en"},
+    {"id":"ru-kommersant-business","name":"Коммерсантъ","latin":"Kommersant","url":"https://www.kommersant.ru/RSS/section-business.xml","lang":"ru","topic":"business"},
+    {"id":"ru-championat","name":"Чемпионат","latin":"Championat","url":"https://www.championat.com/rss/news/","lang":"ru","topic":"sports"},
+    {"id":"ru-3dnews","name":"3DNews","url":"https://3dnews.ru/news/rss","lang":"ru","topic":"technology"},
+    {"id":"ru-nplus1","name":"N + 1","url":"https://nplus1.ru/rss","lang":"ru","topic":"science"},
+    {"id":"ru-kommersant-culture","name":"Коммерсантъ","latin":"Kommersant","url":"https://www.kommersant.ru/RSS/section-culture.xml","lang":"ru","topic":"entertainment"}
+  ],
+  "ge": [
+    {"id":"ge-rferl","name":"რადიო თავისუფლება","latin":"Radio Tavisupleba","url":"https://www.radiotavisupleba.ge/api/","lang":"ka"},
+    {"id":"ge-netgazeti","name":"ნეტგაზეთი","latin":"Netgazeti","url":"https://netgazeti.ge/feed/","lang":"ka"},
+    {"id":"ge-tabula","name":"ტაბულა","latin":"Tabula","url":"https://tabula.ge/rss","lang":"ka"},
+    {"id":"ge-civil","name":"Civil Georgia","url":"https://civil.ge/feed","lang":"en"},
+    {"id":"ge-ocmedia","name":"OC Media","url":"https://oc-media.org/rss/","lang":"en"}
+  ],
+  "am": [
+    {"id":"am-rferl","name":"Ազատություն","latin":"Azatutyun","url":"https://www.azatutyun.am/api/","lang":"hy"},
+    {"id":"am-hetq","name":"Հետք","latin":"Hetq","url":"https://hetq.am/hy/rss","lang":"hy"},
+    {"id":"am-aravot","name":"Առավոտ","latin":"Aravot","url":"https://www.aravot.am/feed/","lang":"hy"},
+    {"id":"am-hetq-en","name":"Hetq","url":"https://hetq.am/en/rss","lang":"en"},
+    {"id":"am-newsam","name":"NEWS.am","url":"https://news.am/eng/rss/","lang":"en"}
+  ],
+  "az": [
+    {"id":"az-rferl","name":"Azadlıq Radiosu","url":"https://www.azadliq.org/api/","lang":"az"},
+    {"id":"az-meydan","name":"Meydan TV","url":"https://www.meydan.tv/az/feed/","lang":"az"},
+    {"id":"az-modern","name":"Modern.az","url":"https://modern.az/rss","lang":"az"},
+    {"id":"az-meydan-en","name":"Meydan TV","url":"https://www.meydan.tv/en/feed/","lang":"en"},
+    {"id":"az-meydan-ru","name":"Meydan TV","url":"https://www.meydan.tv/ru/feed/","lang":"ru"}
+  ],
+  "tr": [
+    {"id":"tr-bianet","name":"Bianet","url":"https://bianet.org/rss/bianet","lang":"tr"},
+    {"id":"tr-bbc","name":"BBC News Türkçe","url":"https://feeds.bbci.co.uk/turkce/rss.xml","lang":"tr"},
+    {"id":"tr-cumhuriyet","name":"Cumhuriyet","url":"https://www.cumhuriyet.com.tr/rss","lang":"tr"},
+    {"id":"tr-karar","name":"Karar","url":"https://www.karar.com/service/rss.php","lang":"tr"},
+    {"id":"tr-medyascope","name":"Medyascope","url":"https://medyascope.tv/feed/","lang":"tr"},
+    {"id":"tr-bianet-en","name":"Bianet English","url":"https://bianet.org/rss/english","lang":"en"},
+    {"id":"tr-turkishminute","name":"Turkish Minute","url":"https://www.turkishminute.com/feed/","lang":"en"},
+    {"id":"tr-hurriyet-en","name":"Hürriyet Daily News","url":"https://www.hurriyetdailynews.com/rss.aspx","lang":"en"},
+    {"id":"tr-bloomberght","name":"Bloomberg HT","url":"https://www.bloomberght.com/rss","lang":"tr","topic":"business"},
+    {"id":"tr-haberturk-sport","name":"Habertürk","url":"https://www.haberturk.com/rss/spor.xml","lang":"tr","topic":"sports"},
+    {"id":"tr-webrazzi","name":"Webrazzi","url":"https://webrazzi.com/feed/","lang":"tr","topic":"technology"},
+    {"id":"tr-beyazperde","name":"Beyazperde","url":"https://www.beyazperde.com/rss/haberler.xml","lang":"tr","topic":"entertainment"},
+    {"id":"tr-indyturk","name":"Independent Türkçe","url":"https://www.indyturk.com/rss.xml","lang":"tr"}
+  ],
+  "kz": [
+    {"id":"kz-kursiv-kk","name":"Kursiv","url":"https://kz.kursiv.media/kk/feed/","lang":"kk"},
+    {"id":"kz-rferl-kk","name":"Азаттық","latin":"Azattyq","url":"https://www.azattyq.org/api/","lang":"kk"},
+    {"id":"kz-vlast","name":"Власть","latin":"Vlast","url":"https://vlast.kz/feed/","lang":"ru"},
+    {"id":"kz-rferl-ru","name":"Радио Азаттык","latin":"Azattyq Asia","url":"https://www.azattyqasia.org/api/","lang":"ru"},
+    {"id":"kz-tengri-en","name":"Tengrinews","url":"https://en.tengrinews.kz/news.rss","lang":"en"},
+    {"id":"kz-timesca","name":"The Times of Central Asia","url":"https://timesca.com/category/kazakhstan/feed/","lang":"en"},
+    {"id":"kz-inbusiness","name":"inbusiness.kz","url":"https://inbusiness.kz/ru/rss","lang":"ru"},
+    {"id":"kz-sports","name":"Sports.kz","url":"https://sports.kz/rss","lang":"ru","topic":"sports"},
+    {"id":"kz-profit","name":"Profit.kz","url":"https://profit.kz/rss/","lang":"ru","topic":"technology"}
+  ],
+  "uz": [
+    {"id":"uz-gazeta","name":"Gazeta.uz","url":"https://www.gazeta.uz/rss/","lang":"uz"},
+    {"id":"uz-kun","name":"Kun.uz","url":"https://kun.uz/news/rss","lang":"uz"},
+    {"id":"uz-daryo","name":"Daryo","url":"https://daryo.uz/feed/","lang":"uz"},
+    {"id":"uz-gazeta-ru","name":"Gazeta.uz","url":"https://www.gazeta.uz/ru/rss/","lang":"ru"},
+    {"id":"uz-gazeta-en","name":"Gazeta.uz","url":"https://www.gazeta.uz/en/rss/","lang":"en"},
+    {"id":"uz-kun-en","name":"Kun.uz","url":"https://kun.uz/en/news/rss","lang":"en"},
+    {"id":"uz-spot","name":"Spot","url":"https://www.spot.uz/ru/rss/","lang":"ru","topic":"business"}
+  ],
+  "kg": [
+    {"id":"kg-rferl","name":"Азаттык","latin":"Azattyk","url":"https://www.azattyk.org/api/","lang":"ky"},
+    {"id":"kg-24kg","name":"24.kg","url":"https://24.kg/rss/","lang":"ru"},
+    {"id":"kg-kaktus","name":"Kaktus.media","url":"https://kaktus.media/?rss","lang":"ru"},
+    {"id":"kg-24kg-en","name":"24.kg","url":"https://24.kg/english/rss/","lang":"en"},
+    {"id":"kg-economist","name":"Economist.kg","url":"https://economist.kg/rss","lang":"ru"},
+    {"id":"kg-24-ky","name":"24.kg","url":"https://24.kg/kyrgyzcha/rss/","lang":"ky"},
+    {"id":"kg-tazabek","name":"Tazabek","url":"https://www.tazabek.kg/rss/","lang":"ru","topic":"business"}
+  ],
+  "tj": [
+    {"id":"tj-rferl","name":"Радиои Озодӣ","latin":"Radio Ozodi","url":"https://www.ozodi.org/api/","lang":"tg"},
+    {"id":"tj-asiaplus-tg","name":"Asia-Plus","url":"https://asiaplus.news/tg/feed/","lang":"tg"},
+    {"id":"tj-asiaplus","name":"Asia-Plus","url":"https://asiaplus.news/feed/","lang":"ru"},
+    {"id":"tj-asiaplus-en","name":"Asia-Plus","url":"https://asiaplus.news/en/feed/","lang":"en"}
+  ],
+  "tm": [
+    {"id":"tm-rferl","name":"Azatlyk Radiosy","url":"https://www.azathabar.com/api/","lang":"tk"},
+    {"id":"tm-turkmennews","name":"Turkmen.news","url":"https://turkmen.news/feed/","lang":"ru"},
+    {"id":"tm-timesca","name":"The Times of Central Asia","url":"https://timesca.com/category/turkmenistan/feed/","lang":"en"}
+  ],
+  "mn": [
+    {"id":"mn-ikon","name":"iKon.mn","url":"https://ikon.mn/rss","lang":"mn"},
+    {"id":"mn-arslan","name":"Arslan.mn","url":"https://arslan.mn/rss","lang":"mn"},
+    {"id":"mn-weekly","name":"Mongolia Weekly","url":"https://www.mongoliaweekly.org/blog-feed.xml","lang":"en"}
+  ]
+}

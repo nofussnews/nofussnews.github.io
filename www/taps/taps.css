@@ -1,0 +1,81 @@
+@font-face { font-family: "Schibsted"; src: url("../fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+:root { color-scheme: light; --red: #c4161c; }
+body { background: #ffc814; color: #141414; font: 1rem/1.4 "Schibsted", system-ui, sans-serif; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #0a6cff; outline-offset: 2px; }
+
+#game { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; gap: 1rem; max-width: 26rem; margin: auto; padding: 1.5rem; }
+h1 { font-size: 3.75rem; line-height: 0.98; font-weight: 850; letter-spacing: -0.04em; }
+#game > p { font-size: 1.25rem; margin-bottom: 0.5rem; }
+#game > .note { font-size: 0.9375rem; margin-top: 1rem; }
+#game.result { background: none; }
+body:has(.result) { background: #f3f2ef; }
+.big { display: block; width: 100%; min-height: 3.25rem; padding: 0.9rem 1rem; border-radius: 0.625rem; background: #141414; color: #fff; font-weight: 700; text-align: center; text-decoration: none; line-height: 1.4; }
+.line { background: none; color: #141414; box-shadow: inset 0 0 0 1.5px #9b9b98; }
+.red { background: var(--red); }
+.tiny { display: block; margin: 0 auto; min-height: 2.75rem; padding: 0 0.75rem; font-size: 0.8125rem; color: #6b6b6b; text-decoration: underline; }
+
+/* The imaginary app */
+#game.playing { padding: 0; max-width: none; }
+.phone { position: relative; width: 100%; height: 100dvh; overflow: hidden; background: #fff; font-family: system-ui, -apple-system, sans-serif; }
+@media (min-width: 30rem) and (min-height: 30rem) {
+  .phone { width: 24.375rem; height: min(52rem, 94dvh); margin: auto; border: 0.625rem solid #141414; border-radius: 3rem; }
+}
+.count { position: absolute; z-index: 3; left: 50%; top: max(0.625rem, env(safe-area-inset-top)); translate: -50% 0; padding: 0.375rem 1rem; border-radius: 2rem; background: #141414; color: #fff; font-weight: 700; pointer-events: none; }
+.page { padding-top: calc(max(0.625rem, env(safe-area-inset-top)) + 2.5rem); }
+.mast { display: flex; align-items: center; justify-content: space-between; padding: 0.625rem 1rem; }
+.mast b { font: 900 1.5rem/1 Didot, "Playfair Display", Georgia, serif; }
+.sub { background: var(--red); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.4rem 0.6rem; border-radius: 0.2rem; }
+.breaking { background: var(--red); color: #fff; font-size: 0.8125rem; font-weight: 600; padding: 0.55rem 1rem; }
+.paper > img { display: block; width: 100%; height: 13rem; object-fit: cover; }
+.headline { display: block; padding: 0.875rem 1rem 0; font: 700 1.5rem/1.17 Georgia, serif; text-align: start; }
+.by { padding: 0.5rem 1rem; font-size: 0.8125rem; color: #6b6b6b; }
+.ad { margin: 0.25rem 1rem; padding: 0.5rem 1rem 1rem; background: linear-gradient(100deg, #ffcf33, #ff8a1f); border-radius: 0.25rem; }
+.ad small { display: block; font-size: 0.6875rem; }
+.ad b { font-size: 1.375rem; }
+.more { display: flex; gap: 0.75rem; padding: 0.75rem 1rem; font: 1.0625rem/1.22 Georgia, serif; }
+.more img { width: 5.5rem; height: 4rem; object-fit: cover; }
+.story { padding: 0.625rem 1rem; font: 1.0625rem/1.5 Georgia, serif; }
+.wall { position: absolute; inset: auto 0 0; padding: 9rem 1.25rem 2.5rem; background: linear-gradient(#fff0, #fff 35%); text-align: center; }
+.wall h2 { font: 700 1.75rem/1.12 Georgia, serif; }
+.wall p { margin: 0.5rem 0 0.875rem; color: #555; }
+
+.layer { position: absolute; inset: 0; z-index: 2; background: rgb(0 0 0 / 42%); transition: background 0.2s; }
+.layer.none { display: none; }
+.layer.clear, .layer.leaving { background: none; }
+.layer.clear { pointer-events: none; }
+.layer.clear > * { pointer-events: auto; }
+.layer h2 { font-size: 1.375rem; line-height: 1.18; letter-spacing: -0.015em; }
+.layer p { margin-top: 0.5rem; font-size: 0.9375rem; color: #4c4c4c; }
+.alert { position: absolute; left: 50%; top: 50%; width: 18rem; margin-left: -9rem; translate: 0 -50%; padding: 1.25rem; border-radius: 1.5rem; background: #f7f7f8; animation: pop 0.25s ease-out; }
+.alert h2 { font-size: 1.0625rem; }
+.pair { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.pair button { flex: 1 1 6rem; min-height: 2.75rem; padding: 0 0.5rem; border-radius: 1.5rem; background: #e4e4e8; font-weight: 600; font-size: 0.9375rem; }
+.sheet { position: absolute; inset: auto 0 0; padding: 1.5rem 1.25rem 1.5rem; border-radius: 1.125rem 1.125rem 0 0; background: #fff; animation: rise 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.layer .big { margin-top: 0.75rem; }
+.layer .tiny { margin-top: 0.5rem; }
+.field { margin-top: 0.75rem; padding: 0.8rem 1rem; border-radius: 0.5rem; background: #f1f1f1; color: #6b6b6b; }
+.close { position: absolute; right: 0.375rem; top: 0.375rem; width: 2.75rem; height: 2.75rem; font-size: 1.5rem; line-height: 1; color: #757575; }
+.price { margin-top: 1rem; padding: 0.875rem 1rem; border: 2px solid var(--red); border-radius: 0.625rem; }
+.price b { display: block; font-size: 1.625rem; }
+.full { position: absolute; inset: 0; background: #fff; animation: rise 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.sign { padding: 6.5rem 1.375rem 0; }
+.sign .close { top: 3.25rem; }
+.sign h2 { font: 700 1.875rem/1.12 Georgia, serif; }
+.promo { display: flex; flex-direction: column; justify-content: space-between; padding: 8rem 1.5rem 5rem; background: linear-gradient(165deg, #5a1fff, #d42a72 62%, #c65a12); color: #fff; }
+.layer .promo h2 { font-size: 4.5rem; line-height: 0.88; font-weight: 900; letter-spacing: -0.05em; }
+.layer .promo p { color: #fff; font-size: 1.25rem; font-weight: 600; }
+.promo .big { border-radius: 2rem; background: #fff; color: #141414; }
+.skip { position: absolute; right: 1rem; top: 3.75rem; min-height: 2.75rem; padding: 0 1rem; border-radius: 1.5rem; background: rgb(0 0 0 / 55%); font-weight: 600; font-size: 0.875rem; }
+.video { position: absolute; right: 0.75rem; bottom: 4rem; width: 15rem; border-radius: 0.625rem; overflow: hidden; background: #000; box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 40%); animation: pop 0.25s ease-out; }
+.video img { display: block; width: 100%; height: 8.5rem; object-fit: cover; opacity: 0.85; }
+.video small { position: absolute; left: 0.6rem; bottom: 0.5rem; color: #fff; font-weight: 700; }
+.video .close { right: 0; top: 0; color: #fff; text-shadow: 0 0 4px #000; }
+.gone { transition: transform 0.26s ease-in, opacity 0.26s; transform: translate(40%, -30%) rotate(16deg); opacity: 0; }
+.no { animation: shake 0.3s; }
+@keyframes pop { from { transform: scale(1.12); opacity: 0; } }
+@keyframes rise { from { transform: translateY(100%); } }
+@keyframes shake { 25% { transform: translateX(-7px); } 75% { transform: translateX(7px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }

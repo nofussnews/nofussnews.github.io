@@ -1,0 +1,248 @@
+{
+  "gb": [
+    {"id":"gb-bbc","name":"BBC News","url":"https://feeds.bbci.co.uk/news/uk/rss.xml","lang":"en"},
+    {"id":"gb-bbc-top","name":"BBC News","url":"https://feeds.bbci.co.uk/news/rss.xml","lang":"en"},
+    {"id":"gb-sky","name":"Sky News","url":"https://feeds.skynews.com/feeds/rss/uk.xml","lang":"en"},
+    {"id":"gb-independent","name":"The Independent","url":"https://www.independent.co.uk/news/uk/rss","lang":"en"},
+    {"id":"gb-channel4","name":"Channel 4 News","url":"https://www.channel4.com/news/feed","lang":"en"},
+    {"id":"gb-scotsman","name":"The Scotsman","url":"https://www.scotsman.com/rss","lang":"en"},
+    {"id":"gb-nationcymru","name":"Nation.Cymru","url":"https://nation.cymru/feed/","lang":"en"},
+    {"id":"gb-bbc-cymru","name":"BBC Cymru Fyw","url":"https://feeds.bbci.co.uk/cymrufyw/rss.xml","lang":"cy"},
+    {"id":"gb-bbc-politics","name":"BBC News","url":"https://feeds.bbci.co.uk/news/politics/rss.xml","lang":"en","topic":"politics"},
+    {"id":"gb-bbc-business","name":"BBC News","url":"https://feeds.bbci.co.uk/news/business/rss.xml","lang":"en","topic":"business"},
+    {"id":"gb-bbc-technology","name":"BBC News","url":"https://feeds.bbci.co.uk/news/technology/rss.xml","lang":"en","topic":"technology"},
+    {"id":"gb-bbc-health","name":"BBC News","url":"https://feeds.bbci.co.uk/news/health/rss.xml","lang":"en","topic":"health"},
+    {"id":"gb-bbc-entertainment","name":"BBC News","url":"https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml","lang":"en","topic":"entertainment"},
+    {"id":"gb-bbc-sport","name":"BBC Sport","url":"https://feeds.bbci.co.uk/sport/rss.xml","lang":"en","topic":"sports"},
+    {"id":"gb-bbc-gd","name":"BBC Naidheachdan","url":"https://feeds.bbci.co.uk/naidheachdan/rss.xml","lang":"gd","skip":"Naidheachdan \\d"}
+  ],
+  "ie": [
+    {"id":"ie-rte","name":"RTÉ News","url":"https://www.rte.ie/feeds/rss/?index=/news/","lang":"en"},
+    {"id":"ie-irishtimes","name":"The Irish Times","url":"https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?from=0&size=20","lang":"en"},
+    {"id":"ie-thejournal","name":"The Journal","url":"https://www.thejournal.ie/feed/","lang":"en"},
+    {"id":"ie-irishexaminer","name":"Irish Examiner","url":"https://www.irishexaminer.com/feed/35-top_news.xml","lang":"en"},
+    {"id":"ie-tuairisc","name":"Tuairisc.ie","url":"https://tuairisc.ie/feed/","lang":"ga"},
+    {"id":"ie-rte-business","name":"RTÉ News","url":"https://www.rte.ie/feeds/rss/?index=/news/business/","lang":"en","topic":"business"},
+    {"id":"ie-rte-sport","name":"RTÉ Sport","url":"https://www.rte.ie/feeds/rss/?index=/sport/","lang":"en","topic":"sports"},
+    {"id":"ie-rte-ga","name":"RTÉ Nuacht","url":"https://www.rte.ie/feeds/rss/?index=/news/nuacht/","lang":"ga"}
+  ],
+  "fr": [
+    {"id":"fr-lemonde","name":"Le Monde","url":"https://www.lemonde.fr/rss/une.xml","lang":"fr"},
+    {"id":"fr-franceinfo","name":"Franceinfo","url":"https://www.franceinfo.fr/titres.rss","lang":"fr"},
+    {"id":"fr-lefigaro","name":"Le Figaro","url":"https://www.lefigaro.fr/rss/figaro_actualites.xml","lang":"fr"},
+    {"id":"fr-ouestfrance","name":"Ouest-France","url":"https://www.ouest-france.fr/rss/une","lang":"fr"},
+    {"id":"fr-lacroix","name":"La Croix","url":"https://www.la-croix.com/feeds/rss/site.xml","lang":"fr"},
+    {"id":"fr-20minutes","name":"20 Minutes","url":"https://www.20minutes.fr/feeds/rss-une.xml","lang":"fr"},
+    {"id":"fr-rfi-en","name":"RFI","url":"https://www.rfi.fr/en/france/rss","lang":"en"},
+    {"id":"fr-lemonde-en","name":"Le Monde in English","url":"https://www.lemonde.fr/en/rss/une.xml","lang":"en"},
+    {"id":"fr-lemonde-politics","name":"Le Monde","url":"https://www.lemonde.fr/politique/rss_full.xml","lang":"fr","topic":"politics"},
+    {"id":"fr-lesechos-business","name":"Les Echos","url":"https://services.lesechos.fr/rss/les-echos-economie.xml","lang":"fr","topic":"business"},
+    {"id":"fr-numerama-tech","name":"Numerama","url":"https://www.numerama.com/feed/","lang":"fr","topic":"technology"},
+    {"id":"fr-lemonde-culture","name":"Le Monde","url":"https://www.lemonde.fr/culture/rss_full.xml","lang":"fr","topic":"entertainment"},
+    {"id":"fr-franceinfo-sport","name":"Franceinfo","url":"https://www.franceinfo.fr/sports.rss","lang":"fr","topic":"sports"}
+  ],
+  "de": [
+    {"id":"de-tagesschau","name":"Tagesschau","url":"https://www.tagesschau.de/index~rss2.xml","lang":"de"},
+    {"id":"de-zdf","name":"ZDFheute","url":"https://www.zdfheute.de/rss/zdf/nachrichten","lang":"de"},
+    {"id":"de-spiegel","name":"Der Spiegel","url":"https://www.spiegel.de/schlagzeilen/tops/index.rss","lang":"de"},
+    {"id":"de-sz","name":"Süddeutsche Zeitung","url":"https://rss.sueddeutsche.de/rss/Topthemen","lang":"de"},
+    {"id":"de-faz","name":"Frankfurter Allgemeine","url":"https://www.faz.net/rss/aktuell/","lang":"de"},
+    {"id":"de-dlf","name":"Deutschlandfunk","url":"https://www.deutschlandfunk.de/nachrichten-100.rss","lang":"de"},
+    {"id":"de-dw-en","name":"DW","url":"https://rss.dw.com/rdf/rss-en-ger","lang":"en"},
+    {"id":"de-thelocal","name":"The Local Germany","url":"https://feeds.thelocal.com/rss/de","lang":"en"},
+    {"id":"de-tagesschau-business","name":"Tagesschau","url":"https://www.tagesschau.de/wirtschaft/index~rss2.xml","lang":"de","topic":"business"},
+    {"id":"de-heise-tech","name":"heise online","url":"https://www.heise.de/rss/heise-atom.xml","lang":"de","topic":"technology"},
+    {"id":"de-spiegel-culture","name":"Der Spiegel","url":"https://www.spiegel.de/kultur/index.rss","lang":"de","topic":"entertainment"},
+    {"id":"de-sportschau","name":"Sportschau","url":"https://www.sportschau.de/index~rss2.xml","lang":"de","topic":"sports"}
+  ],
+  "es": [
+    {"id":"es-elpais","name":"El País","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada","lang":"es"},
+    {"id":"es-elmundo","name":"El Mundo","url":"https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml","lang":"es"},
+    {"id":"es-lavanguardia","name":"La Vanguardia","url":"https://www.lavanguardia.com/rss/home.xml","lang":"es"},
+    {"id":"es-eldiario","name":"elDiario.es","url":"https://www.eldiario.es/rss/","lang":"es"},
+    {"id":"es-europapress","name":"Europa Press","url":"https://www.europapress.es/rss/rss.aspx","lang":"es"},
+    {"id":"es-ara","name":"Ara","url":"https://www.ara.cat/rss/","lang":"ca"},
+    {"id":"es-nosdiario","name":"Nós Diario","url":"https://www.nosdiario.gal/rss/","lang":"gl"},
+    {"id":"es-elpais-en","name":"El País in English","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada","lang":"en"},
+    {"id":"es-thelocal","name":"The Local Spain","url":"https://feeds.thelocal.com/rss/es","lang":"en"},
+    {"id":"es-elpais-business","name":"El País","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada","lang":"es","topic":"business"},
+    {"id":"es-elpais-tech","name":"El País","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada","lang":"es","topic":"technology"},
+    {"id":"es-elpais-culture","name":"El País","url":"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada","lang":"es","topic":"entertainment"},
+    {"id":"es-marca","name":"Marca","url":"https://e00-marca.uecdn.es/rss/portada.xml","lang":"es","topic":"sports"},
+    {"id":"es-berria","name":"Berria","url":"https://www.berria.eus/uploads/feeds/feed_berria_eu.xml","lang":"eu"}
+  ],
+  "it": [
+    {"id":"it-rainews","name":"Rai News","url":"https://www.rainews.it/rss/tutti","lang":"it"},
+    {"id":"it-ansa","name":"ANSA","url":"https://www.ansa.it/sito/ansait_rss.xml","lang":"it"},
+    {"id":"it-repubblica","name":"la Repubblica","url":"https://www.repubblica.it/rss/homepage/rss2.0.xml","lang":"it"},
+    {"id":"it-lastampa","name":"La Stampa","url":"https://www.lastampa.it/rss/copertina.xml","lang":"it"},
+    {"id":"it-adnkronos","name":"Adnkronos","url":"https://www.adnkronos.com/RSS_PrimaPagina.xml","lang":"it"},
+    {"id":"it-sole24","name":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com/rss/italia.xml","lang":"it"},
+    {"id":"it-ansa-en","name":"ANSA English","url":"https://www.ansa.it/english/news/english_nr_rss.xml","lang":"en"},
+    {"id":"it-thelocal","name":"The Local Italy","url":"https://feeds.thelocal.com/rss/it","lang":"en"},
+    {"id":"it-agi-politics","name":"AGI","url":"https://www.agi.it/politica/rss","lang":"it","topic":"politics"},
+    {"id":"it-sole24-business","name":"Il Sole 24 Ore","url":"https://www.ilsole24ore.com/rss/economia.xml","lang":"it","topic":"business"},
+    {"id":"it-puntoinformatico-tech","name":"Punto Informatico","url":"https://www.punto-informatico.it/feed/","lang":"it","topic":"technology"},
+    {"id":"it-agi-entertainment","name":"AGI","url":"https://www.agi.it/spettacolo/rss","lang":"it","topic":"entertainment"},
+    {"id":"it-rainews-sport","name":"Rai News","url":"https://www.rainews.it/rss/sport","lang":"it","topic":"sports"}
+  ],
+  "pt": [
+    {"id":"pt-rtp","name":"RTP Notícias","url":"https://www.rtp.pt/noticias/rss/pais","lang":"pt"},
+    {"id":"pt-observador","name":"Observador","url":"https://observador.pt/feed/","lang":"pt"},
+    {"id":"pt-eco","name":"ECO","url":"https://eco.sapo.pt/feed/","lang":"pt","topic":"business"},
+    {"id":"pt-portugalresident","name":"Portugal Resident","url":"https://www.portugalresident.com/feed/","lang":"en"},
+    {"id":"pt-portugalnews","name":"The Portugal News","url":"https://www.theportugalnews.com/rss","lang":"en"},
+    {"id":"pt-rtp-sport","name":"RTP Notícias","url":"https://www.rtp.pt/noticias/rss/desporto","lang":"pt","topic":"sports"},
+    {"id":"pt-rtp-culture","name":"RTP Notícias","url":"https://www.rtp.pt/noticias/rss/cultura","lang":"pt","topic":"entertainment"}
+  ],
+  "nl": [
+    {"id":"nl-nos","name":"NOS","url":"https://feeds.nos.nl/nosnieuwsalgemeen","lang":"nl"},
+    {"id":"nl-nu","name":"NU.nl","url":"https://www.nu.nl/rss/Algemeen","lang":"nl"},
+    {"id":"nl-nrc","name":"NRC","url":"https://www.nrc.nl/rss/","lang":"nl"},
+    {"id":"nl-rtl","name":"RTL Nieuws","url":"https://www.rtl.nl/rss.xml","lang":"nl"},
+    {"id":"nl-dutchnews","name":"DutchNews","url":"https://www.dutchnews.nl/feed/","lang":"en"},
+    {"id":"nl-nos-business","name":"NOS","url":"https://feeds.nos.nl/nosnieuwseconomie","lang":"nl","topic":"business"},
+    {"id":"nl-nos-tech","name":"NOS","url":"https://feeds.nos.nl/nosnieuwstech","lang":"nl","topic":"technology"},
+    {"id":"nl-nos-sport","name":"NOS Sport","url":"https://feeds.nos.nl/nossportalgemeen","lang":"nl","topic":"sports"}
+  ],
+  "be": [
+    {"id":"be-vrt","name":"VRT NWS","url":"https://www.vrt.be/vrtnws/nl.rss.articles.xml","lang":"nl"},
+    {"id":"be-nieuwsblad","name":"Het Nieuwsblad","url":"https://www.nieuwsblad.be/rss","lang":"nl"},
+    {"id":"be-bruzz","name":"BRUZZ","url":"https://www.bruzz.be/rss.xml","lang":"nl"},
+    {"id":"be-rtbf","name":"RTBF Info","url":"https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml?source=internal","lang":"fr"},
+    {"id":"be-lesoir","name":"Le Soir","url":"https://www.lesoir.be/rss2/2/cible_principale","lang":"fr"},
+    {"id":"be-lalibre","name":"La Libre Belgique","url":"https://www.lalibre.be/arc/outboundfeeds/rss/?outputType=xml","lang":"fr"},
+    {"id":"be-brf","name":"BRF Nachrichten","url":"https://brf.be/feed/","lang":"de"},
+    {"id":"be-brusselstimes","name":"The Brussels Times","url":"https://api.brusselstimes.com/feed","lang":"en"},
+    {"id":"be-bulletin","name":"The Bulletin","url":"https://www.thebulletin.be/rss.xml","lang":"en"}
+  ],
+  "lu": [
+    {"id":"lu-rtl","name":"RTL Lëtzebuerg","url":"https://www.rtl.lu/rss/headlines","lang":"lb"},
+    {"id":"lu-rtl-fr","name":"RTL Infos","url":"https://infos.rtl.lu/rss/headlines","lang":"fr"},
+    {"id":"lu-wort","name":"Luxemburger Wort","url":"https://www.wort.lu/rss","lang":"de"},
+    {"id":"lu-virgule","name":"Virgule","url":"https://www.virgule.lu/rss","lang":"fr"},
+    {"id":"lu-rtl-en","name":"RTL Today","url":"https://today.rtl.lu/rss/headlines","lang":"en"},
+    {"id":"lu-luxtimes","name":"Luxembourg Times","url":"https://www.luxtimes.lu/rss","lang":"en"}
+  ],
+  "ch": [
+    {"id":"ch-srf","name":"SRF News","url":"https://www.srf.ch/news/bnf/rss/1890","lang":"de"},
+    {"id":"ch-tagesanzeiger","name":"Tages-Anzeiger","url":"https://partner-feeds.publishing.tamedia.ch/rss/tagesanzeiger/schweiz","lang":"de"},
+    {"id":"ch-nzz","name":"NZZ","url":"https://www.nzz.ch/schweiz.rss","lang":"de"},
+    {"id":"ch-rts","name":"RTS Info","url":"https://www.rts.ch/info/suisse/?format=rss/news","lang":"fr"},
+    {"id":"ch-letemps","name":"Le Temps","url":"https://www.letemps.ch/articles.rss","lang":"fr"},
+    {"id":"ch-rsi","name":"RSI Info","url":"https://www.rsi.ch/info/svizzera/?f=rss","lang":"it"},
+    {"id":"ch-swissinfo","name":"SWI swissinfo.ch","url":"https://cdn.prod.swi-services.ch/rss/eng/rssxml/top-news/rss","lang":"en"},
+    {"id":"ch-thelocal","name":"The Local Switzerland","url":"https://feeds.thelocal.com/rss/ch","lang":"en"},
+    {"id":"ch-srf-business","name":"SRF News","url":"https://www.srf.ch/news/bnf/rss/1926","lang":"de","topic":"business"},
+    {"id":"ch-srf-sport","name":"SRF Sport","url":"https://www.srf.ch/sport/bnf/rss/718","lang":"de","topic":"sports"}
+  ],
+  "at": [
+    {"id":"at-orf","name":"ORF","url":"https://rss.orf.at/oesterreich.xml","lang":"de"},
+    {"id":"at-derstandard","name":"Der Standard","url":"https://www.derstandard.at/rss/inland","lang":"de"},
+    {"id":"at-nachrichten","name":"OÖ Nachrichten","url":"https://www.nachrichten.at/storage/rss/rss/nachrichten.xml","lang":"de"},
+    {"id":"at-thelocal","name":"The Local Austria","url":"https://feeds.thelocal.com/rss/at","lang":"en"},
+    {"id":"at-derstandard-business","name":"Der Standard","url":"https://www.derstandard.at/rss/wirtschaft","lang":"de","topic":"business"},
+    {"id":"at-orf-science","name":"ORF Science","url":"https://rss.orf.at/science.xml","lang":"de","topic":"science"}
+  ],
+  "dk": [
+    {"id":"dk-dr","name":"DR Nyheder","url":"https://www.dr.dk/nyheder/service/feeds/indland","lang":"da"},
+    {"id":"dk-politiken","name":"Politiken","url":"https://politiken.dk/rss/senestenyt.rss","lang":"da"},
+    {"id":"dk-berlingske","name":"Berlingske","url":"https://www.berlingske.dk/content/rss","lang":"da"},
+    {"id":"dk-jp","name":"Jyllands-Posten","url":"https://newsletter-proxy.aws.jyllands-posten.dk/v1/top-stories/jyllands-posten.dk","lang":"da"},
+    {"id":"dk-cphpost","name":"The Copenhagen Post","url":"https://cphpost.dk/feed/","lang":"en"},
+    {"id":"dk-thelocal","name":"The Local Denmark","url":"https://feeds.thelocal.com/rss/dk","lang":"en"},
+    {"id":"dk-dr-business","name":"DR Nyheder","url":"https://www.dr.dk/nyheder/service/feeds/penge","lang":"da","topic":"business"},
+    {"id":"dk-dr-sport","name":"DR Sporten","url":"https://www.dr.dk/nyheder/service/feeds/sporten","lang":"da","topic":"sports"}
+  ],
+  "no": [
+    {"id":"no-nrk","name":"NRK","url":"https://www.nrk.no/toppsaker.rss","lang":"no"},
+    {"id":"no-vg","name":"VG","url":"https://www.vg.no/rss/feed","lang":"no"},
+    {"id":"no-aftenposten","name":"Aftenposten","url":"https://www.aftenposten.no/rss","lang":"no"},
+    {"id":"no-tv2","name":"TV 2","url":"https://www.tv2.no/rss/nyheter","lang":"no"},
+    {"id":"no-newsinenglish","name":"News in English Norway","url":"https://www.newsinenglish.no/feed/","lang":"en"},
+    {"id":"no-e24-business","name":"E24","url":"https://e24.no/rss","lang":"no","topic":"business"},
+    {"id":"no-nrk-sport","name":"NRK Sport","url":"https://www.nrk.no/sport/toppsaker.rss","lang":"no","topic":"sports"}
+  ],
+  "se": [
+    {"id":"se-svt","name":"SVT Nyheter","url":"https://www.svt.se/nyheter/inrikes/rss.xml","lang":"sv"},
+    {"id":"se-sr","name":"Sveriges Radio Ekot","url":"https://api.sr.se/api/rss/program/83?format=145","lang":"sv"},
+    {"id":"se-dn","name":"Dagens Nyheter","url":"https://www.dn.se/rss/","lang":"sv"},
+    {"id":"se-svd","name":"Svenska Dagbladet","url":"https://www.svd.se/feed/articles.rss","lang":"sv"},
+    {"id":"se-gp","name":"Göteborgs-Posten","url":"https://www.gp.se/rss","lang":"sv"},
+    {"id":"se-sr-en","name":"Radio Sweden","url":"https://api.sr.se/api/rss/program/2054","lang":"en"},
+    {"id":"se-thelocal","name":"The Local Sweden","url":"https://feeds.thelocal.com/rss/se","lang":"en"},
+    {"id":"se-di-business","name":"Dagens industri","url":"https://www.di.se/rss","lang":"sv","topic":"business"},
+    {"id":"se-svt-sport","name":"SVT Sport","url":"https://www.svt.se/sport/rss.xml","lang":"sv","topic":"sports"},
+    {"id":"se-svt-culture","name":"SVT Nyheter","url":"https://www.svt.se/kultur/rss.xml","lang":"sv","topic":"entertainment"}
+  ],
+  "fi": [
+    {"id":"fi-yle","name":"Yle","url":"https://yle.fi/rss/uutiset/paauutiset","lang":"fi"},
+    {"id":"fi-hs","name":"Helsingin Sanomat","url":"https://www.hs.fi/rss/suomi.xml","lang":"fi"},
+    {"id":"fi-mtv","name":"MTV Uutiset","url":"https://www.mtvuutiset.fi/api/feed/rss/uutiset_uusimmat","lang":"fi"},
+    {"id":"fi-hbl","name":"Hufvudstadsbladet","url":"https://www.hbl.fi/rss","lang":"sv"},
+    {"id":"fi-yle-en","name":"Yle News","url":"https://yle.fi/rss/news","lang":"en"},
+    {"id":"fi-hs-culture","name":"Helsingin Sanomat","url":"https://www.hs.fi/rss/kulttuuri.xml","lang":"fi","topic":"entertainment"},
+    {"id":"fi-yle-sport","name":"Yle Urheilu","url":"https://yle.fi/rss/urheilu","lang":"fi","topic":"sports"}
+  ],
+  "is": [
+    {"id":"is-ruv","name":"RÚV","url":"https://www.ruv.is/rss/innlent","lang":"is"},
+    {"id":"is-mbl","name":"Morgunblaðið","url":"https://www.mbl.is/feeds/innlent/","lang":"is"},
+    {"id":"is-heimildin","name":"Heimildin","url":"https://heimildin.is/rss/","lang":"is"},
+    {"id":"is-ruv-en","name":"RÚV English","url":"https://www.ruv.is/rss/english","lang":"en"},
+    {"id":"is-icelandreview","name":"Iceland Review","url":"https://www.icelandreview.com/feed/","lang":"en"}
+  ],
+  "mt": [
+    {"id":"mt-timesofmalta","name":"Times of Malta","url":"https://timesofmalta.com/rss","lang":"en"},
+    {"id":"mt-lovinmalta","name":"Lovin Malta","url":"https://lovinmalta.com/feed/","lang":"en"},
+    {"id":"mt-theshift","name":"The Shift News","url":"https://theshiftnews.com/feed/","lang":"en"}
+  ],
+  "mc": [
+    {"id":"mc-monacolife","name":"Monaco Life","url":"https://www.monacolife.net/feed/","lang":"en"}
+  ],
+  "sm": [
+    {"id":"sm-rtv","name":"San Marino RTV","url":"https://www.sanmarinortv.sm/rss.xml","lang":"it"},
+    {"id":"sm-libertas","name":"Libertas","url":"https://www.libertas.sm/feed/","lang":"it"}
+  ],
+  "va": [
+    {"id":"va-vaticannews","name":"Vatican News","url":"https://www.vaticannews.va/en.rss.xml","lang":"en"},
+    {"id":"va-vaticannews-it","name":"Vatican News","url":"https://www.vaticannews.va/it.rss.xml","lang":"it"},
+    {"id":"va-crux","name":"Crux","url":"https://cruxnow.com/feed/","lang":"en"}
+  ],
+  "ad": [
+    {"id":"ad-diari","name":"Diari d'Andorra","url":"https://www.diariandorra.ad/rss/home.xml","lang":"ca"},
+    {"id":"ad-altaveu","name":"Altaveu","url":"https://www.altaveu.com/uploads/feeds/feed_altaveu_ca.xml","lang":"ca"}
+  ],
+  "li": [
+    {"id":"li-liezeit","name":"Lie:zeit","url":"https://www.lie-zeit.li/feed/","lang":"de"},
+    {"id":"li-landesspiegel","name":"Landesspiegel","url":"https://www.landesspiegel.li/feed/","lang":"de"}
+  ],
+  "gi": [
+    {"id":"gi-chronicle","name":"Gibraltar Chronicle","url":"https://www.chronicle.gi/feed/","lang":"en"},
+    {"id":"gi-europasur","name":"Europa Sur","url":"https://www.europasur.es/rss/gibraltar/","lang":"es"}
+  ],
+  "fo": [
+    {"id":"fo-kvf","name":"Kringvarp Føroya","url":"https://kvf.fo/rss","lang":"fo"},
+    {"id":"fo-local","name":"Local.fo","url":"https://local.fo/feed/","lang":"en"}
+  ],
+  "gl": [
+    {"id":"gl-knr","name":"KNR","url":"https://knr.gl/rss","lang":"kl"},
+    {"id":"gl-knr-da","name":"KNR","url":"https://knr.gl/da/rss","lang":"da"}
+  ],
+  "cy": [
+    {"id":"cy-philenews","name":"Philenews","url":"https://www.philenews.com/feed/","lang":"el"},
+    {"id":"cy-politis","name":"Politis","url":"https://politis.com.cy/feed","lang":"el"},
+    {"id":"cy-yeniduzen","name":"Yenidüzen","url":"https://www.yeniduzen.com/rss","lang":"tr"},
+    {"id":"cy-cyprusmail","name":"Cyprus Mail","url":"https://cyprus-mail.com/feed/","lang":"en"},
+    {"id":"cy-incyprus","name":"in-cyprus","url":"https://in-cyprus.philenews.com/feed/","lang":"en"}
+  ],
+  "gr": [
+    {"id":"gr-ert","name":"ERT News","url":"https://www.ertnews.gr/feed/","lang":"el"},
+    {"id":"gr-tovima","name":"To Vima","url":"https://www.tovima.gr/feed/","lang":"el"},
+    {"id":"gr-in","name":"in.gr","url":"https://www.in.gr/feed/","lang":"el"},
+    {"id":"gr-efsyn","name":"Efimerida ton Syntakton","url":"https://www.efsyn.gr/rss.xml","lang":"el"},
+    {"id":"gr-tovima-en","name":"To Vima","url":"https://www.tovima.com/feed/","lang":"en"},
+    {"id":"gr-keeptalking","name":"Keep Talking Greece","url":"https://www.keeptalkinggreece.com/feed/","lang":"en"},
+    {"id":"gr-naftemporiki","name":"Naftemporiki","url":"https://www.naftemporiki.gr/feed/","lang":"el"},
+    {"id":"gr-sdna-sport","name":"SDNA","url":"https://www.sdna.gr/latest.xml","lang":"el","topic":"sports"}
+  ]
+}

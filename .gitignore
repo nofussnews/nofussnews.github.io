@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+
+# Built by ingest/build.mjs, published by the workflow
+/www/data/
+/www/s/
+
+# What the model has already been asked, carried between runs
+/.cache/

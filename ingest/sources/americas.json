@@ -1,0 +1,312 @@
+{
+  "us": [
+    {"id":"us-nyt-top","name":"The New York Times","url":"https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml","lang":"en"},
+    {"id":"us-abc-top","name":"ABC News","url":"https://abcnews.com/abcnews/topstories","lang":"en"},
+    {"id":"us-cbs-top","name":"CBS News","url":"https://www.cbsnews.com/latest/rss/main","lang":"en"},
+    {"id":"us-nbc","name":"NBC News","url":"https://feeds.nbcnews.com/nbcnews/public/news","lang":"en"},
+    {"id":"us-npr","name":"NPR","url":"https://feeds.npr.org/1003/rss.xml","lang":"en"},
+    {"id":"us-pbs","name":"PBS News","url":"https://www.pbs.org/newshour/feeds/rss/headlines","lang":"en"},
+    {"id":"us-nyt","name":"The New York Times","url":"https://rss.nytimes.com/services/xml/rss/nyt/US.xml","lang":"en"},
+    {"id":"us-cbs","name":"CBS News","url":"https://www.cbsnews.com/latest/rss/us","lang":"en"},
+    {"id":"us-abc","name":"ABC News","url":"https://abcnews.com/abcnews/usheadlines","lang":"en"},
+    {"id":"us-propublica","name":"ProPublica","url":"https://www.propublica.org/feeds/propublica/main","lang":"en"},
+    {"id":"us-laopinion","name":"La Opinión","url":"https://laopinion.com/feed/","lang":"es"},
+    {"id":"us-politico","name":"Politico","url":"https://rss.politico.com/politics-news.xml","lang":"en","topic":"politics"},
+    {"id":"us-nyt-business","name":"The New York Times","url":"https://rss.nytimes.com/services/xml/rss/nyt/Business.xml","lang":"en","topic":"business"},
+    {"id":"us-ars","name":"Ars Technica","url":"https://feeds.arstechnica.com/arstechnica/index","lang":"en","topic":"technology"},
+    {"id":"us-verge","name":"The Verge","url":"https://www.theverge.com/rss/index.xml","lang":"en","topic":"technology"},
+    {"id":"us-cbssports","name":"CBS Sports","url":"https://www.cbssports.com/rss/headlines/","lang":"en","topic":"sports","skip":"/betting/"},
+    {"id":"us-variety","name":"Variety","url":"https://variety.com/feed/","lang":"en","topic":"entertainment"},
+    {"id":"us-sciencenews","name":"Science News","url":"https://www.sciencenews.org/feed","lang":"en","topic":"science"},
+    {"id":"us-kff","name":"KFF Health News","url":"https://kffhealthnews.org/feed/","lang":"en","topic":"health"},
+    {"id":"us-icn","name":"Inside Climate News","url":"https://insideclimatenews.org/feed/","lang":"en","topic":"environment"}
+  ],
+  "ca": [
+    {"id":"ca-cbc","name":"CBC News","url":"https://www.cbc.ca/webfeed/rss/rss-canada","lang":"en"},
+    {"id":"ca-global","name":"Global News","url":"https://globalnews.ca/canada/feed/","lang":"en"},
+    {"id":"ca-globe","name":"The Globe and Mail","url":"https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/","lang":"en"},
+    {"id":"ca-ctv","name":"CTV News","url":"https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml","lang":"en"},
+    {"id":"ca-radiocanada","name":"Radio-Canada","url":"https://ici.radio-canada.ca/info/rss/info/a-la-une","lang":"fr"},
+    {"id":"ca-lapresse","name":"La Presse","url":"https://www.lapresse.ca/actualites/rss","lang":"fr"},
+    {"id":"ca-ledevoir","name":"Le Devoir","url":"https://www.ledevoir.com/rss/manchettes.xml","lang":"fr"},
+    {"id":"ca-globe-business","name":"The Globe and Mail","url":"https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/","lang":"en","topic":"business"},
+    {"id":"ca-lapresse-affaires","name":"La Presse","url":"https://www.lapresse.ca/affaires/rss","lang":"fr","topic":"business"},
+    {"id":"ca-cbc-sports","name":"CBC Sports","url":"https://www.cbc.ca/webfeed/rss/rss-sports","lang":"en","topic":"sports"},
+    {"id":"ca-lapresse-sports","name":"La Presse","url":"https://www.lapresse.ca/sports/rss","lang":"fr","topic":"sports"},
+    {"id":"ca-betakit","name":"BetaKit","url":"https://betakit.com/feed/","lang":"en","topic":"technology"},
+    {"id":"ca-cbc-arts","name":"CBC Arts","url":"https://www.cbc.ca/webfeed/rss/rss-arts","lang":"en","topic":"entertainment"},
+    {"id":"ca-lapresse-arts","name":"La Presse","url":"https://www.lapresse.ca/arts/rss","lang":"fr","topic":"entertainment"},
+    {"id":"ca-narwhal","name":"The Narwhal","url":"https://thenarwhal.ca/feed/","lang":"en","topic":"environment"}
+  ],
+  "mx": [
+    {"id":"mx-universal","name":"El Universal","url":"https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"mx-financiero","name":"El Financiero","url":"https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"mx-aristegui","name":"Aristegui Noticias","url":"https://editorial.aristeguinoticias.com/feed/","lang":"es"},
+    {"id":"mx-jornada","name":"La Jornada","url":"https://www.jornada.com.mx/rss/edicion.xml","lang":"es"},
+    {"id":"mx-reforma","name":"Reforma","url":"https://www.reforma.com/rss/portada.xml","lang":"es"},
+    {"id":"mx-mnd","name":"Mexico News Daily","url":"https://mexiconewsdaily.com/feed/","lang":"en"},
+    {"id":"mx-expansion-economia","name":"Expansión","url":"https://expansion.mx/rss/economia","lang":"es","topic":"business"},
+    {"id":"mx-eleconomista","name":"El Economista","url":"https://www.eleconomista.com.mx/rss/ultimas-noticias","lang":"es","topic":"business"},
+    {"id":"mx-xataka","name":"Xataka México","url":"https://www.xataka.com.mx/index.xml","lang":"es","topic":"technology"},
+    {"id":"mx-universal-deportes","name":"El Universal","url":"https://www.eluniversal.com.mx/arc/outboundfeeds/rss/category/deportes/?outputType=xml","lang":"es","topic":"sports"},
+    {"id":"mx-universal-espectaculos","name":"El Universal","url":"https://www.eluniversal.com.mx/arc/outboundfeeds/rss/category/espectaculos/?outputType=xml","lang":"es","topic":"entertainment"}
+  ],
+  "br": [
+    {"id":"br-folha","name":"Folha de S.Paulo","url":"https://feeds.folha.uol.com.br/emcimadahora/rss091.xml","lang":"pt"},
+    {"id":"br-agenciabrasil","name":"Agência Brasil","url":"https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml","lang":"pt"},
+    {"id":"br-cnn","name":"CNN Brasil","url":"https://www.cnnbrasil.com.br/feed/","lang":"pt"},
+    {"id":"br-bbc","name":"BBC News Brasil","url":"https://feeds.bbci.co.uk/portuguese/rss.xml","lang":"pt"},
+    {"id":"br-nexo","name":"Nexo Jornal","url":"https://www.nexojornal.com.br/rss.xml","lang":"pt"},
+    {"id":"br-apublica","name":"Agência Pública","url":"https://apublica.org/feed/","lang":"pt"},
+    {"id":"br-agenciabrasil-en","name":"Agência Brasil","url":"https://agenciabrasil.ebc.com.br/en/rss/ultimasnoticias/feed.xml","lang":"en"},
+    {"id":"br-folha-en","name":"Folha de S.Paulo","url":"https://feeds.folha.uol.com.br/internacional/en/rss091.xml","lang":"en"},
+    {"id":"br-poder360","name":"Poder360","url":"https://www.poder360.com.br/feed/","lang":"pt"},
+    {"id":"br-infomoney","name":"InfoMoney","url":"https://www.infomoney.com.br/feed/","lang":"pt","topic":"business"},
+    {"id":"br-tecnoblog","name":"Tecnoblog","url":"https://tecnoblog.net/feed/","lang":"pt","topic":"technology"},
+    {"id":"br-gazetaesportiva","name":"Gazeta Esportiva","url":"https://www.gazetaesportiva.com/feed/","lang":"pt","topic":"sports"},
+    {"id":"br-folha-ilustrada","name":"Folha de S.Paulo","url":"https://feeds.folha.uol.com.br/ilustrada/rss091.xml","lang":"pt","topic":"entertainment"},
+    {"id":"br-oeco","name":"((o))eco","url":"https://oeco.org.br/feed/","lang":"pt","topic":"environment"}
+  ],
+  "ar": [
+    {"id":"ar-lanacion","name":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"ar-clarin","name":"Clarín","url":"https://www.clarin.com/rss/lo-ultimo/","lang":"es"},
+    {"id":"ar-infobae","name":"Infobae","url":"https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"ar-pagina12","name":"Página/12","url":"https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"ar-eldiarioar","name":"elDiarioAR","url":"https://www.eldiarioar.com/rss","lang":"es"},
+    {"id":"ar-batimes","name":"Buenos Aires Times","url":"https://www.batimes.com.ar/feed","lang":"en"},
+    {"id":"ar-herald","name":"Buenos Aires Herald","url":"https://buenosairesherald.com/feed","lang":"en"},
+    {"id":"ar-cronista","name":"El Cronista","url":"https://www.cronista.com/files/rss/news.xml","lang":"es","topic":"business"},
+    {"id":"ar-lanacion-tec","name":"La Nación","url":"https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml","lang":"es","topic":"technology"},
+    {"id":"ar-ole","name":"Olé","url":"https://www.ole.com.ar/rss/ultimas-noticias/","lang":"es","topic":"sports"},
+    {"id":"ar-clarin-espectaculos","name":"Clarín","url":"https://www.clarin.com/rss/espectaculos/","lang":"es","topic":"entertainment"}
+  ],
+  "cl": [
+    {"id":"cl-latercera","name":"La Tercera","url":"https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"cl-cooperativa","name":"Cooperativa","url":"https://www.cooperativa.cl/noticias/site/tax/port/all/rss____1.xml","lang":"es"},
+    {"id":"cl-ciper","name":"CIPER","url":"https://www.ciperchile.cl/feed/","lang":"es"},
+    {"id":"cl-interferencia","name":"Interferencia","url":"https://interferencia.cl/rss.xml","lang":"es"},
+    {"id":"cl-latamreports","name":"Latin America Reports","url":"https://latinamericareports.com/tag/chile/feed/","lang":"en"},
+    {"id":"cl-theclinic","name":"The Clinic","url":"https://www.theclinic.cl/feed/","lang":"es"},
+    {"id":"cl-latercera-pulso","name":"La Tercera","url":"https://www.latercera.com/arc/outboundfeeds/rss/category/pulso/?outputType=xml","lang":"es","topic":"business"},
+    {"id":"cl-latercera-deportivo","name":"La Tercera","url":"https://www.latercera.com/arc/outboundfeeds/rss/category/el-deportivo/?outputType=xml","lang":"es","topic":"sports"}
+  ],
+  "co": [
+    {"id":"co-eltiempo","name":"El Tiempo","url":"https://www.eltiempo.com/rss/colombia.xml","lang":"es"},
+    {"id":"co-elespectador","name":"El Espectador","url":"https://www.elespectador.com/arc/outboundfeeds/discover/?outputType=xml","lang":"es"},
+    {"id":"co-caracol","name":"Caracol Radio","url":"https://caracol.com.co/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"co-lasillavacia","name":"La Silla Vacía","url":"https://www.lasillavacia.com/feed/","lang":"es","topic":"politics"},
+    {"id":"co-bogotapost","name":"The Bogotá Post","url":"https://thebogotapost.com/feed/","lang":"en"},
+    {"id":"co-colombiareports","name":"Colombia Reports","url":"https://colombiareports.com/feed/","lang":"en"},
+    {"id":"co-colombiaone","name":"Colombia One","url":"https://colombiaone.com/feed/","lang":"en"},
+    {"id":"co-larepublica","name":"La República","url":"https://www.larepublica.co/rss","lang":"es","topic":"business"},
+    {"id":"co-eltiempo-tec","name":"El Tiempo","url":"https://www.eltiempo.com/rss/tecnosfera.xml","lang":"es","topic":"technology"},
+    {"id":"co-eltiempo-deportes","name":"El Tiempo","url":"https://www.eltiempo.com/rss/deportes.xml","lang":"es","topic":"sports"},
+    {"id":"co-eltiempo-cultura","name":"El Tiempo","url":"https://www.eltiempo.com/rss/cultura.xml","lang":"es","topic":"entertainment"}
+  ],
+  "pe": [
+    {"id":"pe-elcomercio","name":"El Comercio","url":"https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"pe-rpp","name":"RPP Noticias","url":"https://rpp.pe/rss","lang":"es"},
+    {"id":"pe-larepublica","name":"La República","url":"https://www.larepublica.pe/rss/politica.xml","lang":"es","topic":"politics"},
+    {"id":"pe-andina-en","name":"Andina","url":"https://andina.pe/ingles/rss.aspx","lang":"en"},
+    {"id":"pe-gestion","name":"Gestión","url":"https://gestion.pe/arc/outboundfeeds/rss/category/economia/?outputType=xml","lang":"es","topic":"business"},
+    {"id":"pe-elcomercio-tec","name":"El Comercio","url":"https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml","lang":"es","topic":"technology"},
+    {"id":"pe-elcomercio-deportes","name":"El Comercio","url":"https://elcomercio.pe/arc/outboundfeeds/rss/category/deporte-total/?outputType=xml","lang":"es","topic":"sports"},
+    {"id":"pe-elcomercio-luces","name":"El Comercio","url":"https://elcomercio.pe/arc/outboundfeeds/rss/category/luces/?outputType=xml","lang":"es","topic":"entertainment"},
+    {"id":"pe-saludconlupa","name":"Salud con lupa","url":"https://saludconlupa.com/feed/","lang":"es","topic":"health"}
+  ],
+  "ve": [
+    {"id":"ve-efectococuyo","name":"Efecto Cocuyo","url":"https://efectococuyo.com/feed/","lang":"es"},
+    {"id":"ve-talcual","name":"TalCual","url":"https://talcualdigital.com/feed/","lang":"es"},
+    {"id":"ve-elpitazo","name":"El Pitazo","url":"https://elpitazo.net/feed/","lang":"es"},
+    {"id":"ve-cronicauno","name":"Crónica Uno","url":"https://cronica.uno/feed/","lang":"es"},
+    {"id":"ve-elnacional","name":"El Nacional","url":"https://www.elnacional.com/feed/","lang":"es"},
+    {"id":"ve-caracaschronicles","name":"Caracas Chronicles","url":"https://www.caracaschronicles.com/feed/","lang":"en"},
+    {"id":"ve-elnacional-deportes","name":"El Nacional","url":"https://www.elnacional.com/deportes/feed/","lang":"es","topic":"sports"},
+    {"id":"ve-elnacional-economia","name":"El Nacional","url":"https://www.elnacional.com/category/economia/feed/","lang":"es","topic":"business"}
+  ],
+  "ec": [
+    {"id":"ec-eluniverso","name":"El Universo","url":"https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"ec-elcomercio","name":"El Comercio","url":"https://www.elcomercio.com/feed/","lang":"es"},
+    {"id":"ec-elmercurio","name":"El Mercurio","url":"https://elmercurio.com.ec/feed/","lang":"es"},
+    {"id":"ec-cuencahighlife","name":"CuencaHighLife","url":"https://cuencahighlife.com/feed/","lang":"en"},
+    {"id":"ec-eluniverso-deportes","name":"El Universo","url":"https://www.eluniverso.com/arc/outboundfeeds/rss/category/deportes/?outputType=xml","lang":"es","topic":"sports"}
+  ],
+  "bo": [
+    {"id":"bo-eldeber","name":"El Deber","url":"https://www.eldeber.com.bo/rss/home.xml","lang":"es"},
+    {"id":"bo-rtp","name":"RTP Bolivia","url":"https://rtpbolivia.com.bo/feed/","lang":"es"},
+    {"id":"bo-verifica","name":"Bolivia Verifica","url":"https://boliviaverifica.bo/feed/","lang":"es"},
+    {"id":"bo-muywaso","name":"Muy Waso","url":"https://muywaso.com/feed/","lang":"es"}
+  ],
+  "py": [
+    {"id":"py-abc","name":"ABC Color","url":"https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"py-lanacion","name":"La Nación","url":"https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"py-asunciontimes","name":"The Asunción Times","url":"https://asunciontimes.com/feed/","lang":"en"},
+    {"id":"py-abc-deportes","name":"ABC Color","url":"https://www.abc.com.py/arc/outboundfeeds/rss/category/deportes/?outputType=xml","lang":"es","topic":"sports"}
+  ],
+  "uy": [
+    {"id":"uy-ladiaria","name":"la diaria","url":"https://ladiaria.com.uy/feeds/articulos/","lang":"es"},
+    {"id":"uy-montevideo","name":"Montevideo Portal","url":"https://www.montevideo.com.uy/anxml.aspx?58","lang":"es"},
+    {"id":"uy-multimedio","name":"Grupo R Multimedio","url":"https://grupormultimedio.com/feed/","lang":"es"}
+  ],
+  "gy": [
+    {"id":"gy-kaieteur","name":"Kaieteur News","url":"https://www.kaieteurnewsonline.com/feed/","lang":"en"},
+    {"id":"gy-demerara","name":"Demerara Waves","url":"https://demerarawaves.com/feed/","lang":"en"},
+    {"id":"gy-inews","name":"INews Guyana","url":"https://www.inewsguyana.com/feed/","lang":"en"}
+  ],
+  "sr": [
+    {"id":"sr-starnieuws","name":"Starnieuws","url":"https://www.starnieuws.com/rss/starnieuws.rss","lang":"nl"},
+    {"id":"sr-dwt","name":"de Ware Tijd","url":"https://dwtonline.com/feed/","lang":"nl"},
+    {"id":"sr-herald","name":"Suriname Herald","url":"https://www.srherald.com/feed/","lang":"nl"}
+  ],
+  "gt": [
+    {"id":"gt-prensalibre","name":"Prensa Libre","url":"https://www.prensalibre.com/feed/","lang":"es"},
+    {"id":"gt-lahora","name":"La Hora","url":"https://lahora.gt/feed/","lang":"es"},
+    {"id":"gt-ocote","name":"Agencia Ocote","url":"https://agenciaocote.com/feed/","lang":"es"},
+    {"id":"gt-concriterio","name":"Con Criterio","url":"https://concriterio.gt/feed/","lang":"es"}
+  ],
+  "hn": [
+    {"id":"hn-proceso","name":"Proceso Digital","url":"https://proceso.hn/feed/","lang":"es"},
+    {"id":"hn-contracorriente","name":"Contracorriente","url":"https://contracorriente.red/feed/","lang":"es"},
+    {"id":"hn-progreso","name":"Radio Progreso","url":"https://radioprogresohn.net/feed/","lang":"es"},
+    {"id":"hn-hondudiario","name":"Hondudiario","url":"https://hondudiario.com/feed/","lang":"es"}
+  ],
+  "sv": [
+    {"id":"sv-ultimahora","name":"Última Hora","url":"https://ultimahora.sv/feed/","lang":"es"},
+    {"id":"sv-colatino","name":"Diario Co Latino","url":"https://diariocolatino.com/feed/","lang":"es"},
+    {"id":"sv-gatoencerrado","name":"GatoEncerrado","url":"https://gatoencerrado.news/feed/","lang":"es"},
+    {"id":"sv-alharaca","name":"Alharaca","url":"https://alharaca.sv/feed/","lang":"es"}
+  ],
+  "ni": [
+    {"id":"ni-divergentes","name":"Divergentes","url":"https://www.divergentes.com/feed/","lang":"es"},
+    {"id":"ni-investiga","name":"Nicaragua Investiga","url":"https://nicaraguainvestiga.com/feed/","lang":"es"},
+    {"id":"ni-mosaico","name":"Mosaico CSI","url":"https://mosaicocsi.com/feed/","lang":"es"},
+    {"id":"ni-havanatimes","name":"Havana Times","url":"https://havanatimes.org/category/nicaragua/feed/","lang":"en"}
+  ],
+  "cr": [
+    {"id":"cr-nacion","name":"La Nación","url":"https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"cr-delfino","name":"Delfino.cr","url":"https://delfino.cr/feed","lang":"es"},
+    {"id":"cr-observador","name":"El Observador","url":"https://observador.cr/feed/","lang":"es"},
+    {"id":"cr-ticotimes","name":"The Tico Times","url":"https://ticotimes.net/feed/","lang":"en"},
+    {"id":"cr-financiero","name":"El Financiero","url":"https://www.elfinancierocr.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es","topic":"business"},
+    {"id":"cr-nacion-deporte","name":"La Nación","url":"https://www.nacion.com/arc/outboundfeeds/rss/category/puro-deporte/?outputType=xml","lang":"es","topic":"sports"}
+  ],
+  "pa": [
+    {"id":"pa-prensa","name":"La Prensa","url":"https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"pa-estrella","name":"La Estrella de Panamá","url":"https://www.laestrella.com.pa/rss/home.xml","lang":"es"},
+    {"id":"pa-tvn","name":"TVN Noticias","url":"https://www.tvn-2.com/rss","lang":"es"},
+    {"id":"pa-newsroom","name":"Newsroom Panama","url":"https://newsroompanama.com/feed/","lang":"en"}
+  ],
+  "bz": [
+    {"id":"bz-bbn","name":"Breaking Belize News","url":"https://www.breakingbelizenews.com/feed/","lang":"en"},
+    {"id":"bz-sanpedrosun","name":"The San Pedro Sun","url":"https://www.sanpedrosun.com/feed/","lang":"en"},
+    {"id":"bz-amandala","name":"Amandala","url":"https://amandala.com.bz/news/feed/","lang":"en"}
+  ],
+  "cu": [
+    {"id":"cu-14ymedio","name":"14ymedio","url":"https://www.14ymedio.com/rss/","lang":"es","skip":"/blogs/juegos/"},
+    {"id":"cu-eltoque","name":"elTOQUE","url":"https://eltoque.com/feed","lang":"es"},
+    {"id":"cu-ddc","name":"Diario de Cuba","url":"https://diariodecuba.com/rss.xml","lang":"es"},
+    {"id":"cu-oncuba","name":"OnCuba News","url":"https://oncubanews.com/feed/","lang":"es"},
+    {"id":"cu-havanatimes","name":"Havana Times","url":"https://havanatimes.org/category/cuba/feed/","lang":"en"}
+  ],
+  "do": [
+    {"id":"do-diariolibre","name":"Diario Libre","url":"https://www.diariolibre.com/rss/portada.xml","lang":"es"},
+    {"id":"do-eldia","name":"El Día","url":"https://eldia.com.do/feed/","lang":"es"},
+    {"id":"do-sin","name":"Noticias SIN","url":"https://noticiassin.com/feed/","lang":"es"},
+    {"id":"do-dominicantoday","name":"Dominican Today","url":"https://dominicantoday.com/feed/","lang":"en"},
+    {"id":"do-diariolibre-economia","name":"Diario Libre","url":"https://www.diariolibre.com/rss/economia.xml","lang":"es","topic":"business"},
+    {"id":"do-diariolibre-deportes","name":"Diario Libre","url":"https://www.diariolibre.com/rss/deportes.xml","lang":"es","topic":"sports"}
+  ],
+  "ht": [
+    {"id":"ht-vantbef","name":"Vant Bèf Info","url":"https://www.vantbefinfo.com/feed/","lang":"fr"},
+    {"id":"ht-juno7","name":"Juno7","url":"https://www.juno7.ht/feed/","lang":"fr"},
+    {"id":"ht-rezonodwes","name":"Rezo Nòdwès","url":"https://rezonodwes.com/feed/","lang":"fr"},
+    {"id":"ht-haitiantimes","name":"The Haitian Times","url":"https://haitiantimes.com/feed/","lang":"en"},
+    {"id":"ht-haitilibre","name":"HaitiLibre","url":"https://www.haitilibre.com/rss-flash-en.xml","lang":"en"}
+  ],
+  "jm": [
+    {"id":"jm-gleaner","name":"The Gleaner","url":"https://jamaica-gleaner.com/feed/news.xml","lang":"en"},
+    {"id":"jm-observer","name":"Jamaica Observer","url":"https://www.jamaicaobserver.com/feed/","lang":"en"},
+    {"id":"jm-nationwide","name":"Nationwide News Network","url":"https://nationwideradiojm.com/feed/","lang":"en"},
+    {"id":"jm-gleaner-business","name":"The Gleaner","url":"https://jamaica-gleaner.com/feed/business.xml","lang":"en","topic":"business"},
+    {"id":"jm-observer-sports","name":"Jamaica Observer","url":"https://www.jamaicaobserver.com/category/sports/feed/","lang":"en","topic":"sports"}
+  ],
+  "tt": [
+    {"id":"tt-cnc3","name":"CNC3","url":"https://www.cnc3.co.tt/feed/","lang":"en"},
+    {"id":"tt-ttt","name":"TTT News","url":"https://ttt.live/feed/","lang":"en"}
+  ],
+  "bb": [
+    {"id":"bb-today","name":"Barbados Today","url":"https://barbadostoday.bb/feed/","lang":"en"},
+    {"id":"bb-starcom","name":"Starcom Network","url":"https://starcomnetwork.net/feed/","lang":"en"},
+    {"id":"bb-cbc","name":"CBC Barbados","url":"https://www.cbc.bb/feed/","lang":"en"}
+  ],
+  "bs": [
+    {"id":"bs-ournews","name":"Our News","url":"https://ournews.bs/feed/","lang":"en"},
+    {"id":"bs-zns","name":"ZNS","url":"https://znsbahamas.com/feed/","lang":"en"}
+  ],
+  "ag": [
+    {"id":"ag-antiguanews","name":"Antigua News","url":"https://antigua.news/feed/","lang":"en"}
+  ],
+  "dm": [
+    {"id":"dm-dno","name":"Dominica News Online","url":"https://dominicanewsonline.com/news/feed/","lang":"en"},
+    {"id":"dm-natureisle","name":"Nature Isle News","url":"https://natureisle.news/feed/","lang":"en"}
+  ],
+  "gd": [
+    {"id":"gd-nowgrenada","name":"NOW Grenada","url":"https://nowgrenada.com/feed/","lang":"en"}
+  ],
+  "kn": [
+    {"id":"kn-winn","name":"WINN FM","url":"https://winnmediaskn.com/feed/","lang":"en"},
+    {"id":"kn-timescaribbean","name":"Times Caribbean","url":"https://timescaribbeanonline.com/feed/","lang":"en"}
+  ],
+  "lc": [
+    {"id":"lc-times","name":"St. Lucia Times","url":"https://stluciatimes.com/feed/","lang":"en"},
+    {"id":"lc-voice","name":"The Voice","url":"https://thevoiceslu.com/feed/","lang":"en"}
+  ],
+  "vc": [
+    {"id":"vc-iwn","name":"iWitness News","url":"https://www.iwnsvg.com/feed/","lang":"en"},
+    {"id":"vc-onenews","name":"One News SVG","url":"https://onenewsstvincent.com/feed/","lang":"en"},
+    {"id":"vc-svt","name":"St Vincent Times","url":"https://www.stvincenttimes.com/feed/","lang":"en"}
+  ],
+  "pr": [
+    {"id":"pr-endi","name":"El Nuevo Día","url":"https://www.elnuevodia.com/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"pr-noticel","name":"NotiCel","url":"https://www.noticel.com/feed/","lang":"es"},
+    {"id":"pr-metro","name":"Metro Puerto Rico","url":"https://www.metro.pr/arc/outboundfeeds/rss/?outputType=xml","lang":"es"},
+    {"id":"pr-cpi","name":"Centro de Periodismo Investigativo","url":"https://periodismoinvestigativo.com/feed/","lang":"es"},
+    {"id":"pr-endi-en","name":"El Nuevo Día","url":"https://www.elnuevodia.com/arc/outboundfeeds/rss/category/english/?outputType=xml","lang":"en"},
+    {"id":"pr-sjds","name":"The San Juan Daily Star","url":"https://www.sanjuandailystar.com/blog-feed.xml","lang":"en"},
+    {"id":"pr-endi-negocios","name":"El Nuevo Día","url":"https://www.elnuevodia.com/arc/outboundfeeds/rss/category/negocios/?outputType=xml","lang":"es","topic":"business"},
+    {"id":"pr-endi-deportes","name":"El Nuevo Día","url":"https://www.elnuevodia.com/arc/outboundfeeds/rss/category/deportes/?outputType=xml","lang":"es","topic":"sports"}
+  ],
+  "aw": [
+    {"id":"aw-solodipueblo","name":"Solo di Pueblo","url":"https://solodipueblo.com/feed/","lang":"pap"},
+    {"id":"aw-caribischnetwerk","name":"Caribisch Netwerk","url":"https://caribischnetwerk.ntr.nl/feed/","lang":"nl"}
+  ],
+  "cw": [
+    {"id":"cw-paradisefm","name":"Paradise FM","url":"https://paradisefm.cw/feed/","lang":"nl"},
+    {"id":"cw-caribischnetwerk","name":"Caribisch Netwerk","url":"https://caribischnetwerk.ntr.nl/feed/","lang":"nl"},
+    {"id":"cw-nu","name":"Nu.cw","url":"https://nu.cw/feed/","lang":"nl"}
+  ],
+  "bm": [
+    {"id":"bm-bernews","name":"Bernews","url":"https://bernews.com/feed/","lang":"en"}
+  ],
+  "ky": [
+    {"id":"ky-cns","name":"Cayman News Service","url":"https://caymannewsservice.com/feed/","lang":"en"}
+  ],
+  "tc": [
+    {"id":"tc-magnetic","name":"Magnetic Media","url":"https://magneticmediatv.com/feed/","lang":"en"}
+  ],
+  "vg": [
+    {"id":"vg-bvinews","name":"BVI News","url":"https://bvinews.com/feed/","lang":"en"}
+  ],
+  "gf": [
+    {"id":"gf-guyaweb","name":"Guyaweb","url":"https://www.guyaweb.com/feed/","lang":"fr"}
+  ],
+  "gp": [
+    {"id":"gp-karibinfo","name":"Karib'Info","url":"https://www.karibinfo.com/feed/","lang":"fr"}
+  ],
+  "sx": [
+    {"id":"sx-721news","name":"721news","url":"https://www.721news.com/feed/","lang":"en"}
+  ],
+  "ai": [
+    {"id":"ai-focus","name":"Anguilla Focus","url":"https://www.anguillafocus.com/feed/","lang":"en"}
+  ]
+}

@@ -1,0 +1,92 @@
+name: Publish
+
+# Reads every feed, writes briefs for new stories and deploys the site. Then it
+# waits half an hour and starts itself again: GitHub's own timer runs late,
+# skips turns, and is switched off after 60 days without a commit.
+# Watch restarts the chain should it ever break.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  publish:
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # The last run's stories and briefs: no story is ever written twice.
+      - uses: actions/cache/restore@v6
+        with:
+          path: |
+            www/data
+            .cache
+          key: data-${{ github.run_id }}
+          restore-keys: data-
+      # Without the key the site still builds; cards show publishers' own words.
+      - run: node ingest/build.mjs
+        env:
+          BRIEF_API_KEY: ${{ secrets.BRIEF_API_KEY }}
+          SITE: https://${{ github.repository_owner }}.github.io/
+      # Also when the build gives up: the briefs it wrote are paid for.
+      - uses: actions/cache/save@v6
+        if: ${{ !cancelled() }}
+        with:
+          path: |
+            www/data
+            .cache
+          key: data-${{ github.run_id }}-${{ github.run_attempt }}
+      # Readers download the app again only when the app itself has changed.
+      - run: sed -i "s/RELEASE = \"dev\"/RELEASE = \"$(git rev-parse --short=12 HEAD:www)\"/" www/sw.js
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: www
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+  next:
+    needs: publish
+    # Also after a failure: the next run may well succeed.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    # This environment has a 30-minute wait timer, which uses no machine.
+    environment:
+      name: half-hour
+      deployment: false
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WORKFLOWS: repos/${{ github.repository }}/actions/workflows
+    steps:
+      - name: Start the next run, unless a newer one is on its way
+        run: |
+          newest() { gh api "$WORKFLOWS/publish.yml/runs?branch=main&per_page=1" --jq '.workflow_runs[0] | "\(.id) \(.created_at)"'; }
+          read -r id created <<< "$(newest)"
+          [ "$id" = "$GITHUB_RUN_ID" ] || exit 0
+          # Should the wait timer be missing, wait here: never loop without a pause.
+          left=$(( $(date -d "$created" +%s) + 1500 - $(date +%s) ))
+          if [ "$left" -gt 0 ]; then sleep "$left"; fi
+          read -r id created <<< "$(newest)"
+          [ "$id" = "$GITHUB_RUN_ID" ] || exit 0
+          gh api -X POST "$WORKFLOWS/publish.yml/dispatches" -f ref=main
+      - name: Keep the watch on
+        if: ${{ !cancelled() }}
+        run: gh api -X PUT "$WORKFLOWS/watch.yml/enable"

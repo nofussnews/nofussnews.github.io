@@ -1,0 +1,434 @@
+{
+  "dz": [
+    {"id":"dz-echorouk","name":"الشروق أونلاين","latin":"Echorouk Online","url":"https://www.echoroukonline.com/feed/","lang":"ar"},
+    {"id":"dz-ennahar","name":"النهار","latin":"Ennahar","url":"https://www.ennaharonline.com/feed/","lang":"ar"},
+    {"id":"dz-tsa","name":"TSA Algérie","url":"https://www.tsa-algerie.com/feed/","lang":"fr"},
+    {"id":"dz-matin","name":"Le Matin d'Algérie","url":"https://lematindalgerie.com/feed/","lang":"fr"},
+    {"id":"dz-maghreb-emergent","name":"Maghreb Émergent","url":"https://maghrebemergent.news/fr/feed/","lang":"fr"},
+    {"id":"dz-algerie360","name":"Algérie360","url":"https://www.algerie360.com/feed/","lang":"fr"},
+    {"id":"dz-algerie-eco","name":"Algérie Éco","url":"https://www.algerie-eco.com/feed/","lang":"fr","topic":"business"},
+    {"id":"dz-dzfoot","name":"DZfoot","url":"https://dzfoot.com/feed/","lang":"fr","topic":"sports"},
+    {"id":"dz-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/algeria/headlines.rdf","lang":"en"}
+  ],
+  "ao": [
+    {"id":"ao-opais","name":"O País","url":"https://opais.ao/feed/","lang":"pt"},
+    {"id":"ao-maka","name":"Maka Angola","url":"https://www.makaangola.org/feed/","lang":"pt"},
+    {"id":"ao-expansao","name":"Expansão","url":"https://expansao.co.ao/rss","lang":"pt","topic":"business"},
+    {"id":"ao-radioangola","name":"Rádio Angola","url":"https://www.radioangola.org/feed/","lang":"pt"},
+    {"id":"ao-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/angola/headlines.rdf","lang":"en"}
+  ],
+  "bj": [
+    {"id":"bj-24h","name":"24h au Bénin","url":"https://www.24haubenin.info/spip.php?page=backend","lang":"fr"},
+    {"id":"bj-lnt","name":"La Nouvelle Tribune","url":"https://lanouvelletribune.info/feed/","lang":"fr"},
+    {"id":"bj-webtv","name":"Bénin Web TV","url":"https://beninwebtv.com/feed/","lang":"fr"},
+    {"id":"bj-matinlibre","name":"Matin Libre","url":"https://matinlibre.com/feed/","lang":"fr"},
+    {"id":"bj-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/benin/headlines.rdf","lang":"en"}
+  ],
+  "bw": [
+    {"id":"bw-voice","name":"The Voice","url":"https://thevoicebw.com/feed/","lang":"en"},
+    {"id":"bw-weekendpost","name":"Weekend Post","url":"https://www.weekendpost.co.bw/feed/","lang":"en"},
+    {"id":"bw-gazette","name":"The Botswana Gazette","url":"https://www.thegazette.news/feed/","lang":"en"},
+    {"id":"bw-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/botswana/headlines.rdf","lang":"en"}
+  ],
+  "bf": [
+    {"id":"bf-lefaso","name":"LeFaso.net","url":"https://lefaso.net/spip.php?page=backend","lang":"fr"},
+    {"id":"bf-obs","name":"L’Observateur Paalga","url":"https://lobspaalga.com/feed/","lang":"fr"},
+    {"id":"bf-wakatsera","name":"Wakat Séra","url":"https://www.wakatsera.com/feed/","lang":"fr"},
+    {"id":"bf-libreinfo","name":"Libreinfo","url":"https://libreinfo.net/feed/","lang":"fr"}
+  ],
+  "bi": [
+    {"id":"bi-iwacu","name":"Iwacu","url":"https://www.iwacu-burundi.org/feed/","lang":"fr","skip":"casino"},
+    {"id":"bi-sos","name":"SOS Médias Burundi","url":"https://www.sosmediasburundi.org/feed/","lang":"fr"},
+    {"id":"bi-bbc-gahuza","name":"BBC Gahuza","url":"https://feeds.bbci.co.uk/gahuza/rss.xml","lang":"rn"},
+    {"id":"bi-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/burundi/headlines.rdf","lang":"en"}
+  ],
+  "cv": [
+    {"id":"cv-expresso","name":"Expresso das Ilhas","url":"https://expressodasilhas.cv/feed/","lang":"pt"},
+    {"id":"cv-anacao","name":"A Nação","url":"https://www.anacao.cv/feed/","lang":"pt"},
+    {"id":"cv-mindelinsite","name":"Mindel Insite","url":"https://mindelinsite.com/feed/","lang":"pt"}
+  ],
+  "cm": [
+    {"id":"cm-actu","name":"Actu Cameroun","url":"https://actucameroun.com/feed/","lang":"fr"},
+    {"id":"cm-jdc","name":"Journal du Cameroun","url":"https://www.journalducameroun.com/feed","lang":"fr"},
+    {"id":"cm-lebledparle","name":"Lebledparle","url":"https://www.lebledparle.com/feed/","lang":"fr"},
+    {"id":"cm-invest","name":"Investir au Cameroun","url":"https://www.investiraucameroun.com/feed/","lang":"fr","topic":"business"},
+    {"id":"cm-camfoot","name":"Camfoot","url":"https://www.camfoot.com/feed/","lang":"fr","topic":"sports"},
+    {"id":"cm-cna","name":"Cameroon News Agency","url":"https://cameroonnewsagency.com/feed/","lang":"en"},
+    {"id":"cm-mimimefo","name":"Mimi Mefo Info","url":"https://mimimefoinfos.com/feed/","lang":"en"},
+    {"id":"cm-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/cameroon/headlines.rdf","lang":"en"}
+  ],
+  "cf": [
+    {"id":"cf-ndekeluka","name":"Radio Ndeke Luka","url":"https://www.radiondekeluka.org/feed/","lang":"fr"},
+    {"id":"cf-corbeau","name":"Corbeau News","url":"https://corbeaunews-centrafrique.org/feed/","lang":"fr"},
+    {"id":"cf-oubangui","name":"Oubangui Médias","url":"https://oubanguimedias.com/feed/","lang":"fr"},
+    {"id":"cf-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/centralafricanrepublic/headlines.rdf","lang":"en"}
+  ],
+  "td": [
+    {"id":"td-tchadinfos","name":"Tchadinfos","url":"https://tchadinfos.com/feed/","lang":"fr"},
+    {"id":"td-alwihda","name":"Alwihda Info","url":"https://www.alwihdainfo.com/feed/","lang":"fr"},
+    {"id":"td-lepays","name":"Le Pays","url":"https://lepaystchad.com/feed/","lang":"fr"},
+    {"id":"td-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/chad/headlines.rdf","lang":"en"}
+  ],
+  "km": [
+    {"id":"km-infos","name":"Comores Infos","url":"https://www.comoresinfos.net/feed/","lang":"fr"},
+    {"id":"km-habari","name":"Habari za Comores","url":"https://www.habarizacomores.com/rss.xml","lang":"fr"},
+    {"id":"km-masiwa","name":"Masiwa","url":"https://masiwa-comores.com/feed","lang":"fr"}
+  ],
+  "cg": [
+    {"id":"cg-brazza","name":"Journal de Brazza","url":"https://www.journaldebrazza.com/feed","lang":"fr"},
+    {"id":"cg-vox","name":"Vox Congo","url":"https://vox.cg/feed/","lang":"fr"},
+    {"id":"cg-semaine","name":"La Semaine Africaine","url":"https://lasemaineafricaine.info/feed/","lang":"fr"},
+    {"id":"cg-allafrica-fr","name":"AllAfrica","url":"https://fr.allafrica.com/tools/headlines/rdf/congo_brazzaville/headlines.rdf","lang":"fr"}
+  ],
+  "cd": [
+    {"id":"cd-okapi","name":"Radio Okapi","url":"https://www.radiookapi.net/feed/","lang":"fr"},
+    {"id":"cd-actualite","name":"Actualité.cd","url":"https://actualite.cd/feed/","lang":"fr","skip":"1xbet|melbet|yellowbet|betwinner|megapari"},
+    {"id":"cd-politico","name":"Politico.cd","url":"https://www.politico.cd/feed/","lang":"fr"},
+    {"id":"cd-potentiel","name":"Le Potentiel","url":"https://lepotentiel.cd/feed","lang":"fr"},
+    {"id":"cd-prunelle","name":"La Prunelle RDC","url":"https://laprunellerdc.cd/feed/","lang":"fr"},
+    {"id":"cd-deskeco","name":"Desk Eco","url":"https://deskeco.com/rss.xml","lang":"fr","topic":"business"},
+    {"id":"cd-foot","name":"Foot RDC","url":"https://www.footrdc.com/feed/","lang":"fr","topic":"sports"},
+    {"id":"cd-bbc-swahili","name":"BBC Swahili","url":"https://feeds.bbci.co.uk/swahili/rss.xml","lang":"sw"},
+    {"id":"cd-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/congo_kinshasa/headlines.rdf","lang":"en"}
+  ],
+  "ci": [
+    {"id":"ci-aip","name":"AIP","url":"https://www.aip.ci/feed/","lang":"fr"},
+    {"id":"ci-linfodrome","name":"Linfodrome","url":"https://www.linfodrome.com/rss","lang":"fr"},
+    {"id":"ci-7info","name":"7info","url":"https://www.7info.ci/rss","lang":"fr"},
+    {"id":"ci-connection","name":"Connection Ivoirienne","url":"https://connectionivoirienne.net/feed/","lang":"fr"},
+    {"id":"ci-intelligent","name":"L'Intelligent d'Abidjan","url":"https://lintelligentdabidjan.info/news/feed/","lang":"fr"},
+    {"id":"ci-sport","name":"Sport Ivoire","url":"https://www.sport-ivoire.ci/rss.xml","lang":"fr","topic":"sports"}
+  ],
+  "dj": [
+    {"id":"dj-human-village","name":"Human Village","url":"https://human-village.org/spip.php?page=backend","lang":"fr"},
+    {"id":"dj-adi","name":"ADI","url":"https://www.adi.dj/rss","lang":"fr"},
+    {"id":"dj-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/djibouti/headlines.rdf","lang":"en"}
+  ],
+  "eg": [
+    {"id":"eg-almasry","name":"المصري اليوم","latin":"Al-Masry Al-Youm","url":"https://www.almasryalyoum.com/rss/rssfeeds","lang":"ar"},
+    {"id":"eg-cairo24","name":"القاهرة 24","latin":"Cairo 24","url":"https://www.cairo24.com/rss.aspx","lang":"ar","skip":"(^|[^ء-ي])(ال)?دعاء|تفسير (رؤية|حلم)|حظك اليوم"},
+    {"id":"eg-mada","name":"مدى مصر","latin":"Mada Masr","url":"https://www.madamasr.com/feed/","lang":"ar"},
+    {"id":"eg-elbalad","name":"صدى البلد","latin":"Sada Elbalad","url":"https://www.elbalad.news/rss.aspx","lang":"ar"},
+    {"id":"eg-daaarb","name":"درب","latin":"Daaarb","url":"https://daaarb.com/feed/","lang":"ar"},
+    {"id":"eg-borsa","name":"البورصة","latin":"Al Borsa","url":"https://www.alborsaanews.com/feed/","lang":"ar","topic":"business"},
+    {"id":"eg-mada-en","name":"Mada Masr","url":"https://www.madamasr.com/en/feed/","lang":"en"},
+    {"id":"eg-independent","name":"Egypt Independent","url":"https://www.egyptindependent.com/feed/","lang":"en"},
+    {"id":"eg-dne","name":"Daily News Egypt","url":"https://www.dailynewsegypt.com/feed/","lang":"en"},
+    {"id":"eg-streets","name":"Egyptian Streets","url":"https://egyptianstreets.com/feed/","lang":"en"},
+    {"id":"eg-dne-business","name":"Daily News Egypt","url":"https://www.dailynewsegypt.com/category/business/feed/","lang":"en","topic":"business"},
+    {"id":"eg-followict","name":"FollowICT","url":"https://followict.news/feed/","lang":"ar","topic":"technology"},
+    {"id":"eg-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/egypt/headlines.rdf","lang":"en"}
+  ],
+  "gq": [
+    {"id":"gq-rombe","name":"Diario Rombe","url":"https://diariorombe.es/feed/","lang":"es"},
+    {"id":"gq-ahora","name":"AhoraEG","url":"https://ahoraeg.com/feed/","lang":"es"},
+    {"id":"gq-real","name":"Real Equatorial Guinea","url":"https://realequatorialguinea.com/feed/","lang":"es"},
+    {"id":"gq-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/equatorialguinea/headlines.rdf","lang":"en"}
+  ],
+  "er": [
+    {"id":"er-awate","name":"Awate","url":"https://awate.com/feed/","lang":"en"},
+    {"id":"er-bbc-tigrinya","name":"BBC News ትግርኛ","latin":"BBC News Tigrinya","url":"https://feeds.bbci.co.uk/tigrinya/rss.xml","lang":"ti"},
+    {"id":"er-shabait","name":"Shabait","url":"https://shabait.com/category/news/feed/","lang":"en"}
+  ],
+  "sz": [
+    {"id":"sz-times","name":"Times of Eswatini","url":"https://www.times.co.sz/feed/","lang":"en"},
+    {"id":"sz-observer","name":"Eswatini Observer","url":"https://eswatiniobserver.com/feed/","lang":"en"},
+    {"id":"sz-inhlase","name":"Inhlase","url":"https://inhlase.com/feed/","lang":"en"},
+    {"id":"sz-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/eswatini/headlines.rdf","lang":"en"}
+  ],
+  "et": [
+    {"id":"et-reporter-am","name":"ሪፖርተር","latin":"Ethiopian Reporter","url":"https://www.ethiopianreporter.com/feed/","lang":"am"},
+    {"id":"et-bbc-amharic","name":"BBC News አማርኛ","latin":"BBC News Amharic","url":"https://feeds.bbci.co.uk/amharic/rss.xml","lang":"am"},
+    {"id":"et-wazema","name":"ዋዜማ","latin":"Wazema Radio","url":"https://wazemaradio.com/feed/","lang":"am"},
+    {"id":"et-bbc-afaanoromoo","name":"BBC News Afaan Oromoo","url":"https://feeds.bbci.co.uk/afaanoromoo/rss.xml","lang":"om"},
+    {"id":"et-bbc-tigrinya","name":"BBC News ትግርኛ","latin":"BBC News Tigrinya","url":"https://feeds.bbci.co.uk/tigrinya/rss.xml","lang":"ti"},
+    {"id":"et-fortune","name":"Addis Fortune","url":"https://addisfortune.news/feed/","lang":"en"},
+    {"id":"et-insight","name":"Ethiopia Insight","url":"https://www.ethiopia-insight.com/feed/","lang":"en"},
+    {"id":"et-birr","name":"Birr Metrics","url":"https://birrmetrics.com/feed/","lang":"en","topic":"business"},
+    {"id":"et-shega","name":"Shega","url":"https://shega.co/rss","lang":"en","topic":"technology"},
+    {"id":"et-soccer","name":"Soccer Ethiopia","url":"https://soccerethiopia.net/feed","lang":"am","topic":"sports"},
+    {"id":"et-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/ethiopia/headlines.rdf","lang":"en"}
+  ],
+  "ga": [
+    {"id":"ga-review","name":"Gabon Review","url":"https://www.gabonreview.com/feed/","lang":"fr"},
+    {"id":"ga-mediatime","name":"Gabon Media Time","url":"https://gabonmediatime.com/feed/","lang":"fr"},
+    {"id":"ga-actu","name":"GabonActu","url":"https://gabonactu.com/feed/","lang":"fr"},
+    {"id":"ga-union","name":"L'Union","url":"https://www.union.sonapresse.com/rss.xml","lang":"fr"}
+  ],
+  "gm": [
+    {"id":"gm-kerrfatou","name":"Kerr Fatou","url":"https://www.kerrfatou.com/feed","lang":"en"},
+    {"id":"gm-malagen","name":"Malagen","url":"https://malagen.org/feed/","lang":"en"},
+    {"id":"gm-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/gambia/headlines.rdf","lang":"en"}
+  ],
+  "gh": [
+    {"id":"gh-joy","name":"MyJoyOnline","url":"https://www.myjoyonline.com/feed/","lang":"en"},
+    {"id":"gh-graphic","name":"Graphic Online","url":"https://www.graphic.com.gh/news/general-news?format=feed","lang":"en"},
+    {"id":"gh-3news","name":"3News","url":"https://3news.com/feed/","lang":"en"},
+    {"id":"gh-gbn","name":"Ghana Business News","url":"https://www.ghanabusinessnews.com/feed/","lang":"en"},
+    {"id":"gh-starr","name":"Starr FM","url":"https://starrfm.com.gh/feed/","lang":"en"},
+    {"id":"gh-joy-business","name":"MyJoyOnline","url":"https://www.myjoyonline.com/business/feed/","lang":"en","topic":"business"},
+    {"id":"gh-joy-sports","name":"MyJoyOnline","url":"https://www.myjoyonline.com/sports/feed/","lang":"en","topic":"sports"},
+    {"id":"gh-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/ghana/headlines.rdf","lang":"en"}
+  ],
+  "gn": [
+    {"id":"gn-guineenews","name":"Guinéenews","url":"https://guineenews.org/feed/","lang":"fr"},
+    {"id":"gn-africaguinee","name":"Africaguinee","url":"https://www.africaguinee.com/feed/","lang":"fr","skip":"1xbet|melbet|yellowbet|betwinner|megapari"},
+    {"id":"gn-matin","name":"Guinée Matin","url":"https://guineematin.com/feed/","lang":"fr"},
+    {"id":"gn-mediaguinee","name":"Mediaguinee","url":"https://mediaguinee.com/feed/","lang":"fr","skip":"1xbet|melbet|yellowbet|betwinner|megapari"},
+    {"id":"gn-rfi-ff","name":"RFI Fulfulde","url":"https://www.rfi.fr/ff/rss","lang":"ff","skip":"GMT$"}
+  ],
+  "gw": [
+    {"id":"gw-democrata","name":"O Democrata","url":"https://www.odemocratagb.com/?feed=rss2","lang":"pt"}
+  ],
+  "ke": [
+    {"id":"ke-nation","name":"Nation","url":"https://nation.africa/kenya/rss.xml","lang":"en"},
+    {"id":"ke-kbc","name":"KBC","url":"https://www.kbc.co.ke/feed/","lang":"en"},
+    {"id":"ke-peopledaily","name":"People Daily","url":"https://peopledaily.digital/feed","lang":"en"},
+    {"id":"ke-eastleigh","name":"Eastleigh Voice","url":"https://eastleighvoice.co.ke/feed","lang":"en"},
+    {"id":"ke-standard","name":"The Standard","url":"https://www.standardmedia.co.ke/rss/headlines.php","lang":"en"},
+    {"id":"ke-capital","name":"Capital FM","url":"https://capitalfm.africa/news/feed/","lang":"en"},
+    {"id":"ke-kenyans","name":"Kenyans.co.ke","url":"https://www.kenyans.co.ke/feeds/news","lang":"en"},
+    {"id":"ke-elephant","name":"The Elephant","url":"https://www.theelephant.info/feed/","lang":"en"},
+    {"id":"ke-taifa","name":"Taifa Leo","url":"https://taifaleo.nation.co.ke/feed/","lang":"sw"},
+    {"id":"ke-bbc-swahili","name":"BBC Swahili","url":"https://feeds.bbci.co.uk/swahili/rss.xml","lang":"sw"},
+    {"id":"ke-standard-politics","name":"The Standard","url":"https://www.standardmedia.co.ke/rss/politics.php","lang":"en","topic":"politics"},
+    {"id":"ke-standard-business","name":"The Standard","url":"https://www.standardmedia.co.ke/rss/business.php","lang":"en","topic":"business"},
+    {"id":"ke-standard-sports","name":"The Standard","url":"https://www.standardmedia.co.ke/rss/sports.php","lang":"en","topic":"sports"},
+    {"id":"ke-standard-ent","name":"The Standard","url":"https://www.standardmedia.co.ke/rss/entertainment.php","lang":"en","topic":"entertainment"},
+    {"id":"ke-techish","name":"Tech-ish","url":"https://tech-ish.com/feed/","lang":"en","topic":"technology"},
+    {"id":"ke-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/kenya/headlines.rdf","lang":"en"}
+  ],
+  "ls": [
+    {"id":"ls-times","name":"Lesotho Times","url":"https://lestimes.com/?feed=rss2","lang":"en"},
+    {"id":"ls-reporter","name":"The Reporter","url":"https://www.thereporter.co.ls/feed/","lang":"en"}
+  ],
+  "lr": [
+    {"id":"lr-fpa","name":"FrontPage Africa","url":"https://frontpageafricaonline.com/feed/","lang":"en"},
+    {"id":"lr-investigator","name":"The Liberian Investigator","url":"https://liberianinvestigator.com/feed/","lang":"en"},
+    {"id":"lr-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/liberia/headlines.rdf","lang":"en"}
+  ],
+  "ly": [
+    {"id":"ly-ean","name":"عين ليبيا","latin":"Ean Libya","url":"https://www.eanlibya.com/feed/","lang":"ar"},
+    {"id":"ly-ahrar","name":"ليبيا الأحرار","latin":"Libya Al-Ahrar","url":"https://libyaalahrar.tv/feed/","lang":"ar"},
+    {"id":"ly-herald","name":"Libya Herald","url":"https://libyaherald.com/feed/","lang":"en"},
+    {"id":"ly-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/libya/headlines.rdf","lang":"en"}
+  ],
+  "mg": [
+    {"id":"mg-2424","name":"2424.mg","url":"https://2424.mg/feed/","lang":"fr"},
+    {"id":"mg-express","name":"L'Express de Madagascar","url":"https://www.lexpress.mg/rss.xml","lang":"fr"},
+    {"id":"mg-midi","name":"Midi Madagasikara","url":"https://midi-madagasikara.mg/feed/","lang":"fr"},
+    {"id":"mg-newsmada","name":"NewsMada","url":"https://newsmada.com/feed/","lang":"mg"},
+    {"id":"mg-mongabay","name":"Mongabay","url":"https://news.mongabay.com/location/madagascar/feed/","lang":"en","topic":"environment"}
+  ],
+  "mw": [
+    {"id":"mw-times","name":"The Times Group","url":"https://times.mw/feed/","lang":"en"},
+    {"id":"mw-nyasa","name":"Nyasa Times","url":"https://www.nyasatimes.com/feed/","lang":"en"},
+    {"id":"mw-24","name":"Malawi 24","url":"https://malawi24.com/feed/","lang":"en"},
+    {"id":"mw-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/malawi/headlines.rdf","lang":"en"}
+  ],
+  "ml": [
+    {"id":"ml-jdm","name":"Journal du Mali","url":"https://www.journaldumali.com/feed","lang":"fr"},
+    {"id":"ml-tamani","name":"Studio Tamani","url":"https://www.studiotamani.org/feed/","lang":"fr"},
+    {"id":"ml-malijet","name":"Malijet","url":"https://malijet.com/feed/","lang":"fr"},
+    {"id":"ml-sahelien","name":"Sahelien","url":"https://sahelien.com/feed/","lang":"fr"},
+    {"id":"ml-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/mali/headlines.rdf","lang":"en"},
+    {"id":"ml-rfi-bm","name":"RFI Mandenkan","url":"https://www.rfi.fr/ma/rss","lang":"bm","skip":"GMT$"}
+  ],
+  "mr": [
+    {"id":"mr-akhbar","name":"الأخبار","latin":"Alakhbar","url":"https://alakhbar.info/rss","lang":"ar"},
+    {"id":"mr-sahara-ar","name":"صحراء ميديا","latin":"Sahara Media","url":"https://www.saharamedias.net/feed/","lang":"ar"},
+    {"id":"mr-sahara-fr","name":"Sahara Médias","url":"https://fr.saharamedias.net/feed/","lang":"fr"},
+    {"id":"mr-kassataya","name":"Kassataya","url":"https://kassataya.com/feed/","lang":"fr"}
+  ],
+  "mu": [
+    {"id":"mu-defi","name":"Le Defi Media","url":"https://defimedia.info/rss.xml","lang":"fr"},
+    {"id":"mu-ion","name":"ION News","url":"https://ionnews.mu/feed/","lang":"fr"},
+    {"id":"mu-mauricien","name":"Le Mauricien","url":"https://www.lemauricien.com/feed/","lang":"fr"},
+    {"id":"mu-times","name":"Mauritius Times","url":"https://follow.it/mauritius-times/rss","lang":"en"},
+    {"id":"mu-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/mauritius/headlines.rdf","lang":"en"}
+  ],
+  "ma": [
+    {"id":"ma-hespress-ar","name":"هسبريس","latin":"Hespress","url":"https://www.hespress.com/feed/","lang":"ar"},
+    {"id":"ma-lakome","name":"لكم","latin":"Lakome2","url":"https://lakome2.com/feed/","lang":"ar"},
+    {"id":"ma-alomk","name":"العمق المغربي","latin":"Al3omk","url":"https://al3omk.com/feed/","lang":"ar"},
+    {"id":"ma-hespress-fr","name":"Hespress","url":"https://fr.hespress.com/feed/","lang":"fr"},
+    {"id":"ma-enass","name":"Enass","url":"https://enass.ma/feed/","lang":"fr"},
+    {"id":"ma-bladi","name":"Bladi.net","url":"https://www.bladi.net/feed","lang":"fr"},
+    {"id":"ma-hespress-en","name":"Hespress","url":"https://en.hespress.com/feed/","lang":"en"},
+    {"id":"ma-vieeco","name":"La Vie Éco","url":"https://www.lavieeco.com/feed/","lang":"fr","topic":"business"},
+    {"id":"ma-hespress-sport","name":"هسبريس","latin":"Hespress","url":"https://www.hespress.com/sport/feed","lang":"ar","topic":"sports"},
+    {"id":"ma-hespress-fr-sport","name":"Hespress","url":"https://fr.hespress.com/sport/feed","lang":"fr","topic":"sports"},
+    {"id":"ma-hespress-culture","name":"هسبريس","latin":"Hespress","url":"https://www.hespress.com/art-et-culture/feed","lang":"ar","topic":"entertainment"},
+    {"id":"ma-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/morocco/headlines.rdf","lang":"en"}
+  ],
+  "mz": [
+    {"id":"mz-opais","name":"O País","url":"https://opais.co.mz/feed/","lang":"pt"},
+    {"id":"mz-carta","name":"Carta de Moçambique","url":"https://cartamz.com/feed/","lang":"pt"},
+    {"id":"mz-savana","name":"Savana","url":"https://savana.co.mz/?feed=rss2","lang":"pt"},
+    {"id":"mz-evidencias","name":"Evidências","url":"https://evidencias.co.mz/feed/","lang":"pt"},
+    {"id":"mz-com","name":"Club of Mozambique","url":"https://clubofmozambique.com/feed/","lang":"en"},
+    {"id":"mz-zitamar","name":"Zitamar","url":"https://zitamar.com/feed/","lang":"en"},
+    {"id":"mz-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/mozambique/headlines.rdf","lang":"en"}
+  ],
+  "na": [
+    {"id":"na-namibian","name":"The Namibian","url":"https://www.namibian.com.na/feed/","lang":"en"},
+    {"id":"na-observer","name":"Windhoek Observer","url":"https://www.observer24.com.na/feed/","lang":"en"},
+    {"id":"na-brief","name":"The Brief","url":"https://thebrief.com.na/feed/","lang":"en"},
+    {"id":"na-economist","name":"Namibia Economist","url":"https://economist.com.na/feed/","lang":"en","topic":"business"},
+    {"id":"na-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/namibia/headlines.rdf","lang":"en"}
+  ],
+  "ne": [
+    {"id":"ne-airinfo","name":"Aïr Info","url":"https://airinfoagadez.com/feed/","lang":"fr"},
+    {"id":"ne-kalangou","name":"Studio Kalangou","url":"https://www.studiokalangou.org/feed","lang":"fr"},
+    {"id":"ne-tamtam","name":"Tam Tam Info","url":"https://www.tamtaminfo.com/feed/","lang":"fr"},
+    {"id":"ne-bbc-hausa","name":"BBC Hausa","url":"https://feeds.bbci.co.uk/hausa/rss.xml","lang":"ha"},
+    {"id":"ne-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/niger/headlines.rdf","lang":"en"}
+  ],
+  "ng": [
+    {"id":"ng-premium","name":"Premium Times","url":"https://www.premiumtimesng.com/feed/","lang":"en"},
+    {"id":"ng-punch","name":"Punch","url":"https://punchng.com/feed/","lang":"en"},
+    {"id":"ng-channels","name":"Channels Television","url":"https://www.channelstv.com/feed/","lang":"en"},
+    {"id":"ng-trust","name":"Daily Trust","url":"https://dailytrust.com/feed/","lang":"en"},
+    {"id":"ng-bbc-hausa","name":"BBC Hausa","url":"https://feeds.bbci.co.uk/hausa/rss.xml","lang":"ha"},
+    {"id":"ng-bbc-yoruba","name":"BBC Yorùbá","url":"https://feeds.bbci.co.uk/yoruba/rss.xml","lang":"yo"},
+    {"id":"ng-bbc-igbo","name":"BBC Ìgbò","url":"https://feeds.bbci.co.uk/igbo/rss.xml","lang":"ig"},
+    {"id":"ng-bbc-pidgin","name":"BBC Pidgin","url":"https://feeds.bbci.co.uk/pidgin/rss.xml","lang":"pcm"},
+    {"id":"ng-vanguard-politics","name":"Vanguard","url":"https://www.vanguardngr.com/category/politics/feed/","lang":"en","topic":"politics"},
+    {"id":"ng-nairametrics","name":"Nairametrics","url":"https://nairametrics.com/feed/","lang":"en","topic":"business"},
+    {"id":"ng-techcabal","name":"TechCabal","url":"https://techcabal.com/feed/","lang":"en","topic":"technology"},
+    {"id":"ng-complete","name":"Complete Sports","url":"https://www.completesports.com/feed/","lang":"en","topic":"sports"},
+    {"id":"ng-vanguard-ent","name":"Vanguard","url":"https://www.vanguardngr.com/category/entertainment/feed/","lang":"en","topic":"entertainment"},
+    {"id":"ng-premium-health","name":"Premium Times","url":"https://www.premiumtimesng.com/category/health/feed","lang":"en","topic":"health"}
+  ],
+  "rw": [
+    {"id":"rw-ktpress","name":"KT Press","url":"https://www.ktpress.rw/feed/","lang":"en"},
+    {"id":"rw-kigalitoday","name":"Kigali Today","url":"https://www.kigalitoday.com/spip.php?page=backend","lang":"rw"},
+    {"id":"rw-umuseke","name":"Umuseke","url":"https://umuseke.rw/feed/","lang":"rw"},
+    {"id":"rw-bbc-gahuza","name":"BBC Gahuza","url":"https://feeds.bbci.co.uk/gahuza/rss.xml","lang":"rw"},
+    {"id":"rw-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/rwanda/headlines.rdf","lang":"en"}
+  ],
+  "st": [
+    {"id":"st-telanon","name":"Téla Nón","url":"https://www.telanon.info/feed/","lang":"pt"},
+    {"id":"st-stppress","name":"STP-Press","url":"https://www.stp-press.st/feed/","lang":"pt"},
+    {"id":"st-rstp","name":"RSTP","url":"https://www.rstp.st/feed/","lang":"pt"}
+  ],
+  "sn": [
+    {"id":"sn-seneweb","name":"Seneweb","url":"https://www.seneweb.com/feed/","lang":"fr"},
+    {"id":"sn-aps","name":"APS","url":"https://aps.sn/feed/","lang":"fr"},
+    {"id":"sn-pressafrik","name":"PressAfrik","url":"https://www.pressafrik.com/xml/syndication.rss","lang":"fr"},
+    {"id":"sn-soleil","name":"Le Soleil","url":"https://lesoleil.sn/feed/","lang":"fr"},
+    {"id":"sn-wiwsport","name":"Wiwsport","url":"https://wiwsport.com/feed/","lang":"fr","topic":"sports"},
+    {"id":"sn-financial","name":"Financial Afrik","url":"https://www.financialafrik.com/feed/","lang":"fr","topic":"business"},
+    {"id":"sn-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/senegal/headlines.rdf","lang":"en"},
+    {"id":"sn-rfi-ff","name":"RFI Fulfulde","url":"https://www.rfi.fr/ff/rss","lang":"ff","skip":"GMT$"}
+  ],
+  "sc": [
+    {"id":"sc-sbc","name":"SBC","url":"https://sbc.sc/feed/","lang":"crs"}
+  ],
+  "sl": [
+    {"id":"sl-sierraloaded","name":"Sierraloaded","url":"https://sierraloaded.sl/feed/","lang":"en"},
+    {"id":"sl-telegraph","name":"The Sierra Leone Telegraph","url":"https://www.thesierraleonetelegraph.com/feed/","lang":"en"},
+    {"id":"sl-calabash","name":"The Calabash","url":"https://thecalabashnewspaper.com/feed/","lang":"en"},
+    {"id":"sl-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/sierraleone/headlines.rdf","lang":"en"}
+  ],
+  "so": [
+    {"id":"so-bbc-somali","name":"BBC News Somali","url":"https://feeds.bbci.co.uk/somali/rss.xml","lang":"so"},
+    {"id":"so-caasimada","name":"Caasimada","url":"https://www.caasimada.net/feed/","lang":"so"},
+    {"id":"so-horseed","name":"Horseed Media","url":"https://horseedmedia.net/feed/","lang":"so"},
+    {"id":"so-garowe","name":"Garowe Online","url":"https://www.garoweonline.com/en/rss","lang":"en"},
+    {"id":"so-guardian","name":"Somali Guardian","url":"https://somaliguardian.com/feed/","lang":"en"},
+    {"id":"so-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/somalia/headlines.rdf","lang":"en"}
+  ],
+  "za": [
+    {"id":"za-mg","name":"Mail & Guardian","url":"https://mg.co.za/rss","lang":"en"},
+    {"id":"za-timeslive","name":"TimesLIVE","url":"https://www.timeslive.co.za/arc/outboundfeeds/rss/","lang":"en"},
+    {"id":"za-groundup","name":"GroundUp","url":"https://groundup.org.za/sitenews/rss/","lang":"en"},
+    {"id":"za-thesouthafrican","name":"The South African","url":"https://www.thesouthafrican.com/news/feed/","lang":"en"},
+    {"id":"za-maroela","name":"Maroela Media","url":"https://maroelamedia.co.za/feed/","lang":"af"},
+    {"id":"za-litnet","name":"LitNet","url":"https://www.litnet.co.za/feed/","lang":"af"},
+    {"id":"za-isolezwe","name":"Isolezwe","url":"https://www.isolezwe.co.za/rss","lang":"zu"},
+    {"id":"za-isolezwe-xh","name":"I'solezwe lesiXhosa","url":"https://isolezwelesixhosa.co.za/rss","lang":"xh"},
+    {"id":"za-businessday","name":"Business Day","url":"https://www.businessday.co.za/arc/outboundfeeds/rss/","lang":"en","topic":"business"},
+    {"id":"za-techcentral","name":"TechCentral","url":"https://techcentral.co.za/feed/","lang":"en","topic":"technology"},
+    {"id":"za-kickoff","name":"KickOff","url":"https://www.kickoff.com/rss","lang":"en","topic":"sports"},
+    {"id":"za-celeb","name":"The South African","url":"https://www.thesouthafrican.com/lifestyle/celeb-news/feed/","lang":"en","topic":"entertainment"},
+    {"id":"za-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/southafrica/headlines.rdf","lang":"en"}
+  ],
+  "ss": [
+    {"id":"ss-tamazuj","name":"Radio Tamazuj","url":"https://www.radiotamazuj.org/en/feed/","lang":"en"},
+    {"id":"ss-eye","name":"Eye Radio","url":"https://www.eyeradio.org/feed/","lang":"en"},
+    {"id":"ss-sudanspost","name":"Sudans Post","url":"https://www.sudanspost.com/feed/","lang":"en"},
+    {"id":"ss-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/southsudan/headlines.rdf","lang":"en"}
+  ],
+  "sd": [
+    {"id":"sd-dabanga-ar","name":"راديو دبنقا","latin":"Radio Dabanga","url":"https://www.dabangasudan.org/ar/feed/","lang":"ar"},
+    {"id":"sd-tribune","name":"سودان تربيون","latin":"Sudan Tribune","url":"https://sudantribune.net/feed/","lang":"ar"},
+    {"id":"sd-taghyeer","name":"التغيير","latin":"Altaghyeer","url":"https://www.altaghyeer.info/ar/feed/","lang":"ar"},
+    {"id":"sd-dabanga-en","name":"Dabanga","url":"https://www.dabangasudan.org/en/feed/","lang":"en"},
+    {"id":"sd-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/sudan/headlines.rdf","lang":"en"}
+  ],
+  "tz": [
+    {"id":"tz-habarileo","name":"HabariLeo","url":"https://www.habarileo.co.tz/feed/","lang":"sw"},
+    {"id":"tz-bbc-swahili","name":"BBC Swahili","url":"https://feeds.bbci.co.uk/swahili/rss.xml","lang":"sw"},
+    {"id":"tz-dw","name":"DW Kiswahili","url":"https://rss.dw.com/xml/rss-kis-all","lang":"sw"},
+    {"id":"tz-michuzi","name":"Michuzi Blog","url":"https://www.michuzi.co.tz/feeds/posts/default?alt=rss","lang":"sw"},
+    {"id":"tz-chanzo","name":"The Chanzo","url":"https://thechanzo.com/feed/","lang":"en"},
+    {"id":"tz-times","name":"Tanzania Times","url":"https://www.tanzaniatimes.net/feed/","lang":"en"},
+    {"id":"tz-invest","name":"TanzaniaInvest","url":"https://www.tanzaniainvest.com/feed","lang":"en","topic":"business"},
+    {"id":"tz-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/tanzania/headlines.rdf","lang":"en"}
+  ],
+  "tg": [
+    {"id":"tg-icilome","name":"iciLomé","url":"https://www.icilome.com/feed/","lang":"fr"},
+    {"id":"tg-togoweb","name":"Togoweb","url":"https://www.togoweb.net/feed/","lang":"fr"},
+    {"id":"tg-27avril","name":"27avril","url":"https://www.27avril.com/feed/","lang":"fr"},
+    {"id":"tg-allafrica-fr","name":"AllAfrica","url":"https://fr.allafrica.com/tools/headlines/rdf/togo/headlines.rdf","lang":"fr"}
+  ],
+  "tn": [
+    {"id":"tn-mosaique","name":"موزاييك","latin":"Mosaïque FM","url":"https://www.mosaiquefm.net/rss","lang":"ar"},
+    {"id":"tn-ultra","name":"الترا تونس","latin":"Ultra Tunisia","url":"https://ultratunisia.ultrasawt.com/rss.xml","lang":"ar"},
+    {"id":"tn-businessnews","name":"Business News","url":"https://www.businessnews.com.tn/feed","lang":"fr"},
+    {"id":"tn-kapitalis","name":"Kapitalis","url":"https://kapitalis.com/tunisie/feed/","lang":"fr"},
+    {"id":"tn-lapresse","name":"La Presse","url":"https://lapresse.tn/feed/","lang":"fr"},
+    {"id":"tn-thd","name":"THD","url":"https://www.thd.tn/feed/","lang":"fr","topic":"technology"},
+    {"id":"tn-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/tunisia/headlines.rdf","lang":"en"}
+  ],
+  "ug": [
+    {"id":"ug-observer","name":"The Observer","url":"https://observer.ug/feed/","lang":"en"},
+    {"id":"ug-nilepost","name":"Nile Post","url":"https://nilepost.co.ug/feed/","lang":"en"},
+    {"id":"ug-simba","name":"Radio Simba","url":"https://radiosimba.ug/feed/","lang":"lg"},
+    {"id":"ug-kawowo","name":"Kawowo Sports","url":"https://kawowo.com/feed/","lang":"en","topic":"sports"},
+    {"id":"ug-ceo","name":"CEO East Africa","url":"https://www.ceo.co.ug/feed/","lang":"en","topic":"business"},
+    {"id":"ug-sqoop","name":"Sqoop","url":"https://www.sqoop.co.ug/feed","lang":"en","topic":"entertainment"},
+    {"id":"ug-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/uganda/headlines.rdf","lang":"en"}
+  ],
+  "zm": [
+    {"id":"zm-diggers","name":"News Diggers","url":"https://diggers.news/feed/","lang":"en"},
+    {"id":"zm-lusakatimes","name":"Lusaka Times","url":"https://www.lusakatimes.com/feed/","lang":"en"},
+    {"id":"zm-monitor","name":"Zambia Monitor","url":"https://www.zambiamonitor.com/feed/","lang":"en"},
+    {"id":"zm-makanday","name":"MakanDay","url":"https://makanday.org/feed/","lang":"en"},
+    {"id":"zm-football","name":"Zambian Football","url":"https://zambianfootball.co.zm/feed/","lang":"en","topic":"sports"},
+    {"id":"zm-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/zambia/headlines.rdf","lang":"en"}
+  ],
+  "zw": [
+    {"id":"zw-newsday","name":"NewsDay","url":"https://www.newsday.co.zw/feed/","lang":"en"},
+    {"id":"zw-independent","name":"Zimbabwe Independent","url":"https://www.theindependent.co.zw/feed/","lang":"en"},
+    {"id":"zw-newzim","name":"New Zimbabwe","url":"https://www.newzimbabwe.com/feed/","lang":"en"},
+    {"id":"zw-cite","name":"CITE","url":"https://cite.org.zw/feed/","lang":"en"},
+    {"id":"zw-263","name":"263Chat","url":"https://www.263chat.com/feed/","lang":"en"},
+    {"id":"zw-soccer24","name":"Soccer24","url":"https://www.soccer24.co.zw/feed/","lang":"en","topic":"sports"},
+    {"id":"zw-allafrica","name":"AllAfrica","url":"https://allafrica.com/tools/headlines/rdf/zimbabwe/headlines.rdf","lang":"en"}
+  ],
+  "eh": [
+    {"id":"eh-ecs","name":"ECSaharaui","url":"https://www.ecsaharaui.com/feed/","lang":"es"},
+    {"id":"eh-contramutis","name":"Contramutis","url":"https://contramutis.com/feed/","lang":"es"}
+  ],
+  "re": [
+    {"id":"re-la1ere","name":"Réunion la 1ère","url":"https://la1ere.franceinfo.fr/reunion/actu/rss","lang":"fr"},
+    {"id":"re-imaz","name":"Imaz Press Réunion","url":"https://imazpress.com/feed/","lang":"fr"},
+    {"id":"re-parallele","name":"Parallèle Sud","url":"https://parallelesud.com/feed/","lang":"fr"}
+  ],
+  "yt": [
+    {"id":"yt-jdm","name":"Le Journal de Mayotte","url":"https://www.lejournaldemayotte.yt/feed/","lang":"fr"},
+    {"id":"yt-la1ere","name":"Mayotte la 1ère","url":"https://la1ere.franceinfo.fr/mayotte/actu/rss","lang":"fr"}
+  ]
+}

@@ -1,0 +1,25 @@
+name: Watch
+
+# Publish starts itself again and again. If the last run began too long ago,
+# this starts a new one.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          WORKFLOWS: repos/${{ github.repository }}/actions/workflows
+        run: |
+          last=$(gh api "$WORKFLOWS/publish.yml/runs?branch=main&per_page=1" --jq '.workflow_runs[0].created_at // "1970-01-01T00:00:00Z"')
+          age=$(( ($(date +%s) - $(date -d "$last" +%s)) / 60 ))
+          echo "The last run began $age minutes ago"
+          if [ "$age" -gt 75 ]; then gh api -X POST "$WORKFLOWS/publish.yml/dispatches" -f ref=main; fi
