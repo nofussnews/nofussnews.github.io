@@ -17,7 +17,7 @@ import { randomBytes } from "node:crypto";
 import { textOf } from "./article.mjs";
 import { UNSPACED, tokensOf } from "./story.mjs";
 
-const KEY = process.env.BRIEF_API_KEY;
+const KEY = process.env.BRIEF_API_KEY?.trim(); // a pasted key can bring a line break along
 const BASE = process.env.BRIEF_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai";
 const MODELS = (process.env.BRIEF_MODELS || "gemini-3.5-flash-lite,gemini-3.1-flash-lite").split(",");
 const MAX_REQUESTS = Number(process.env.BRIEF_REQUESTS || 40);
