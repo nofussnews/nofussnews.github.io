@@ -30,7 +30,7 @@ const way = () => installWay({ ua: navigator.userAgent, touch: navigator.maxTouc
 if (prefs.install.last !== today) note({ last: today, days: (prefs.install.days || 0) + 1 });
 if (asApp) countEvent("opened-as-app");
 
-const button = h("button.offer", { type: "button", onclick: install }, h("span", null, icon("install"), h("b")));
+const button = h("button.offer", { type: "button", onclick: install }, h("b"));
 const row = h("button.row", { type: "button", onclick: install }, h("span.label"), icon("install"));
 
 function refresh() {
@@ -39,11 +39,10 @@ function refresh() {
   row.hidden = !now;
   /* Stays for the rest of the day it is used, for a second look at the steps. */
   button.hidden = !now || (installed && now !== "prompt") || (used ? used !== today : days > ENOUGH);
-  row.firstChild.textContent = t("getApp");
-  button.querySelector("b").textContent = t("app");
-  button.classList.toggle("long", t("app").length > 6); // no room for it on the smallest phones
-  button.title = t("getApp");
-  button.setAttribute("aria-label", t("getApp"));
+  row.firstChild.textContent = t("installApp");
+  button.querySelector("b").textContent = t("install");
+  button.title = t("installApp");
+  button.setAttribute("aria-label", t("installApp"));
 }
 
 /** Both are always in place, and show themselves when they have something to offer. */
@@ -77,10 +76,10 @@ async function copy() {
 
 function showSteps(how) {
   const elsewhere = how === "safari" || how === "in-app";
-  openDialog("sheet get", t("getApp"), (close) => [
+  openDialog("sheet get", t("installApp"), (close) => [
     h("div.sheet-top", null,
       h("img", { src: "icons/icon-180.png", alt: "", width: 48, height: 48 }),
-      h("h2.sheet-title", { tabindex: "-1", autofocus: true }, t("getApp")),
+      h("h2.sheet-title", { tabindex: "-1", autofocus: true }, t("installApp")),
       iconButton("close", t("close"), close)
     ),
     h("div.sheet-in", null,
