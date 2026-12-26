@@ -51,5 +51,16 @@
  "privacy": "Kein Konto, keine Werbung, kein persönliches Tracking. Wir zählen Besuche, nicht Personen, ohne Cookies. Was du liest und merkst, bleibt auf diesem Gerät.",
  "savedEmpty": "Noch nichts gemerkt. Tippe bei einer Meldung auf das Lesezeichen.",
  "you": "Einstellungen",
- "myCountry": "Mein Land"
+ "myCountry": "Mein Land",
+ "addToHome": "Zum Startbildschirm hinzufügen",
+ "installHere": "Auf diesem Computer installieren",
+ "installShare": "Tippe auf „Teilen“. Falls du es nicht siehst, tippe zuerst auf das Seitenmenü neben der Adresse.",
+ "installAdd": "Wähle „Zum Home-Bildschirm“ und tippe auf „Hinzufügen“. Falls es fehlt, tippe auf „Mehr anzeigen“.",
+ "installSafari": "Immer noch nicht da? Öffne diese Seite in Safari.",
+ "installSaved": "Gemerkte Meldungen bleiben in diesem Browser. Die App beginnt ohne.",
+ "installMenu": "Öffne das Browsermenü und wähle „Installieren“ oder „Zum Startbildschirm hinzufügen“.",
+ "installDock": "Wähle oben in der Menüleiste „Ablage“ und dann „Zum Dock hinzufügen“.",
+ "installTaskbar": "Klicke in der Adressleiste auf das Web-App-Symbol und dann auf „Zur Taskleiste hinzufügen“.",
+ "installInApp": "In einer anderen App geht das nicht. Öffne diese Seite zuerst in deinem Browser.",
+ "copyLink": "Link kopieren"
 }

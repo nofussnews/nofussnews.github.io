@@ -51,5 +51,16 @@
  "privacy": "No account, no ads, no personal tracking. We count visits, not people, without cookies. What you read and save stays on this device.",
  "savedEmpty": "Nothing saved yet. Tap the bookmark on a story to keep it here.",
  "you": "Settings",
- "myCountry": "My country"
+ "myCountry": "My country",
+ "addToHome": "Add to home screen",
+ "installHere": "Install on this computer",
+ "installShare": "Tap Share. If you don't see it, tap the page menu next to the address first.",
+ "installAdd": "Choose “Add to Home Screen”, then tap Add. If it isn't there, tap View More.",
+ "installSafari": "Still not there? Open this page in Safari.",
+ "installSaved": "Stories you saved stay in this browser. The app starts with none.",
+ "installMenu": "Open the browser menu and choose Install or Add to home screen.",
+ "installDock": "In the menu bar at the top, choose File, then Add to Dock.",
+ "installTaskbar": "Click the web apps icon in the address bar, then Add to taskbar.",
+ "installInApp": "This doesn't work inside another app. Open this page in your browser first.",
+ "copyLink": "Copy link"
 }

@@ -14,7 +14,7 @@ const FILES = [
   "./", "app.css", "manifest.webmanifest",
   "fonts/schibsted-grotesk-latin-wght-normal.woff2", "fonts/schibsted-grotesk-latin-ext-wght-normal.woff2",
   "icons/icon.svg", "icons/mark.svg", "icons/icon-192.png",
-  ...["boot", "count", "data", "dom", "feed", "i18n", "main", "places", "profile", "share", "store", "story", "you"].map((f) => `js/${f}.js`),
+  ...["boot", "count", "data", "device", "dom", "feed", "i18n", "install", "main", "places", "profile", "share", "store", "story", "you"].map((f) => `js/${f}.js`),
   ...["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "tr", "ur", "zh"].map((l) => `i18n/${l}.json`),
 ];
 

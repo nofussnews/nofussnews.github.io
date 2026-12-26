@@ -2,6 +2,7 @@
 import { languagesOf, outletsOf } from "./data.js";
 import { h, icon, toast } from "./dom.js";
 import { UI_LANGUAGES, languageName, placeName, setLanguage, t } from "./i18n.js";
+import { installRow } from "./install.js";
 import { languageFold, sortedPlaces } from "./places.js";
 import { forgetTaste } from "./profile.js";
 import { report, shareApp } from "./share.js";
@@ -85,6 +86,7 @@ export function mountYou(main) {
       ),
       group(
         "",
+        installRow(),
         h("button.row", { type: "button", onclick: shareApp }, h("span.label", null, t("shareApp")), icon("share")),
         h("button.row", { type: "button", onclick: async () => { await Promise.all([clearHistory(), forgetTaste()]); editionChanged(); toast(t("cleared")); } }, h("span.label", null, t("clearHistory")))
       ),

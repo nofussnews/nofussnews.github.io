@@ -51,5 +51,16 @@
  "privacy": "Tanpa akun, tanpa iklan, tanpa pelacakan pribadi. Kami menghitung kunjungan, bukan orang, tanpa cookie. Yang Anda baca dan simpan tetap di perangkat ini.",
  "savedEmpty": "Belum ada yang disimpan. Ketuk penanda pada berita untuk menyimpannya di sini.",
  "you": "Pengaturan",
- "myCountry": "Negara saya"
+ "myCountry": "Negara saya",
+ "addToHome": "Tambahkan ke layar utama",
+ "installHere": "Instal di komputer ini",
+ "installShare": "Ketuk Bagikan. Jika tidak terlihat, ketuk dulu menu halaman di samping alamat.",
+ "installAdd": "Pilih “Tambah ke Layar Utama”, lalu ketuk Tambah. Jika tidak ada, ketuk Lihat Lainnya.",
+ "installSafari": "Masih tidak ada? Buka halaman ini di Safari.",
+ "installSaved": "Berita yang Anda simpan tetap di browser ini. Aplikasi mulai tanpa simpanan.",
+ "installMenu": "Buka menu browser, lalu pilih Instal atau Tambahkan ke layar utama.",
+ "installDock": "Di bilah menu atas, pilih File, lalu Tambah ke Dock.",
+ "installTaskbar": "Klik ikon aplikasi web di bilah alamat, lalu Tambahkan ke bilah tugas.",
+ "installInApp": "Ini tidak bisa dilakukan di dalam aplikasi lain. Buka dulu halaman ini di browser Anda.",
+ "copyLink": "Salin tautan"
 }

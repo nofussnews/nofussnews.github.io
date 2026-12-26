@@ -10,6 +10,7 @@ const DEFAULTS = {
   theme: "auto",
   size: "m",
   lite: false,
+  install: {}, // what the reader made of the offer to install
 };
 
 function load() {

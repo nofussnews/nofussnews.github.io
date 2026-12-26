@@ -51,5 +51,16 @@
  "privacy": "Niente account, pubblicità o tracciamento personale. Contiamo le visite, non le persone, senza cookie. Ciò che leggi e salvi resta su questo dispositivo.",
  "savedEmpty": "Ancora niente di salvato. Tocca il segnalibro di una notizia per tenerla qui.",
  "you": "Impostazioni",
- "myCountry": "Il mio paese"
+ "myCountry": "Il mio paese",
+ "addToHome": "Aggiungi alla schermata Home",
+ "installHere": "Installa su questo computer",
+ "installShare": "Tocca Condividi. Se non lo vedi, tocca prima il menu della pagina accanto all'indirizzo.",
+ "installAdd": "Scegli “Aggiungi alla schermata Home”, poi tocca Aggiungi. Se non c'è, tocca Mostra altro.",
+ "installSafari": "Ancora niente? Apri questa pagina in Safari.",
+ "installSaved": "Le notizie salvate restano in questo browser. L'app parte senza.",
+ "installMenu": "Apri il menu del browser e scegli Installa o Aggiungi a schermata Home.",
+ "installDock": "Nella barra dei menu in alto, scegli File, poi Aggiungi al Dock.",
+ "installTaskbar": "Fai clic sull'icona delle app web nella barra degli indirizzi, poi su Aggiungi alla barra delle applicazioni.",
+ "installInApp": "Non funziona dentro un'altra app. Apri prima questa pagina nel tuo browser.",
+ "copyLink": "Copia link"
 }
