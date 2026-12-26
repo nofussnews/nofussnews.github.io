@@ -14,6 +14,12 @@
  "environment": "Clima",
  "save": "Salvar",
  "share": "Compartilhar",
+ "sharePicture": "Compartilhar como imagem",
+ "pictureCopied": "Imagem copiada",
+ "pictureSaved": "Imagem salva",
+ "pictureReady": "A imagem está pronta. Toque de novo.",
+ "shareFailed": "Não deu certo. Tente de novo.",
+ "source": "Fonte: {source}",
  "copied": "Link copiado",
  "close": "Fechar",
  "readAt": "Ler em {source}",
@@ -62,11 +68,5 @@
  "installDock": "Na barra de menus, escolha Arquivo e depois Adicionar ao Dock.",
  "installTaskbar": "Clique no ícone de apps da web na barra de endereço e depois em Adicionar à barra de tarefas.",
  "installInApp": "Isso não funciona dentro de outro app. Abra antes esta página no seu navegador.",
- "copyLink": "Copiar link",
- "sharePicture": "Compartilhar como imagem",
- "pictureCopied": "Imagem copiada",
- "pictureSaved": "Imagem salva",
- "pictureReady": "A imagem está pronta. Toque de novo.",
- "shareFailed": "Não deu certo. Tente de novo.",
- "source": "Fonte: {source}"
+ "copyLink": "Copiar link"
 }

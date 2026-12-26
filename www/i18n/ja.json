@@ -14,6 +14,12 @@
  "environment": "気候",
  "save": "保存",
  "share": "共有",
+ "sharePicture": "画像で共有",
+ "pictureCopied": "画像をコピーしました",
+ "pictureSaved": "画像を保存しました",
+ "pictureReady": "画像ができました。もう一度タップしてください。",
+ "shareFailed": "うまくいきませんでした。もう一度お試しください。",
+ "source": "出典：{source}",
  "copied": "リンクをコピーしました",
  "close": "閉じる",
  "readAt": "{source}で読む",
@@ -62,11 +68,5 @@
  "installDock": "画面上のメニューバーで「ファイル」、「Dockに追加」の順に選びます。",
  "installTaskbar": "アドレスバーのウェブアプリのアイコンをクリックし、「タスクバーに追加」を選びます。",
  "installInApp": "ほかのアプリの中ではできません。先にこのページをブラウザで開いてください。",
- "copyLink": "リンクをコピー",
- "sharePicture": "画像で共有",
- "pictureCopied": "画像をコピーしました",
- "pictureSaved": "画像を保存しました",
- "pictureReady": "画像ができました。もう一度タップしてください。",
- "shareFailed": "うまくいきませんでした。もう一度お試しください。",
- "source": "出典：{source}"
+ "copyLink": "リンクをコピー"
 }

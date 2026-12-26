@@ -14,6 +14,12 @@
  "environment": "Klima",
  "save": "Merken",
  "share": "Teilen",
+ "sharePicture": "Als Bild teilen",
+ "pictureCopied": "Bild kopiert",
+ "pictureSaved": "Bild gespeichert",
+ "pictureReady": "Das Bild ist fertig. Tippe noch einmal.",
+ "shareFailed": "Das hat nicht geklappt. Versuch es noch einmal.",
+ "source": "Quelle: {source}",
  "copied": "Link kopiert",
  "close": "Schließen",
  "readAt": "Bei {source} lesen",
@@ -62,11 +68,5 @@
  "installDock": "Wähle oben in der Menüleiste „Ablage“ und dann „Zum Dock hinzufügen“.",
  "installTaskbar": "Klicke in der Adressleiste auf das Web-App-Symbol und dann auf „Zur Taskleiste hinzufügen“.",
  "installInApp": "In einer anderen App geht das nicht. Öffne diese Seite zuerst in deinem Browser.",
- "copyLink": "Link kopieren",
- "sharePicture": "Als Bild teilen",
- "pictureCopied": "Bild kopiert",
- "pictureSaved": "Bild gespeichert",
- "pictureReady": "Das Bild ist fertig. Tippe noch einmal.",
- "shareFailed": "Das hat nicht geklappt. Versuch es noch einmal.",
- "source": "Quelle: {source}"
+ "copyLink": "Link kopieren"
 }

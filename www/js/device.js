@@ -14,7 +14,7 @@ export function installWay({ ua, touch = 0, asApp = false, prompt = false, insta
   if (prompt) return "prompt";
   /* An iPad says it is a Mac, but no Mac has a touch screen. */
   const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && touch > 1);
-  if (inApp(ua) || (ios && !/Safari\//.test(ua))) return "in-app";
+  if (IN_APP.test(ua) || (ios && !/Safari\//.test(ua))) return "in-app";
   if (ios) return "ios";
   if (/Android/.test(ua)) return installed ? "" : "menu";
   if (/Macintosh/.test(ua) && !/Chrom|Firefox|Edg/.test(ua) && /Version\/(\d+)/.exec(ua)?.[1] >= 17) return "dock";

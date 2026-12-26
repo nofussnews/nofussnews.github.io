@@ -14,6 +14,12 @@
  "environment": "气候",
  "save": "收藏",
  "share": "分享",
+ "sharePicture": "以图片分享",
+ "pictureCopied": "图片已复制",
+ "pictureSaved": "图片已保存",
+ "pictureReady": "图片已准备好，请再点一次。",
+ "shareFailed": "没有成功，请再试一次。",
+ "source": "来源：{source}",
  "copied": "链接已复制",
  "close": "关闭",
  "readAt": "前往 {source} 阅读",
@@ -62,11 +68,5 @@
  "installDock": "在顶部菜单栏中选择“文件”，再选择“添加到程序坞”。",
  "installTaskbar": "点击地址栏中的网页应用图标，再选择“添加到任务栏”。",
  "installInApp": "在其他应用里无法操作。请先在浏览器中打开此页面。",
- "copyLink": "复制链接",
- "sharePicture": "以图片分享",
- "pictureCopied": "图片已复制",
- "pictureSaved": "图片已保存",
- "pictureReady": "图片已准备好，请再点一次。",
- "shareFailed": "没有成功，请再试一次。",
- "source": "来源：{source}"
+ "copyLink": "复制链接"
 }

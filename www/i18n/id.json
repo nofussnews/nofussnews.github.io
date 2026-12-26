@@ -14,6 +14,12 @@
  "environment": "Iklim",
  "save": "Simpan",
  "share": "Bagikan",
+ "sharePicture": "Bagikan sebagai gambar",
+ "pictureCopied": "Gambar disalin",
+ "pictureSaved": "Gambar disimpan",
+ "pictureReady": "Gambar siap. Ketuk sekali lagi.",
+ "shareFailed": "Tidak berhasil. Coba lagi.",
+ "source": "Sumber: {source}",
  "copied": "Tautan disalin",
  "close": "Tutup",
  "readAt": "Baca di {source}",
@@ -62,11 +68,5 @@
  "installDock": "Di bilah menu atas, pilih File, lalu Tambah ke Dock.",
  "installTaskbar": "Klik ikon aplikasi web di bilah alamat, lalu Tambahkan ke bilah tugas.",
  "installInApp": "Ini tidak bisa dilakukan di dalam aplikasi lain. Buka dulu halaman ini di browser Anda.",
- "copyLink": "Salin tautan",
- "sharePicture": "Bagikan sebagai gambar",
- "pictureCopied": "Gambar disalin",
- "pictureSaved": "Gambar disimpan",
- "pictureReady": "Gambar siap. Ketuk sekali lagi.",
- "shareFailed": "Tidak berhasil. Coba lagi.",
- "source": "Sumber: {source}"
+ "copyLink": "Salin tautan"
 }
