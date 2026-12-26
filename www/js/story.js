@@ -6,7 +6,7 @@ import { countEvent } from "./count.js";
 import { h, icon, iconButton, openDialog, safeUrl } from "./dom.js";
 import { languageName, t, timeAgo } from "./i18n.js";
 import { learn } from "./profile.js";
-import { hasShareImage, prepareImage, report, shareImage, shareStory } from "./share.js";
+import { prepareShare, report, shareStory } from "./share.js";
 import { isSaved, markSeen, prefs, toggleSaved, wordsOf } from "./store.js";
 
 /** Splits text into sentences in any script. */
@@ -167,15 +167,7 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
       "div.points-in",
       null,
       points.length > 0 && h("ul", text, points.map((p) => h("li", null, p))),
-      h(
-        "div.foot",
-        null,
-        h("a", source, withIcon(t("readAt", { source: outletOf(story) }), "out")),
-        hasShareImage(story) &&
-          iconButton("picture", t("sharePicture"), () => shareImage(story, outletOf(story), { take, points }), {
-            onpointerdown: () => prepareImage(story, outletOf(story), { take, points }).catch(() => {}),
-          })
-      ),
+      h("div.foot", null, h("a", source, withIcon(t("readAt", { source: outletOf(story) }), "out"))),
       foreign &&
         h("p.also", null, h("a", { href: `https://translate.google.com/translate?sl=auto&tl=${prefs.lang === "zh" ? "zh-CN" : prefs.lang}&u=${encodeURIComponent(story.u)}`, ...outside }, t("translate", { language: languageName(prefs.lang) }))),
       story.m?.length > 0 &&
@@ -187,11 +179,16 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
     ? h("button.take-btn", { type: "button", "aria-controls": details.id, "aria-expanded": "false" }, withIcon(take, "more"))
     : h("a.take-btn", source, withIcon(take, "out"));
 
+  const sendButton = iconButton("share", t("share"), () => shareStory(story, outletOf(story), { take, points }), {
+    class: "icon-btn send",
+    onpointerdown: () => prepareShare(story, outletOf(story), { take, points }),
+  });
+
   const card = h(
     "article.story",
     null,
     photo && picture(story, eager, inRow),
-    h("p.meta", null, byline(story), iconButton("share", t("share"), () => shareStory(story, take), { class: "icon-btn send" }), saveButton(story)),
+    h("p.meta", null, byline(story), sendButton, saveButton(story)),
     h("h2.take", text, toggle),
     details
   );

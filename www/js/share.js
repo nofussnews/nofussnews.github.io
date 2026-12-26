@@ -1,5 +1,4 @@
 import { countEvent } from "./count.js";
-import { inApp } from "./device.js";
 import { h, toast } from "./dom.js";
 import { t } from "./i18n.js";
 import { prefs } from "./store.js";
@@ -26,10 +25,11 @@ async function copyLink(url) {
   countEvent("shared");
 }
 
-export async function share({ title, text, url }) {
+/** Only the link: its preview has the headline, and any words beside it would say the same again. */
+export async function share(url) {
   if (!navigator.share || mouse.matches) return copyLink(url);
   try {
-    await navigator.share({ title, ...(text && { text }), url });
+    await navigator.share({ url });
     countEvent("shared");
   } catch (err) {
     if (!fine(err)) await copyLink(url);
@@ -39,69 +39,76 @@ export async function share({ title, text, url }) {
 /* A story with a brief has a page of its own, kept for a week. */
 const KEPT = 6 * 24 * 3_600_000;
 const pageOf = (story) => (story.b && Date.now() - story.p < KEPT ? new URL(`s/${story.id}${story.o ? "-en" : ""}.html`, location.href).href : "");
-export function shareStory(story, take) {
-  const page = pageOf(story);
-  return share({ title: take, ...(page && { text: take }), url: page || story.u });
-}
-
-/* --- As a picture --- */
+const linkTo = (story) => pageOf(story) || story.u;
 
 const RTL = /^(ar|ckb|dv|fa|he|ps|sd|ur)\b/;
-const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-const sendsFiles = () => Boolean(navigator.canShare?.({ files: [new File([""], "a.png", { type: "image/png" })] }));
-/** Only our own words go in a picture. Browsers inside other apps can often neither send nor save one. */
-export const hasShareImage = (story) => Boolean(story.b) && (sendsFiles() || !inApp(navigator.userAgent));
+const sendsFiles = () => Boolean(navigator.canShare?.({ files: [new File([""], "a.jpg", { type: "image/jpeg" })] }));
 
-let ready = {}; // the last picture made, and whose it is
-/** Starts on touch, not on release: browsers allow sharing only for a moment after a tap. */
-export function prepareImage(story, outlet, { take, points }) {
-  if (ready.id === story.id) return ready.file;
+/** The story's photo, if its publisher allows other sites to draw it, and if it comes soon. */
+const photoOf = (story) =>
+  new Promise((resolve) => {
+    if (!/^https:/.test(story.i) || prefs.lite) return resolve(null);
+    const img = new Image();
+    setTimeout(resolve, 1200, null);
+    img.onload = () => resolve(img.naturalWidth >= 480 && img.naturalHeight >= 240 ? img : null);
+    img.onerror = () => resolve(null);
+    img.crossOrigin = "anonymous";
+    img.referrerPolicy = "no-referrer";
+    img.src = story.i;
+  });
+
+let ready = {}; // the last picture made, and the story it is of
+function picture(story, outlet, { take, points }) {
+  if (ready.story === story) return ready.file;
+  const type = mouse.matches ? "image/png" : "image/jpeg"; // the only one a clipboard takes, and the light one
   const date = new Intl.DateTimeFormat(prefs.lang, { day: "numeric", month: "long" }).format(story.p);
-  const file = import("./card.js")
-    .then(({ drawCard }) =>
+  const file = Promise.all([import("./card.js"), photoOf(story)])
+    .then(([{ drawCard }, photo]) =>
       drawCard({
         take,
         points,
         outlet,
+        photo,
         credit: (name) => `${t("source", { source: name })} · ${date}`,
         lang: story.l,
         dir: RTL.test(story.l) ? "rtl" : "ltr",
-        labels: { brand: "No Fuss News", site: location.host, ai: t("aiSummary") },
+        labels: { brand: "No Fuss News", site: location.host },
       })
     )
-    .then((canvas) => new Promise((resolve, reject) => canvas.toBlob((blob) => (blob ? resolve(new File([blob], "no-fuss-news.png", { type: "image/png" })) : reject(new Error())), "image/png")));
-  ready = { id: story.id, file };
+    .then((canvas) => new Promise((resolve, reject) => canvas.toBlob((blob) => (blob ? resolve(new File([blob], type === "image/png" ? "no-fuss-news.png" : "no-fuss-news.jpg", { type })) : reject(new Error())), type, 0.92)));
+  ready = { story, file };
   file.catch(() => (ready = {}));
   return file;
 }
 
-function saveFile(file) {
-  const url = URL.createObjectURL(file);
-  h("a", { href: url, download: file.name }).click();
-  setTimeout(() => URL.revokeObjectURL(url), 60_000);
-  toast(t("pictureSaved"));
-}
+/* Only a story with a brief gets a picture: the words of the rest are their publishers'. */
+const picturable = (story) => Boolean(story.b && (mouse.matches ? window.ClipboardItem && navigator.clipboard?.write : sendsFiles()));
 
-export async function shareImage(story, outlet, brief) {
-  const making = prepareImage(story, outlet, brief);
+/** For when a finger lands on the button: browsers allow sharing only for a moment after a tap. */
+export const prepareShare = (story, outlet, brief) => picturable(story) && picture(story, outlet, brief).catch(() => {});
+
+/** The story as a picture together with its link, or the link alone where a picture cannot go. */
+export async function shareStory(story, outlet, brief) {
+  const url = linkTo(story);
+  if (!picturable(story)) return share(url);
+  const making = picture(story, outlet, brief);
+  if (mouse.matches) {
+    try {
+      /* Given the promise, not the picture: Safari wants to be asked at once. */
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": making, "text/plain": new Blob([url], { type: "text/plain" }) })]);
+    } catch {
+      return copyLink(url);
+    }
+    toast(t("pictureCopied"));
+    return countEvent("shared");
+  }
   try {
-    if (mouse.matches) {
-      try {
-        /* Given the promise, not the picture: Safari wants to be asked at once. */
-        await navigator.clipboard.write([new ClipboardItem({ "image/png": making })]);
-        toast(t("pictureCopied"));
-      } catch {
-        saveFile(await making);
-      }
-    } else if (sendsFiles()) {
-      const file = await making;
-      /* On an iPhone some apps drop the picture when words come with it. */
-      await navigator.share({ files: [file], ...(!ios && { text: pageOf(story) || story.u }) });
-    } else saveFile(await making);
-    countEvent("shared-picture");
+    /* The link goes as text: with `url`, WhatsApp on an iPhone keeps the link and drops the picture. */
+    await navigator.share({ files: [await making], text: url });
+    countEvent("shared");
   } catch (err) {
     if (err.name === "NotAllowedError") toast(t("pictureReady"));
-    else if (!fine(err)) toast(t("shareFailed"));
+    else if (!fine(err)) await share(url);
   }
 }
 
@@ -109,4 +116,4 @@ const ISSUES = "https://github.com/nofussnews/nofussnews.github.io/issues/new";
 /** Where to report a mistake, in a story if one is given. */
 export const report = (story, take) => (story ? `${ISSUES}?${new URLSearchParams({ title: take, body: story.u })}` : ISSUES);
 
-export const shareApp = () => share({ title: document.title, url: new URL("./", location.href).href });
+export const shareApp = () => share(new URL("./", location.href).href);
