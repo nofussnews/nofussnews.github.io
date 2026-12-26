@@ -10,7 +10,7 @@ const DEFAULTS = {
   theme: "auto",
   size: "m",
   lite: false,
-  install: {}, // what the reader made of the offer to install
+  install: {}, // what the reader made of the offer of an app
 };
 
 function load() {

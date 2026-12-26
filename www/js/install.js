@@ -1,7 +1,7 @@
 /*
- * Keeping the site as an app, for quick opening. Nothing here ever opens by
- * itself: there is a row in Settings, and a button in the header for readers
- * who have shown some interest, until they have tapped it once.
+ * Getting the site as an app. Nothing here ever opens by itself: there is a
+ * button in the header until it has been used, or passed over for some days,
+ * and a row in Settings for as long as there is something to get.
  */
 import { countEvent } from "./count.js";
 import { installWay } from "./device.js";
@@ -9,54 +9,51 @@ import { h, icon, iconButton, openDialog, toast } from "./dom.js";
 import { t } from "./i18n.js";
 import { prefs, saved, setPref } from "./store.js";
 
-const ENOUGH = 3; // stories opened on a first visit before the button shows
+const ENOUGH = 5; // days of reading without a tap before the button goes
+/* What to tap, in pictures. No page can do this for the reader, or open the menu that does. */
+const STEPS = {
+  ios26: [["dots", "stepMore"], ["share", "share"], ["add", "stepHome"]],
+  ios: [["share", "share"], ["add", "stepHome"]],
+  safari: [["compass", "stepSafari"], ["share", "share"], ["add", "stepHome"]],
+  menu: [["menu", "stepMenu"], ["add", "stepHome"]],
+  dock: [["share", "share"], ["dock", "stepDock"]],
+  taskbar: [["install", "stepBar"], ["dock", "stepTaskbar"]],
+  "in-app": [["dots", "stepMore"], ["compass", "stepBrowser"]],
+};
 const asApp = navigator.standalone === true || matchMedia("(display-mode: standalone), (display-mode: minimal-ui)").matches;
-const phone = /Android|iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent);
 const today = new Date().toDateString();
 let prompt = null; // the browser's own offer: good for one use
 
 const note = (change) => setPref("install", { ...prefs.install, ...change });
-const way = () => installWay({ ua: navigator.userAgent, touch: navigator.maxTouchPoints, asApp, prompt: Boolean(prompt), installed: prefs.install.installed });
-const label = () => t(phone ? "addToHome" : "installHere");
+const way = () => installWay({ ua: navigator.userAgent, touch: navigator.maxTouchPoints, brave: Boolean(navigator.brave), asApp, prompt: Boolean(prompt), installed: prefs.install.installed });
 
-if (!prefs.install.since) note({ since: today });
+if (prefs.install.last !== today) note({ last: today, days: (prefs.install.days || 0) + 1 });
 if (asApp) countEvent("opened-as-app");
 
-const button = iconButton("install", "", install, { class: "icon-btn offer" });
+const button = h("button.offer", { type: "button", onclick: install }, h("span", null, icon("install"), h("b")));
 const row = h("button.row", { type: "button", onclick: install }, h("span.label"), icon("install"));
 
 function refresh() {
-  const { since, opened = 0, tapped } = prefs.install;
+  const { days, used, installed } = prefs.install;
   const now = way();
   row.hidden = !now;
-  button.hidden = !now || now === "in-app" || tapped || (since === today && opened < ENOUGH);
-  row.firstChild.textContent = label();
-  button.title = label();
-  button.setAttribute("aria-label", label());
+  /* Stays for the rest of the day it is used, for a second look at the steps. */
+  button.hidden = !now || (installed && now !== "prompt") || (used ? used !== today : days > ENOUGH);
+  row.firstChild.textContent = t("getApp");
+  button.querySelector("b").textContent = t("app");
+  button.classList.toggle("long", t("app").length > 6); // no room for it on the smallest phones
+  button.title = t("getApp");
+  button.setAttribute("aria-label", t("getApp"));
 }
 
 /** Both are always in place, and show themselves when they have something to offer. */
 export const installButton = () => (refresh(), button);
 export const installRow = () => (refresh(), row);
 
-/** The reader opened a story. */
-export function interested() {
-  const { opened = 0, tapped } = prefs.install;
-  if (asApp || tapped || opened >= ENOUGH) return;
-  note({ opened: opened + 1 });
-  refresh();
-}
-
 async function install() {
   const how = way();
-  if (how !== "prompt") {
-    /* The button goes when the header is next drawn, so the keyboard has somewhere to come back to. */
-    note({ tapped: true });
-    return openDialog("sheet", label(), (close) => [
-      h("div.sheet-top", null, h("h2.sheet-title", null, label()), iconButton("close", t("close"), close)),
-      h("div.sheet-in", null, steps(how)),
-    ]);
-  }
+  note({ used: today });
+  if (how !== "prompt") return showSteps(how);
   const offer = prompt;
   prompt = null;
   try {
@@ -65,7 +62,6 @@ async function install() {
   } catch {
     /* Already used or withdrawn. */
   }
-  note({ tapped: true });
   refresh();
 }
 
@@ -75,20 +71,27 @@ async function copy() {
     await navigator.clipboard.writeText(own());
     toast(t("copied"));
   } catch {
-    /* Not allowed here: the address is on the screen. */
+    toast(own());
   }
 }
 
-function steps(how) {
-  if (how === "in-app") return [h("p", null, t("installInApp")), h("p", { dir: "ltr" }, h("b", null, own())), h("button.btn", { type: "button", onclick: copy }, t("copyLink"))];
-  if (how === "ios") {
-    return [
-      h("ol.steps", null, h("li", null, icon("share"), " ", t("installShare")), h("li", null, t("installAdd"))),
-      h("p.fine", null, t("installSafari")),
-      saved.length > 0 && h("p.fine", null, t("installSaved")),
-    ];
-  }
-  return h("p", null, t({ menu: "installMenu", dock: "installDock", taskbar: "installTaskbar" }[how]));
+function showSteps(how) {
+  const elsewhere = how === "safari" || how === "in-app";
+  openDialog("sheet get", t("getApp"), (close) => [
+    h("div.sheet-top", null,
+      h("img", { src: "icons/icon-180.png", alt: "", width: 48, height: 48 }),
+      h("h2.sheet-title", { tabindex: "-1", autofocus: true }, t("getApp")),
+      iconButton("close", t("close"), close)
+    ),
+    h("div.sheet-in", null,
+      h("ol.path", { role: "list" }, STEPS[how].map(([name, key]) => h("li", null, h("span.tile", null, icon(name)), h("span", null, t(key))))),
+      /* Apple does not document this kind of link, so copying stays beside it. */
+      how === "safari" && h("a.btn", { href: `x-safari-${own()}` }, t("stepSafari")),
+      elsewhere && h(how === "safari" ? "button.quiet" : "button.btn", { type: "button", onclick: copy }, t("copyLink")),
+      how.startsWith("ios") && h("p.fine", null, t("stepHidden")),
+      saved.length > 0 && !elsewhere && how !== "menu" && h("p.fine", null, t("installSaved"))
+    ),
+  ]);
 }
 
 window.addEventListener("beforeinstallprompt", (e) => {
@@ -99,7 +102,7 @@ window.addEventListener("beforeinstallprompt", (e) => {
 });
 window.addEventListener("appinstalled", () => {
   prompt = null;
-  note({ installed: true, tapped: true });
+  note({ installed: true });
   countEvent("installed");
   refresh();
 });

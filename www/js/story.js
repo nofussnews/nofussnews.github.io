@@ -5,7 +5,6 @@
 import { countEvent } from "./count.js";
 import { h, icon, iconButton, openDialog, safeUrl } from "./dom.js";
 import { languageName, t, timeAgo } from "./i18n.js";
-import { interested } from "./install.js";
 import { learn } from "./profile.js";
 import { hasShareImage, prepareImage, report, shareImage, shareStory } from "./share.js";
 import { isSaved, markSeen, prefs, toggleSaved, wordsOf } from "./store.js";
@@ -246,7 +245,6 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
     if (card.classList.contains("open")) return close();
     show();
     countEvent("story-opened");
-    interested();
     if (inRow) details.scrollIntoView({ block: "nearest", behavior: glide() });
     /* The story peeking in from below comes up to where it can be read. */
     else card.closest(".slide")?.scrollIntoView({ behavior: glide() });

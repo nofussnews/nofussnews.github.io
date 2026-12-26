@@ -26,7 +26,7 @@ function drawHead() {
   const link = (name) => h("a.icon-btn", { href: `#${name}`, "aria-label": t(name), title: t(name), "aria-current": name === view && "page" }, icon(name));
   const parts = [
     view === "today"
-      ? h("a.brand", { href: "#today" }, mark, h("span", { role: "heading", "aria-level": 1 }, NAME))
+      ? h("a.brand", { href: "#today" }, mark, h("span.name", { role: "heading", "aria-level": 1, "aria-label": NAME, dir: "ltr" }, h("span", null, "No Fuss"), h("span", null, "News")))
       : h("a.brand.back", { href: "#today", "aria-label": t("today") }, icon("back", "flip"), h("span", { role: "heading", "aria-level": 1 }, t(view === "world" ? "country" : view))),
     view === "today" && !searching() && installButton(),
     view === "today" && (searching() ? iconButton("close", t("close"), toggleSearch) : iconButton("search", t("search"), toggleSearch)),
