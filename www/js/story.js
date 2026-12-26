@@ -5,6 +5,7 @@
 import { countEvent } from "./count.js";
 import { h, icon, iconButton, openDialog, safeUrl } from "./dom.js";
 import { languageName, t, timeAgo } from "./i18n.js";
+import { interested } from "./install.js";
 import { learn } from "./profile.js";
 import { report, shareStory } from "./share.js";
 import { isSaved, markSeen, prefs, toggleSaved, wordsOf } from "./store.js";
@@ -199,6 +200,15 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
     if (!on && details.contains(document.activeElement)) toggle.focus({ preventScroll: true });
     details.inert = !on;
   };
+  /** Closing shortens the page, which can leave the reader in a later story: stay with this one. */
+  const close = () => {
+    set(false);
+    const slide = card.closest(".slide");
+    if (!slide) return;
+    const stay = () => slide.scrollIntoView({ behavior: glide() });
+    /* Without motion the page has to settle first. */
+    glide() === "smooth" ? stay() : requestAnimationFrame(() => requestAnimationFrame(stay));
+  };
   const show = () => {
     set(true);
     markSeen(story);
@@ -216,15 +226,24 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
     });
   }
 
-  /* The whole card is the target; a drag that scrolls never arrives as a click. */
+  /*
+   * The whole card is the target, open or closed, but for its links and the
+   * space around them. A drag that scrolls never arrives as a click; the second
+   * half of a double tap does, and so does a tap that only lets go of a selection.
+   */
+  let selecting = false;
+  card.addEventListener("pointerdown", () => (selecting = Boolean(String(getSelection()))), { passive: true });
   card.addEventListener("click", (e) => {
-    if (e.target.closest("a, .icon-btn, .points") || String(getSelection())) return;
+    const letGo = selecting && e.detail > 0;
+    selecting = false;
+    if (e.target.closest("a, .icon-btn, .foot, .also") || e.detail > 1 || letGo || String(getSelection())) return;
     if (!details) return toggle.click();
     if (open) return;
     if (inRow) closeOpen(card);
-    if (card.classList.contains("open")) return set(false);
+    if (card.classList.contains("open")) return close();
     show();
     countEvent("story-opened");
+    interested();
     if (inRow) details.scrollIntoView({ block: "nearest", behavior: glide() });
     /* The story peeking in from below comes up to where it can be read. */
     else card.closest(".slide")?.scrollIntoView({ behavior: glide() });

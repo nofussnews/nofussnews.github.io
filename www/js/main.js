@@ -4,6 +4,7 @@ import { detectPlace, languagesOf, loadIndex } from "./data.js";
 import { h, icon, iconButton } from "./dom.js";
 import { address, load, mountFeed, oneAtATime, readAddress, resetFeed, rows, searching, toggleSearch, unmountFeed, waitingPage } from "./feed.js";
 import { initLanguage, t } from "./i18n.js";
+import { installButton } from "./install.js";
 import { mountPlaces } from "./places.js";
 import { applyAppearance, mountYou } from "./you.js";
 import { loadLibrary, prefs, saved, setPref } from "./store.js";
@@ -27,6 +28,7 @@ function drawHead() {
     view === "today"
       ? h("a.brand", { href: "#today" }, mark, h("span", { role: "heading", "aria-level": 1 }, NAME))
       : h("a.brand.back", { href: "#today", "aria-label": t("today") }, icon("back", "flip"), h("span", { role: "heading", "aria-level": 1 }, t(view === "world" ? "country" : view))),
+    view === "today" && !searching() && installButton(),
     view === "today" && (searching() ? iconButton("close", t("close"), toggleSearch) : iconButton("search", t("search"), toggleSearch)),
     link("saved"),
     link("you"),
@@ -85,7 +87,7 @@ document.addEventListener("edition-change", (e) => {
 });
 document.addEventListener("search-change", () => {
   drawHead();
-  head.querySelector("button").focus({ preventScroll: true, focusVisible: false });
+  head.querySelector("button:not(.offer)").focus({ preventScroll: true, focusVisible: false });
 });
 /* Which stories suit the reader depends on their language too. */
 document.addEventListener("language-change", () => {

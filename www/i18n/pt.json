@@ -51,5 +51,16 @@
  "privacy": "Sem conta, sem anúncios, sem rastreamento pessoal. Contamos visitas, não pessoas, sem cookies. O que você lê e salva fica neste aparelho.",
  "savedEmpty": "Nada salvo ainda. Toque no marcador de uma notícia para guardá-la aqui.",
  "you": "Configurações",
- "myCountry": "Meu país"
+ "myCountry": "Meu país",
+ "addToHome": "Adicionar à tela inicial",
+ "installHere": "Instalar neste computador",
+ "installShare": "Toque em Compartilhar. Se não aparecer, toque antes no menu da página ao lado do endereço.",
+ "installAdd": "Escolha “Adicionar à Tela de Início” e toque em Adicionar. Se não estiver lá, toque em Ver Mais.",
+ "installSafari": "Ainda não apareceu? Abra esta página no Safari.",
+ "installSaved": "As notícias salvas ficam neste navegador. O app começa sem nenhuma.",
+ "installMenu": "Abra o menu do navegador e escolha Instalar ou Adicionar à tela inicial.",
+ "installDock": "Na barra de menus, escolha Arquivo e depois Adicionar ao Dock.",
+ "installTaskbar": "Clique no ícone de apps da web na barra de endereço e depois em Adicionar à barra de tarefas.",
+ "installInApp": "Isso não funciona dentro de outro app. Abra antes esta página no seu navegador.",
+ "copyLink": "Copiar link"
 }

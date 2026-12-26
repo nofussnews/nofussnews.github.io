@@ -51,5 +51,16 @@
  "privacy": "Hesap yok, reklam yok, kişisel izleme yok. Kişileri değil, yalnızca ziyaretleri sayarız; çerez kullanmayız. Okuduklarınız ve kaydettikleriniz bu cihazda kalır.",
  "savedEmpty": "Henüz bir şey kaydetmediniz. Saklamak için haberdeki yer imine dokunun.",
  "you": "Ayarlar",
- "myCountry": "Ülkem"
+ "myCountry": "Ülkem",
+ "addToHome": "Ana ekrana ekle",
+ "installHere": "Bu bilgisayara yükle",
+ "installShare": "Paylaş'a dokunun. Görmüyorsanız önce adresin yanındaki sayfa menüsüne dokunun.",
+ "installAdd": "“Ana Ekrana Ekle”yi seçip Ekle'ye dokunun. Yoksa Daha Fazla Göster'e dokunun.",
+ "installSafari": "Hâlâ yok mu? Bu sayfayı Safari'de açın.",
+ "installSaved": "Kaydettiğiniz haberler bu tarayıcıda kalır. Uygulama boş başlar.",
+ "installMenu": "Tarayıcı menüsünü açıp Yükle'yi veya Ana ekrana ekle'yi seçin.",
+ "installDock": "Üstteki menü çubuğunda Dosya'yı, sonra Dock'a Ekle'yi seçin.",
+ "installTaskbar": "Adres çubuğundaki web uygulamaları simgesine, sonra Görev çubuğuna ekle'ye tıklayın.",
+ "installInApp": "Bu, başka bir uygulamanın içinde çalışmaz. Önce bu sayfayı tarayıcınızda açın.",
+ "copyLink": "Bağlantıyı kopyala"
 }
