@@ -62,5 +62,11 @@
  "installDock": "Üstteki menü çubuğunda Dosya'yı, sonra Dock'a Ekle'yi seçin.",
  "installTaskbar": "Adres çubuğundaki web uygulamaları simgesine, sonra Görev çubuğuna ekle'ye tıklayın.",
  "installInApp": "Bu, başka bir uygulamanın içinde çalışmaz. Önce bu sayfayı tarayıcınızda açın.",
- "copyLink": "Bağlantıyı kopyala"
+ "copyLink": "Bağlantıyı kopyala",
+ "sharePicture": "Resim olarak paylaş",
+ "pictureCopied": "Resim kopyalandı",
+ "pictureSaved": "Resim kaydedildi",
+ "pictureReady": "Resim hazır. Yeniden dokunun.",
+ "shareFailed": "Olmadı. Yeniden deneyin.",
+ "source": "Kaynak: {source}"
 }

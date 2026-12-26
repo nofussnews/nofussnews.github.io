@@ -62,5 +62,11 @@
  "installDock": "En la barra de menús, elige Archivo y luego Añadir al Dock.",
  "installTaskbar": "Haz clic en el icono de apps web de la barra de direcciones y luego en Añadir a la barra de tareas.",
  "installInApp": "Esto no funciona dentro de otra app. Abre antes esta página en tu navegador.",
- "copyLink": "Copiar enlace"
+ "copyLink": "Copiar enlace",
+ "sharePicture": "Compartir como imagen",
+ "pictureCopied": "Imagen copiada",
+ "pictureSaved": "Imagen guardada",
+ "pictureReady": "La imagen está lista. Toca otra vez.",
+ "shareFailed": "No ha funcionado. Inténtalo de nuevo.",
+ "source": "Fuente: {source}"
 }

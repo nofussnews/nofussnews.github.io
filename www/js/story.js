@@ -7,7 +7,7 @@ import { h, icon, iconButton, openDialog, safeUrl } from "./dom.js";
 import { languageName, t, timeAgo } from "./i18n.js";
 import { interested } from "./install.js";
 import { learn } from "./profile.js";
-import { report, shareStory } from "./share.js";
+import { hasShareImage, prepareImage, report, shareImage, shareStory } from "./share.js";
 import { isSaved, markSeen, prefs, toggleSaved, wordsOf } from "./store.js";
 
 /** Splits text into sentences in any script. */
@@ -172,7 +172,10 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
         "div.foot",
         null,
         h("a", source, withIcon(t("readAt", { source: outletOf(story) }), "out")),
-        iconButton("share", t("share"), () => shareStory(story, take))
+        hasShareImage(story) &&
+          iconButton("picture", t("sharePicture"), () => shareImage(story, outletOf(story), { take, points }), {
+            onpointerdown: () => prepareImage(story, outletOf(story), { take, points }).catch(() => {}),
+          })
       ),
       foreign &&
         h("p.also", null, h("a", { href: `https://translate.google.com/translate?sl=auto&tl=${prefs.lang === "zh" ? "zh-CN" : prefs.lang}&u=${encodeURIComponent(story.u)}`, ...outside }, t("translate", { language: languageName(prefs.lang) }))),
@@ -189,7 +192,7 @@ export function storyCard(story, { eager = false, open = false, opened = false, 
     "article.story",
     null,
     photo && picture(story, eager, inRow),
-    h("p.meta", null, byline(story), saveButton(story)),
+    h("p.meta", null, byline(story), iconButton("share", t("share"), () => shareStory(story, take), { class: "icon-btn send" }), saveButton(story)),
     h("h2.take", text, toggle),
     details
   );

@@ -2,6 +2,7 @@
 
 /* Links opened inside these apps show in a browser of their own, which cannot install anything. */
 const IN_APP = /\bFBA[NV]\b|FB_IAB|Instagram|Barcelona|musical_ly|Bytedance|TikTok|Twitter|Snapchat|Pinterest|LinkedInApp|Reddit|WhatsApp|\bLine\/|MicroMessenger|; wv\)/i;
+export const inApp = (ua) => IN_APP.test(ua);
 
 /**
  * "prompt": the browser offers its own window. "ios", "menu", "dock" and
@@ -13,7 +14,7 @@ export function installWay({ ua, touch = 0, asApp = false, prompt = false, insta
   if (prompt) return "prompt";
   /* An iPad says it is a Mac, but no Mac has a touch screen. */
   const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && touch > 1);
-  if (IN_APP.test(ua) || (ios && !/Safari\//.test(ua))) return "in-app";
+  if (inApp(ua) || (ios && !/Safari\//.test(ua))) return "in-app";
   if (ios) return "ios";
   if (/Android/.test(ua)) return installed ? "" : "menu";
   if (/Macintosh/.test(ua) && !/Chrom|Firefox|Edg/.test(ua) && /Version\/(\d+)/.exec(ua)?.[1] >= 17) return "dock";

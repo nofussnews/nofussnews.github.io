@@ -62,5 +62,11 @@
  "installDock": "ऊपर के मेन्यू बार में File, फिर Add to Dock चुनें।",
  "installTaskbar": "पता बार में वेब ऐप के आइकन पर, फिर Add to taskbar पर क्लिक करें।",
  "installInApp": "यह किसी दूसरे ऐप के अंदर नहीं होता। पहले यह पेज अपने ब्राउज़र में खोलें।",
- "copyLink": "लिंक कॉपी करें"
+ "copyLink": "लिंक कॉपी करें",
+ "sharePicture": "तस्वीर के रूप में शेयर करें",
+ "pictureCopied": "तस्वीर कॉपी हुई",
+ "pictureSaved": "तस्वीर सहेजी गई",
+ "pictureReady": "तस्वीर तैयार है। फिर से दबाएँ।",
+ "shareFailed": "नहीं हो पाया। फिर कोशिश करें।",
+ "source": "स्रोत: {source}"
 }

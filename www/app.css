@@ -140,7 +140,10 @@ h1, h2, h3 { font-weight: 650; line-height: var(--lh-take); letter-spacing: -0.0
 .meta { display: flex; font-size: 0.875rem; line-height: var(--lh-body); color: var(--muted); margin-bottom: 0.25rem; white-space: nowrap; }
 .meta > * { overflow: hidden; text-overflow: ellipsis; }
 .meta > :not(:first-child) { flex: none; }
-.meta .icon-btn { margin-block: -0.75rem; margin-inline: auto -0.6875rem; color: var(--muted); }
+/* Above the take, which would cover their lower edge. Not in rem: with the largest text they would push the outlet out. */
+.meta .icon-btn { position: relative; z-index: 1; align-self: center; width: 44px; height: 44px; margin-block: -12px; color: var(--muted); }
+.meta .send { margin-inline-start: auto; }
+.meta .send ~ .icon-btn { margin-inline: -4px -0.6875rem; }
 .meta .icon-btn .icon { width: 1.25rem; height: 1.25rem; }
 .meta .icon-btn[aria-pressed="true"] { color: var(--ink); }
 .meta > span { margin-inline-start: 0.625rem; }
@@ -303,6 +306,8 @@ details[open] > summary .icon { transform: rotate(180deg); }
 
 @media (hover: hover) {
   .icon-btn:hover { background: var(--sunken); }
+  .cell .send { transition: opacity 0.15s; }
+  .cell .story:not(:hover, :focus-within, .open) .send { opacity: 0; }
   .chips button:hover { color: var(--ink); }
   .story:hover .take { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
   .open:hover .take { text-decoration: none; }

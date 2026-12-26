@@ -62,5 +62,11 @@
  "installDock": "اوپر مینو بار میں File، پھر Add to Dock چنیں۔",
  "installTaskbar": "ایڈریس بار میں ویب ایپس کے آئیکن پر، پھر Add to taskbar پر کلک کریں۔",
  "installInApp": "یہ کسی دوسری ایپ کے اندر نہیں ہوتا۔ پہلے یہ صفحہ اپنے براؤزر میں کھولیں۔",
- "copyLink": "لنک کاپی کریں"
+ "copyLink": "لنک کاپی کریں",
+ "sharePicture": "تصویر کے طور پر شیئر کریں",
+ "pictureCopied": "تصویر کاپی ہو گئی",
+ "pictureSaved": "تصویر محفوظ ہو گئی",
+ "pictureReady": "تصویر تیار ہے۔ دوبارہ دبائیں۔",
+ "shareFailed": "یہ نہیں ہو سکا۔ دوبارہ کوشش کریں۔",
+ "source": "ماخذ: {source}"
 }

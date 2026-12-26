@@ -62,5 +62,11 @@
  "installDock": "In the menu bar at the top, choose File, then Add to Dock.",
  "installTaskbar": "Click the web apps icon in the address bar, then Add to taskbar.",
  "installInApp": "This doesn't work inside another app. Open this page in your browser first.",
- "copyLink": "Copy link"
+ "copyLink": "Copy link",
+ "sharePicture": "Share as a picture",
+ "pictureCopied": "Picture copied",
+ "pictureSaved": "Picture saved",
+ "pictureReady": "The picture is ready. Tap again.",
+ "shareFailed": "That didn't work. Try again.",
+ "source": "Source: {source}"
 }
