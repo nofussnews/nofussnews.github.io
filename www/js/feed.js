@@ -432,6 +432,7 @@ function drawStories(list, first) {
       paused = false;
       /* Observing again reports everything afresh, which restarts the clocks. */
       for (const el of scroller.querySelectorAll(deck ? ".slide" : ".cell")) {
+        if (!stories.has(el)) continue; // a grey one, still waiting for its story
         watcher.unobserve(el);
         watcher.observe(el);
       }
