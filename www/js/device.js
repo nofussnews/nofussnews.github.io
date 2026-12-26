@@ -2,7 +2,6 @@
 
 /* Links opened inside these apps show in a browser of their own, which cannot install anything. */
 const IN_APP = /\bFBA[NV]\b|FB_IAB|Instagram|Barcelona|musical_ly|Bytedance|TikTok|Twitter|Snapchat|Pinterest|LinkedInApp|Reddit|WhatsApp|\bLine\/|MicroMessenger|; wv\)/i;
-export const inApp = (ua) => IN_APP.test(ua);
 
 /**
  * "prompt": the browser offers its own window. "ios26", "ios", "menu", "dock"

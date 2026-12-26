@@ -180,7 +180,7 @@ h1, h2, h3 { font-weight: 650; line-height: var(--lh-take); letter-spacing: -0.0
 .also a { text-underline-offset: 3px; }
 .also a { min-height: 2rem; }
 .also + .also { margin-top: 0.25rem; }
-.foot { display: flex; align-items: center; margin-top: 0.5rem; margin-inline-end: -0.6875rem; }
+.foot { display: flex; align-items: center; margin-top: 0.5rem; }
 .foot a { padding-block: 0.625rem; margin-inline-end: auto; font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 
 /*

@@ -1,8 +1,8 @@
 /*
- * Draws a story as a picture to share, for places where a link is no use. No
- * photo: half the publishers' photos may not be drawn, and none are ours.
+ * Draws a story as a picture to share, for places where a link is no use. With
+ * the story's photo where its publisher lets one be drawn: about half do.
  */
-const INK = "#141414", PAPER = "#fff";
+const INK = "#141414", BLOCK = "#1f1f1f", PAPER = "#fff";
 const FAMILY = "Schibsted";
 const SYSTEM = 'system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif';
 const LOCAL = {
@@ -84,14 +84,15 @@ function balance(ctx, parts, width, lang) {
 }
 
 const W = 1080, H = 1350, M = 84; // 4:5: whole in a chat, a post and a story
-const HEAD = 184, FOOT = 168, GAP = 58, BEND = 140;
+const TOP = 84, FOOT = 150, GAP = 54, BEND = 140, PHOTO = 400;
 
 /**
- * The take on ink, the points on paper. `credit` turns the outlet's name into
- * the line that says it is the source; `labels` is { brand, site, ai }.
+ * The take on a dark block, the points on paper, the `photo` above both if there is one.
+ * `credit` turns the outlet's name into the line that says it is the source;
+ * `labels` is { brand, site }.
  * @returns {Promise<HTMLCanvasElement>}
  */
-export async function drawCard({ take, points, outlet, credit, lang, dir, labels }) {
+export async function drawCard({ take, points, outlet, photo, credit, lang, dir, labels }) {
   await document.fonts.load(`650 40px ${FAMILY}`, `A${take}${points.join("")}${outlet}`).catch(() => {});
   const canvas = document.createElement("canvas");
   canvas.width = W; canvas.height = H;
@@ -126,6 +127,7 @@ export async function drawCard({ take, points, outlet, credit, lang, dir, labels
   }
   const meta = lead(source, 30, 1.9);
 
+  const head = photo ? PHOTO + 44 : TOP;
   const set = (t) => {
     const big = 54 * 2.4 ** t, small = 30 * 1.5 ** t;
     font(750, big);
@@ -134,31 +136,31 @@ export async function drawCard({ take, points, outlet, credit, lang, dir, labels
     const p = { size: small, gap: small * 1.1, ...lead(points.join(" "), small, 1.36) };
     p.items = items.map((parts) => tidy(ctx, parts, width, lang));
     p.total = p.items.flat().length * p.height + (items.length - 1) * p.gap;
-    return { h, p, fits: HEAD + meta.height + h.lines.length * h.height + p.total + 2 * GAP + FOOT <= H };
+    return { h, p, fits: head + meta.height + h.lines.length * h.height + p.total + 2 * GAP + FOOT <= H };
   };
   // The largest size that fits. Past the smallest one worth reading, the last point goes.
-  let best = set(1);
-  for (let t = 0.95; !best.fits; t -= 0.05) {
-    if (t < -0.35) { if (items.length < 2) break; items.pop(); t = 0; }
+  const most = photo ? 0.6 : 1;
+  let best = set(most);
+  for (let t = most - 0.05; !best.fits; t -= 0.05) {
+    if (t < (photo ? 0 : -0.35)) { if (items.length < 2) break; items.pop(); t = photo ? 0.3 : 0; }
     best = set(t);
   }
   const { h, p } = best, edge = H - FOOT - p.total - GAP;
 
   ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = INK; ctx.beginPath();
+  ctx.fillStyle = BLOCK; ctx.beginPath();
   const near = rtl ? W : 0, far = W - near; // the bend is in the corner where lines end
   ctx.moveTo(near, 0); ctx.lineTo(far, 0); ctx.arcTo(far, edge, near, edge, BEND); ctx.lineTo(near, edge);
   ctx.fill();
 
-  const mark = rtl ? start - 61 : start + 7;
-  ctx.strokeStyle = PAPER; ctx.lineWidth = 13.6; ctx.lineCap = "round";
-  ctx.beginPath();
-  ctx.moveTo(mark, 91); ctx.lineTo(mark + 54, 91);
-  ctx.moveTo(mark, 115); ctx.lineTo(mark + 32, 115);
-  ctx.stroke();
-  font(750, 44, own); text(labels.brand, rtl ? start - 84 : start + 84, 119, PAPER);
-
   let y = edge - GAP - h.lines.length * h.height;
+  if (photo) {
+    /* What the words leave over. Cropped nearer the top, where the faces are. */
+    const tall = Math.round(y - meta.height - 44), scale = Math.max(W / photo.naturalWidth, tall / photo.naturalHeight);
+    const w = W / scale, h = tall / scale;
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(photo, (photo.naturalWidth - w) / 2, (photo.naturalHeight - h) * 0.3, w, h, 0, 0, W, tall);
+  }
   font(450, 30); text(source, start, y - meta.height + meta.base - 8, "#a0a09d");
   font(750, h.size);
   for (const line of h.lines) { text(line, start, y + h.base, PAPER); y += h.height; }
@@ -171,7 +173,13 @@ export async function drawCard({ take, points, outlet, credit, lang, dir, labels
     y += p.gap;
   });
 
-  font(750, 38, own); text(labels.site, start, H - 76, INK);
-  font(450, 28); text(labels.ai, end, H - 76, "#686866", "end");
+  const foot = H - 66, mark = rtl ? start - 49 : start + 6;
+  ctx.strokeStyle = INK; ctx.lineWidth = 11; ctx.lineCap = "round";
+  ctx.beginPath();
+  ctx.moveTo(mark, foot - 22); ctx.lineTo(mark + 43, foot - 22);
+  ctx.moveTo(mark, foot - 3); ctx.lineTo(mark + 25, foot - 3);
+  ctx.stroke();
+  font(750, 36, own); text(labels.brand, rtl ? start - 68 : start + 68, foot, INK);
+  font(450, 28, own); text(labels.site, end, foot, "#686866", "end");
   return canvas;
 }
