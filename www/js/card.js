@@ -1,6 +1,6 @@
 /*
  * Draws a story as a picture to share, for places where a link is no use. With
- * the story's photo where its publisher lets one be drawn: about half do.
+ * the story's photo where share.js could get one that may be drawn.
  */
 const INK = "#141414", PAPER = "#fff";
 const FAMILY = "Schibsted";
