@@ -44,18 +44,32 @@ const linkTo = (story) => pageOf(story) || story.u;
 const RTL = /^(ar|ckb|dv|fa|he|ps|sd|ur)\b/;
 const sendsFiles = () => Boolean(navigator.canShare?.({ files: [new File([""], "a.jpg", { type: "image/jpeg" })] }));
 
-/** The story's photo, if its publisher allows other sites to draw it, and if it comes soon. */
-const photoOf = (story) =>
-  new Promise((resolve) => {
-    if (!/^https:/.test(story.i) || prefs.lite) return resolve(null);
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const load = (src) =>
+  new Promise((resolve, reject) => {
     const img = new Image();
-    setTimeout(resolve, 1200, null);
-    img.onload = () => resolve(img.naturalWidth >= 480 && img.naturalHeight >= 240 ? img : null);
-    img.onerror = () => resolve(null);
+    img.onload = () => (img.naturalWidth >= 480 && img.naturalHeight >= 240 ? resolve(img) : reject(new Error("small")));
+    img.onerror = reject;
     img.crossOrigin = "anonymous";
     img.referrerPolicy = "no-referrer";
-    img.src = story.i;
+    img.src = src;
   });
+
+/*
+ * Most publishers send no word on whether another site may draw their photo, and a
+ * browser takes that as a no, even for a copy it has already shown in the feed.
+ * This free service fetches the photo and says yes. Asked only when a story is shared.
+ */
+const FETCHER = "https://wsrv.nl/?w=1080&we&output=jpg&url=";
+/** The story's photo, from its publisher or else through the fetcher, if it comes soon. */
+async function photoOf(story) {
+  if (!/^https:/.test(story.i) || prefs.lite) return null;
+  const own = load(story.i);
+  const either = Promise.race([own, wait(800)])
+    .catch(() => null)
+    .then((img) => img || Promise.any([own, load(FETCHER + encodeURIComponent(story.i))]));
+  return Promise.race([either.catch(() => null), wait(3000)]);
+}
 
 let ready = {}; // the last picture made, and the story it is of
 function picture(story, outlet, { take, points }) {
