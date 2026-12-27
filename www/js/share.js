@@ -48,7 +48,7 @@ const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const load = (src) =>
   new Promise((resolve, reject) => {
     const img = new Image();
-    img.onload = () => (img.naturalWidth >= 480 && img.naturalHeight >= 240 ? resolve(img) : reject(new Error("small")));
+    img.onload = () => (img.naturalWidth >= 280 && img.naturalHeight >= 150 ? resolve(img) : reject(new Error("small")));
     img.onerror = reject;
     img.crossOrigin = "anonymous";
     img.referrerPolicy = "no-referrer";
@@ -57,8 +57,8 @@ const load = (src) =>
 
 /*
  * Most publishers send no word on whether another site may draw their photo, and a
- * browser takes that as a no, even for a copy it has already shown in the feed.
- * This free service fetches the photo and says yes. Asked only when a story is shared.
+ * browser takes that as a no. This free service fetches the photo and says yes.
+ * Asked only when a story is shared.
  */
 const FETCHER = "https://wsrv.nl/?w=1080&we&output=jpg&url=";
 /** The story's photo, from its publisher or else through the fetcher, if it comes soon. */
@@ -67,7 +67,8 @@ async function photoOf(story) {
   const own = load(story.i);
   const either = Promise.race([own, wait(800)])
     .catch(() => null)
-    .then((img) => img || Promise.any([own, load(FETCHER + encodeURIComponent(story.i))]));
+    /* The copy already shown in the feed lacks the yes even of those who give it: ask them again too. */
+    .then((img) => img || Promise.any([own, load(`${story.i}${story.i.includes("?") ? "&" : "?"}share`), load(FETCHER + encodeURIComponent(story.i))]));
   return Promise.race([either.catch(() => null), wait(3000)]);
 }
 
