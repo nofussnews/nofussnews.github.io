@@ -5,6 +5,7 @@ The top stories in a line or two. Tap to see what happened. Swipe for the next o
 217 places, on any screen, in the reader's language. Free to use and free to
 run: no server, no database, no accounts, no ads, no personal
 tracking. Visits are counted without cookies (`www/js/count.js`).
+Sharing a story may fetch its photo through [wsrv.nl](https://wsrv.nl) (`www/js/share.js`).
 
 ## How it works
 
