@@ -2,6 +2,10 @@
 
 The top stories in a line or two. Tap to see what happened. Swipe for the next one.
 
+**[Open the app](https://nofussnews.github.io/)** · [Play the Tap Test](https://nofussnews.github.io/taps/)
+
+[![No Fuss News on a phone: one line for each story, and its points after a tap](www/icons/preview.png)](https://nofussnews.github.io/)
+
 217 places, on any screen, in the reader's language. Free to use and free to
 run: no server, no database, no accounts, no ads, no personal
 tracking. Visits are counted without cookies (`www/js/count.js`).
