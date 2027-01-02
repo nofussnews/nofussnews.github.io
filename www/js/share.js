@@ -61,15 +61,15 @@ const load = (src) =>
  * Asked only when a story is shared.
  */
 const FETCHER = "https://wsrv.nl/?w=1080&we&output=jpg&url=";
-/** The story's photo, from its publisher or else through the fetcher, if it comes soon. */
+/** The story's photo, from its publisher or else through the fetcher, or null. */
 async function photoOf(story) {
   if (!/^https:/.test(story.i) || prefs.lite) return null;
   const own = load(story.i);
-  const either = Promise.race([own, wait(800)])
+  return Promise.race([own, wait(800)])
     .catch(() => null)
     /* The copy already shown in the feed lacks the yes even of those who give it: ask them again too. */
-    .then((img) => img || Promise.any([own, load(`${story.i}${story.i.includes("?") ? "&" : "?"}share`), load(FETCHER + encodeURIComponent(story.i))]));
-  return Promise.race([either.catch(() => null), wait(3000)]);
+    .then((img) => img || Promise.any([own, load(`${story.i}${story.i.includes("?") ? "&" : "?"}share`), load(FETCHER + encodeURIComponent(story.i))]))
+    .catch(() => null);
 }
 
 let ready = {}; // the last picture made, and the story it is of
@@ -77,20 +77,33 @@ function picture(story, outlet, { take, points }) {
   if (ready.story === story) return ready.file;
   const type = mouse.matches ? "image/png" : "image/jpeg"; // the only one a clipboard takes, and the light one
   const date = new Intl.DateTimeFormat(prefs.lang, { day: "numeric", month: "long" }).format(story.p);
-  const file = Promise.all([import("./card.js"), photoOf(story)])
-    .then(([{ drawCard }, photo]) =>
-      drawCard({
-        take,
-        points,
-        outlet,
-        photo,
-        credit: (name) => `${t("source", { source: name })} · ${date}`,
-        lang: story.l,
-        dir: RTL.test(story.l) ? "rtl" : "ltr",
-        labels: { brand: "No Fuss News", site: location.host },
-      })
-    )
-    .then((canvas) => new Promise((resolve, reject) => canvas.toBlob((blob) => (blob ? resolve(new File([blob], type === "image/png" ? "no-fuss-news.png" : "no-fuss-news.jpg", { type })) : reject(new Error())), type, 0.92)));
+  const card = import("./card.js");
+  const draw = (photo) =>
+    card
+      .then(({ drawCard }) =>
+        drawCard({
+          take,
+          points,
+          outlet,
+          photo,
+          credit: (name) => `${t("source", { source: name })} · ${date}`,
+          lang: story.l,
+          dir: RTL.test(story.l) ? "rtl" : "ltr",
+          labels: { brand: "No Fuss News", site: location.host },
+        })
+      )
+      .then((canvas) => new Promise((resolve, reject) => canvas.toBlob((blob) => (blob ? resolve(new File([blob], type === "image/png" ? "no-fuss-news.png" : "no-fuss-news.jpg", { type })) : reject(new Error())), type, 0.92)));
+  const photo = photoOf(story);
+  const file = Promise.all([Promise.race([photo, wait(3000)]), card]).then(([soon]) => {
+    /* A photo that comes too late for this tap is there for the next. */
+    if (soon === undefined) {
+      photo
+        .then((late) => late && draw(late))
+        .then((better) => better && ready.file === file && (ready.file = Promise.resolve(better)))
+        .catch(() => {});
+    }
+    return draw(soon);
+  });
   ready = { story, file };
   file.catch(() => (ready = {}));
   return file;
